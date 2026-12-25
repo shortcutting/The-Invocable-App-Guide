@@ -30,7 +30,6 @@ The community site [UnofficialSF](https://unofficialsf.com/flow-actions/) and th
 ## 4. TIA fits
 
 - You need several Apex methods in flows and do not want to write, test and deploy Apex.
-- Your org has the Professional or Group Edition. You cannot write your own Apex there, but [Apex in a managed package that passed the security review runs](https://developer.salesforce.com/docs/platform/isvforce/guide/dev-packages-apex-ge-pe.html). REST resources work there, SOAP web services do not.
 - A flow, an integration and a component must calculate in the same way, for example with the same business hours.
 - An AI agent needs [exact tools](ai-agents.md).
 
@@ -55,5 +54,6 @@ The filter [Usable in Flow, no built-in alternative](finder.md?show=needed) of t
 - **Binary data.** Flow has no data type for it. Encryption, hash values and Base64 therefore work only with SOAP.
 - **Methods with other Apex types**, for example JSON, HTTP requests, XML or UUID. The [Apex index](apex/index.md) shows what TIA offers.
 - **Flows before the save.** They cannot call any action.
+- **Professional and Group Edition.** Flows cannot call Apex actions there, and the package [cannot be installed](getting-started.md#1-install-the-package).
 - **Errors for single records.** One wrong value [affects the whole batch](flow.md#errors).
 - **Everyday names.** The actions have the names of the Apex methods, also in the search of Flow Builder.

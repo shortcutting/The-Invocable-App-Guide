@@ -7,6 +7,8 @@ description: Install TIA, give users access and build the first flow with an Ape
 
 ## 1. Install the package
 
+TIA needs an org with the Enterprise, Performance, Unlimited or Developer Edition. In Professional Edition, the installation of version <!--n:version-->63.1.0<!--/n--> fails with a message about `Approval`.
+
 Install TIA from [AppExchange](https://appexchange.salesforce.com/appxListingDetail?listingId=fbb2c87d-242b-4766-9d64-b5ac376cea1c), first in a sandbox. The listing also shows the price.
 
 Select **Install for Admins Only**. In most orgs, people who run a flow with TIA [do not need access](security.md#who-needs-access) to the package.

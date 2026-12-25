@@ -119,6 +119,16 @@ So filter bad values before the action, for example with a decision and `REGEX({
 
 Do not double backslashes in flow metadata. Escape `&` as `&amp;` and `<` as `&lt;`.
 
+## Offer a flow as a tool for AI agents
+
+An autolaunched flow can become a tool of a [Salesforce Hosted MCP Server](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/custom-servers.html). `assets/TIABusinessHours.mcpServerDefinition-meta.xml` is a complete, tested example with four tools. It needs the flows [TIA_Recipe_Due_Date and others](https://github.com/shortcutting/The-Invocable-App-Guide/tree/main/force-app/main/default/flows).
+
+- Folder `mcpServerDefinitions`. The file name is the API name of the server: 2 to 40 letters and digits, no underscore.
+- `apiIdentifier` is `fa:flow-` plus the API name of the flow, for example `fa:flow-My_Flow`, and `operation` is `My_Flow`. A TIA action without a flow has the prefix `aa:apex-`, for example `aa:apex-I1__SystemStringSplitbfba4`. Prefer a flow: its inputs have understandable names, and it can check them.
+- `descriptionOverride` tells the agent when to use the tool. Write what the tool does and one typical question. The descriptions of the flow variables become the descriptions of the inputs.
+- Set `readOnly` to `true` only if the flow changes nothing.
+- A new server is not active after the deployment. An administrator activates it in Setup, **MCP Servers**, and registers the AI client in the app **Headless Toolkit**. Tell the user about both steps.
+
 ## Deploy and test
 
 ```bash
