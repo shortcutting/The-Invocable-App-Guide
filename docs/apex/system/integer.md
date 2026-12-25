@@ -19,7 +19,7 @@ TIA 63.1.0 offers **2 of 7** methods of this class. [Apex Reference Guide](https
 | `addError(Exception param1)` | `void` | – | ✓ | – | – | – | – | – | – | – |
 | `addError(String param1, Boolean param2)` | `void` | – | ✓ | – | – | – | – | – | – | – |
 | `addError(String param1)` | `void` | – | ✓ | – | – | – | – | – | – | – |
-| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`valueOf(Object fieldValue)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-integer.html#valueoffieldvalue) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`valueOf(String stringToInteger)`](#valueofstring-stringtointeger) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
@@ -39,6 +39,7 @@ Whole number as text in the format of the user's locale: thousands separator.
 | **Inputs** | `variableToApplyMethodOn` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Integer |
 | **Example** | `[{"variableToApplyMethodOn":1234567}]`<br>→ `"1,234,567"` |
+| **Built-in** | Text template with {!number} |
 
 ### `valueOf(String stringToInteger)`
 

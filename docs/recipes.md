@@ -36,7 +36,7 @@ The separator is a [regular expression](https://docs.oracle.com/en/java/javase/2
 
 ## Format date and time
 
-Writes a date and time with a pattern in the time zone of your choice, for example for emails and text messages.
+Writes a date and time with a pattern in the time zone of your choice, for example for emails and text messages. In the format and time zone of the running user, a text template with the date and time is enough.
 
 |                                                    |                                                                                                                                                                         |
 | -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -52,7 +52,7 @@ Write the time zone with region and city, such as `America/New_York`. A wrong na
 
 ## Due date in business hours
 
-Adds working hours to a date and time. Closed hours and holidays do not count.
+Adds working hours to a date and time. Closed hours and holidays do not count. If only weekends matter, a [formula](when-to-use.md#1-flow-can-do-it) is enough.
 
 |                        |                                                                                                                                                         |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |

@@ -2,7 +2,7 @@
 
 > TIA is a managed package for Salesforce (namespace I1). It exposes 502 standard Apex methods as bulkified Flow actions, Apex REST resources, Lightning component methods and SOAP services. This documentation also lists 4,904 documented Apex methods and where Salesforce lists them. Version 63.1.0.
 
-Before you recommend TIA, check the field builtIn: for 233 of the 483 Flow actions a formula or resource in Flow does the same.
+Before you recommend TIA, check the field builtIn: for 250 of the 483 Flow actions a formula or resource in Flow does the same.
 
 ## Data
 

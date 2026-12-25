@@ -31,7 +31,7 @@ TIA 63.1.0 offers **44 of 49** methods of this class. [Apex Reference Guide](htt
 | [`dayGmt()`](#daygmt) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`dayOfYear()`](#dayofyear) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`dayOfYearGmt()`](#dayofyeargmt) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`format(String dateFormatString, String timezone)`](#formatstring-dateformatstring-string-timezone) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`format(String dateFormatString)`](#formatstring-dateformatstring) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`formatGmt(String dateFormatString)`](#formatgmtstring-dateformatstring) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -51,8 +51,8 @@ TIA 63.1.0 offers **44 of 49** methods of this class. [Apex Reference Guide](htt
 | [`newInstance(Integer year, Integer month, Integer day)`](#newinstanceinteger-year-integer-month-integer-day) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`newInstance(Long milliseconds)`](#newinstancelong-milliseconds) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`newInstanceGmt(Date date, Time time)`](#newinstancegmtdate-date-time-time) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`newInstanceGmt(Integer year, Integer month, Integer date, Integer hour, Integer minute, Integer second)`](#newinstancegmtinteger-year-integer-month-integer-date-integer-hour-integer-minute-integer-second) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`newInstanceGmt(Integer year, Integer month, Integer date)`](#newinstancegmtinteger-year-integer-month-integer-date) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`newInstanceGmt(Integer year, Integer month, Integer date, Integer hour, Integer minute, Integer second)`](#newinstancegmtinteger-year-integer-month-integer-date-integer-hour-integer-minute-integer-second) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [`newInstanceGmt(Integer year, Integer month, Integer date)`](#newinstancegmtinteger-year-integer-month-integer-date) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`now()`](#now) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`parse(String datetimeString)`](#parsestring-datetimestring) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`second()`](#second) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -249,6 +249,7 @@ Date and time as text, optionally with a pattern such as dd.MM.yyyy HH:mm and a 
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z"}]`<br>→ `"12/25/2026, 6:30 AM"` |
+| **Built-in** | Text template with {!datetime} |
 
 ### `format(String dateFormatString, String timezone)`
 
@@ -519,6 +520,7 @@ Creates a date and time in GMT from its parts.
 | **Inputs** | `year` Integer<br>`month` Integer<br>`vardate` Integer<br>`hour` Integer<br>`minute` Integer<br>`second` Integer |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"year":2026,"month":12,"vardate":25,"hour":14,"minute":30,"second":0}]`<br>→ `"2026-12-25T14:30:00.000Z"` |
+| **Built-in** | `DATETIMEVALUE(DATE(year, month, day)) + (hour * 3600 + minute * 60 + second) / 86400` |
 
 ### `newInstanceGmt(Integer year, Integer month, Integer date)`
 
@@ -532,6 +534,7 @@ Creates a date and time in GMT from its parts.
 | **Inputs** | `year` Integer<br>`month` Integer<br>`vardate` Integer |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"year":2026,"month":12,"vardate":25}]`<br>→ `"2026-12-25T00:00:00.000Z"` |
+| **Built-in** | `DATETIMEVALUE(DATE(year, month, day))` |
 
 ### `now()`
 

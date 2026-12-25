@@ -22,7 +22,7 @@ TIA 63.1.0 offers **19 of 20** methods of this class. [Apex Reference Guide](htt
 | [`dayOfYear()`](#dayofyear) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`daysBetween(Date secondDate)`](#daysbetweendate-seconddate) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`daysInMonth(Integer year, Integer month)`](#daysinmonthinteger-year-integer-month) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`isLeapYear(Integer year)`](#isleapyearinteger-year) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`isSameDay(Date dateToCompare)`](#issamedaydate-datetocompare) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`month()`](#month) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -150,6 +150,7 @@ Date as text in the format of the user's locale.
 | **Inputs** | `variableToApplyMethodOn` Date |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25"}]`<br>→ `"12/25/2026"` |
+| **Built-in** | Text template with {!date}<br>writes December 31, 2026 instead of 12/31/2026 |
 
 ### `isLeapYear(Integer year)`
 

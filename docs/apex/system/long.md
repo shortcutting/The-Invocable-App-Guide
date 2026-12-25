@@ -19,8 +19,8 @@ TIA 63.1.0 offers **3 of 7** methods of this class. [Apex Reference Guide](https
 | `addError(Exception param1)` | `void` | – | ✓ | – | – | – | – | – | – | – |
 | `addError(String param1, Boolean param2)` | `void` | – | ✓ | – | – | – | – | – | – | – |
 | `addError(String param1)` | `void` | – | ✓ | – | – | – | – | – | – | – |
-| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`intValue()`](#intvalue) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [`intValue()`](#intvalue) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`valueOf(String stringToLong)`](#valueofstring-stringtolong) | `Long` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ## Methods with TIA
@@ -39,6 +39,7 @@ Large whole number as text in the format of the user's locale.
 | **Inputs** | `variableToApplyMethodOn` Long |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Long |
 | **Example** | `[{"variableToApplyMethodOn":12345678901}]`<br>→ `"12,345,678,901"` |
+| **Built-in** | Text template with {!number} |
 
 ### `intValue()`
 
@@ -52,6 +53,7 @@ Converts a Long to an Integer.
 | **Inputs** | `variableToApplyMethodOn` Long |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Long |
 | **Example** | `[{"variableToApplyMethodOn":42}]`<br>→ `42` |
+| **Built-in** | The number itself<br>Flow has one data type for all numbers |
 
 ### `valueOf(String stringToLong)`
 

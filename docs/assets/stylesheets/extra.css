@@ -36,6 +36,11 @@
     min-width: 12rem;
 }
 
+/* Types such as Datetime fit in one line */
+.md-typeset table:not([class]):has(th:nth-child(5)) td:nth-child(2) {
+    min-width: 4.8rem;
+}
+
 /* Tables with a name and a value per row have no head */
 .md-typeset table:not([class]) thead:not(:has(th:not(:empty))) {
     display: none;

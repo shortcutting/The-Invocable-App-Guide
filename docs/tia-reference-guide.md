@@ -7,7 +7,7 @@ description: All Apex methods that TIA 63.1.0 offers in Flow, REST, Lightning we
 
 # TIA reference
 
-All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in Lightning components and 502 with SOAP. For 233 of the Flow actions there is a [built-in alternative](when-to-use.md), marked with "built-in". You can also download the list [as JSON](assets/data/tia-methods.json).
+All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in Lightning components and 502 with SOAP. For 250 of the Flow actions there is a [built-in alternative](when-to-use.md), marked with "built-in". You can also download the list [as JSON](assets/data/tia-methods.json).
 
 ## Auth.AuthConfiguration
 
@@ -163,7 +163,7 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 | [`dayOfYear()`](apex/system/date.md#dayofyear) | Day of the year of a date, 1 to 366 · *built-in* | ✓ | ✓ |
 | [`daysBetween(Date secondDate)`](apex/system/date.md#daysbetweendate-seconddate) | Number of days between two dates · *built-in* | ✓ | ✓ |
 | [`daysInMonth(Integer year, Integer month)`](apex/system/date.md#daysinmonthinteger-year-integer-month) | Number of days in a month · *built-in* | ✓ | ✓ |
-| [`format()`](apex/system/date.md#format) | Date as text in the format of the user's locale | ✓ | ✓ |
+| [`format()`](apex/system/date.md#format) | Date as text in the format of the user's locale · *built-in* | ✓ | ✓ |
 | [`isLeapYear(Integer year)`](apex/system/date.md#isleapyearinteger-year) | Whether a year is a leap year · *built-in* | ✓ | ✓ |
 | [`isSameDay(Date dateToCompare)`](apex/system/date.md#issamedaydate-datetocompare) | Whether two dates are the same day · *built-in* | ✓ | ✓ |
 | [`month()`](apex/system/date.md#month) | Month of a date, 1 to 12 · *built-in* | ✓ | ✓ |
@@ -192,7 +192,7 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 | [`dayGmt()`](apex/system/datetime.md#daygmt) | Day of the month in GMT · *built-in* | ✓ | ✓ |
 | [`dayOfYear()`](apex/system/datetime.md#dayofyear) | Day of the year in the time zone of the user · *built-in* | ✓ | ✓ |
 | [`dayOfYearGmt()`](apex/system/datetime.md#dayofyeargmt) | Day of the year in GMT · *built-in* | ✓ | ✓ |
-| [`format()`](apex/system/datetime.md#format) | Date and time as text, optionally with a pattern such as dd.MM.yyyy HH:mm and a time zone | ✓ | ✓ |
+| [`format()`](apex/system/datetime.md#format) | Date and time as text, optionally with a pattern such as dd.MM.yyyy HH:mm and a time zone · *built-in* | ✓ | ✓ |
 | [`format(String dateFormatString, String timezone)`](apex/system/datetime.md#formatstring-dateformatstring-string-timezone) | Date and time as text, optionally with a pattern such as dd.MM.yyyy HH:mm and a time zone | ✓ | ✓ |
 | [`format(String dateFormatString)`](apex/system/datetime.md#formatstring-dateformatstring) | Date and time as text, optionally with a pattern such as dd.MM.yyyy HH:mm and a time zone | ✓ | ✓ |
 | [`formatGmt(String dateFormatString)`](apex/system/datetime.md#formatgmtstring-dateformatstring) | Date and time as text with a pattern such as yyyy-MM-dd HH:mm, in GMT | ✓ | ✓ |
@@ -212,8 +212,8 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 | [`newInstance(Integer year, Integer month, Integer day)`](apex/system/datetime.md#newinstanceinteger-year-integer-month-integer-day) | Creates a date and time in the time zone of the user from its parts or from a Unix timestamp in milliseconds | ✓ | ✓ |
 | [`newInstance(Long milliseconds)`](apex/system/datetime.md#newinstancelong-milliseconds) | Creates a date and time in the time zone of the user from its parts or from a Unix timestamp in milliseconds · *built-in* | ✓ | ✓ |
 | [`newInstanceGmt(Date date, Time time)`](apex/system/datetime.md#newinstancegmtdate-date-time-time) | Creates a date and time in GMT from its parts · *built-in* | ✓ | ✓ |
-| [`newInstanceGmt(Integer year, Integer month, Integer date, Integer hour, Integer minute, Integer second)`](apex/system/datetime.md#newinstancegmtinteger-year-integer-month-integer-date-integer-hour-integer-minute-integer-second) | Creates a date and time in GMT from its parts | ✓ | ✓ |
-| [`newInstanceGmt(Integer year, Integer month, Integer date)`](apex/system/datetime.md#newinstancegmtinteger-year-integer-month-integer-date) | Creates a date and time in GMT from its parts | ✓ | ✓ |
+| [`newInstanceGmt(Integer year, Integer month, Integer date, Integer hour, Integer minute, Integer second)`](apex/system/datetime.md#newinstancegmtinteger-year-integer-month-integer-date-integer-hour-integer-minute-integer-second) | Creates a date and time in GMT from its parts · *built-in* | ✓ | ✓ |
+| [`newInstanceGmt(Integer year, Integer month, Integer date)`](apex/system/datetime.md#newinstancegmtinteger-year-integer-month-integer-date) | Creates a date and time in GMT from its parts · *built-in* | ✓ | ✓ |
 | [`now()`](apex/system/datetime.md#now) | Current date and time · *built-in* | ✓ | ✓ |
 | [`parse(String datetimeString)`](apex/system/datetime.md#parsestring-datetimestring) | Converts text in the format of the user's locale to a date and time | ✓ | ✓ |
 | [`second()`](apex/system/datetime.md#second) | Second of the time · *built-in* | ✓ | ✓ |
@@ -231,8 +231,8 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 | --- | --- | :-: | :-: |
 | [`abs()`](apex/system/decimal.md#abs) | Number without its sign · *built-in* | ✓ | ✓ |
 | [`divide(Decimal divisor, Integer scale)`](apex/system/decimal.md#dividedecimal-divisor-integer-scale) | Divides two numbers and rounds the result to a number of decimal places · *built-in* | ✓ | ✓ |
-| [`doubleValue()`](apex/system/decimal.md#doublevalue) | Converts the number to a Double | ✓ | ✓ |
-| [`format()`](apex/system/decimal.md#format) | Number as text in the format of the user's locale: thousands separator and decimal comma or point | ✓ | ✓ |
+| [`doubleValue()`](apex/system/decimal.md#doublevalue) | Converts the number to a Double · *built-in* | ✓ | ✓ |
+| [`format()`](apex/system/decimal.md#format) | Number as text in the format of the user's locale: thousands separator and decimal comma or point · *built-in* | ✓ | ✓ |
 | [`intValue()`](apex/system/decimal.md#intvalue) | Whole number, the decimal places are cut off · *built-in* | ✓ | ✓ |
 | [`longValue()`](apex/system/decimal.md#longvalue) | Whole number of type Long, the decimal places are cut off · *built-in* | ✓ | ✓ |
 | [`pow(Integer exponent)`](apex/system/decimal.md#powinteger-exponent) | Raises the number to a power · *built-in* | ✓ | ✓ |
@@ -242,8 +242,8 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 | [`setScale(Integer scale)`](apex/system/decimal.md#setscaleinteger-scale) | Rounds to a number of decimal places, 0.5 goes to the even digit · *built-in* | ✓ | ✓ |
 | [`stripTrailingZeros()`](apex/system/decimal.md#striptrailingzeros) | Removes zeros at the end of the decimal places | ✓ | ✓ |
 | [`toPlainString()`](apex/system/decimal.md#toplainstring) | Number as text without exponent · *built-in* | ✓ | ✓ |
-| [`valueOf(Double doubleToDecimal)`](apex/system/decimal.md#valueofdouble-doubletodecimal) | Converts text or another number to a decimal number | ✓ | ✓ |
-| [`valueOf(Long longToDecimal)`](apex/system/decimal.md#valueoflong-longtodecimal) | Converts text or another number to a decimal number | ✓ | ✓ |
+| [`valueOf(Double doubleToDecimal)`](apex/system/decimal.md#valueofdouble-doubletodecimal) | Converts text or another number to a decimal number · *built-in* | ✓ | ✓ |
+| [`valueOf(Long longToDecimal)`](apex/system/decimal.md#valueoflong-longtodecimal) | Converts text or another number to a decimal number · *built-in* | ✓ | ✓ |
 | [`valueOf(String stringToDecimal)`](apex/system/decimal.md#valueofstring-stringtodecimal) | Converts text or another number to a decimal number · *built-in* | ✓ | ✓ |
 
 ## System.DomainCreator
@@ -266,7 +266,7 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 
 | Method | What it does | Flow | REST |
 | --- | --- | :-: | :-: |
-| [`format()`](apex/system/double.md#format) | Number as text in the format of the user's locale | ✓ | ✓ |
+| [`format()`](apex/system/double.md#format) | Number as text in the format of the user's locale · *built-in* | ✓ | ✓ |
 | [`intValue()`](apex/system/double.md#intvalue) | Whole number, the decimal places are cut off · *built-in* | ✓ | ✓ |
 | [`longValue()`](apex/system/double.md#longvalue) | Whole number of type Long, the decimal places are cut off · *built-in* | ✓ | ✓ |
 | [`round()`](apex/system/double.md#round) | Rounds to the nearest whole number · *built-in* | ✓ | ✓ |
@@ -320,7 +320,7 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 
 | Method | What it does | Flow | REST |
 | --- | --- | :-: | :-: |
-| [`format()`](apex/system/integer.md#format) | Whole number as text in the format of the user's locale: thousands separator | ✓ | ✓ |
+| [`format()`](apex/system/integer.md#format) | Whole number as text in the format of the user's locale: thousands separator · *built-in* | ✓ | ✓ |
 | [`valueOf(String stringToInteger)`](apex/system/integer.md#valueofstring-stringtointeger) | Converts text to a whole number · *built-in* | ✓ | ✓ |
 
 ## System.Label
@@ -376,8 +376,8 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 
 | Method | What it does | Flow | REST |
 | --- | --- | :-: | :-: |
-| [`format()`](apex/system/long.md#format) | Large whole number as text in the format of the user's locale | ✓ | ✓ |
-| [`intValue()`](apex/system/long.md#intvalue) | Converts a Long to an Integer | ✓ | ✓ |
+| [`format()`](apex/system/long.md#format) | Large whole number as text in the format of the user's locale · *built-in* | ✓ | ✓ |
+| [`intValue()`](apex/system/long.md#intvalue) | Converts a Long to an Integer · *built-in* | ✓ | ✓ |
 | [`valueOf(String stringToLong)`](apex/system/long.md#valueofstring-stringtolong) | Converts text to a large whole number · *built-in* | ✓ | ✓ |
 
 ## System.Matcher
@@ -508,7 +508,7 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 
 | Method | What it does | Flow | REST |
 | --- | --- | :-: | :-: |
-| [`clone(Boolean preserveId, Boolean isDeepClone, Boolean preserveReadonlyTimestamps, Boolean preserveAutonumber)`](apex/system/sobject.md#cloneboolean-preserveid-boolean-isdeepclone-boolean-preservereadonlytimestamps-boolean-preserveautonumber) | Creates a copy of a record in memory, with or without ID and system dates | ✓ | – |
+| [`clone(Boolean preserveId, Boolean isDeepClone, Boolean preserveReadonlyTimestamps, Boolean preserveAutonumber)`](apex/system/sobject.md#cloneboolean-preserveid-boolean-isdeepclone-boolean-preservereadonlytimestamps-boolean-preserveautonumber) | Creates a copy of a record in memory, with or without ID and system dates · *built-in* | ✓ | – |
 | [`getCloneSourceId()`](apex/system/sobject.md#getclonesourceid) | ID of the record from which a record was cloned | ✓ | – |
 | [`getQuickActionName()`](apex/system/sobject.md#getquickactionname) | Name of the quick action that created the record | ✓ | – |
 | [`getSObject(String fieldName)`](apex/system/sobject.md#getsobjectstring-fieldname) | Related parent record of a record | ✓ | – |
@@ -533,10 +533,10 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 | [`codePointCount(Integer beginIndex, Integer endIndex)`](apex/system/string.md#codepointcountinteger-beginindex-integer-endindex) | Number of Unicode characters between two positions | ✓ | ✓ |
 | [`compareTo(String secondString)`](apex/system/string.md#comparetostring-secondstring) | Compares two texts: negative, 0 or positive, for sorting | ✓ | ✓ |
 | [`contains(String substring)`](apex/system/string.md#containsstring-substring) | Whether text contains another text, upper and lower case matter · *built-in* | ✓ | ✓ |
-| [`containsAny(String inputString)`](apex/system/string.md#containsanystring-inputstring) | Whether text contains at least one of the given characters | ✓ | ✓ |
+| [`containsAny(String inputString)`](apex/system/string.md#containsanystring-inputstring) | Whether text contains at least one of the given characters · *built-in* | ✓ | ✓ |
 | [`containsIgnoreCase(String substring)`](apex/system/string.md#containsignorecasestring-substring) | Whether text contains another text, upper and lower case do not matter · *built-in* | ✓ | ✓ |
-| [`containsNone(String inputString)`](apex/system/string.md#containsnonestring-inputstring) | Whether text contains none of the given characters | ✓ | ✓ |
-| [`containsOnly(String inputString)`](apex/system/string.md#containsonlystring-inputstring) | Whether text consists only of the given characters | ✓ | ✓ |
+| [`containsNone(String inputString)`](apex/system/string.md#containsnonestring-inputstring) | Whether text contains none of the given characters · *built-in* | ✓ | ✓ |
+| [`containsOnly(String inputString)`](apex/system/string.md#containsonlystring-inputstring) | Whether text consists only of the given characters · *built-in* | ✓ | ✓ |
 | [`containsWhitespace()`](apex/system/string.md#containswhitespace) | Whether text contains spaces, tabs or line breaks · *built-in* | ✓ | ✓ |
 | [`countMatches(String substring)`](apex/system/string.md#countmatchesstring-substring) | How often a text occurs in another text · *built-in* | ✓ | ✓ |
 | [`deleteWhitespace()`](apex/system/string.md#deletewhitespace) | Removes all spaces, tabs and line breaks · *built-in* | ✓ | ✓ |
@@ -622,7 +622,7 @@ All 502 methods of TIA 63.1.0. 483 of them work in Flow, 465 with REST, 483 in L
 | [`substringBefore(String separator)`](apex/system/string.md#substringbeforestring-separator) | Text before the first occurrence of a separator · *built-in* | ✓ | ✓ |
 | [`substringBeforeLast(String separator)`](apex/system/string.md#substringbeforelaststring-separator) | Text before the last occurrence of a separator · *built-in* | ✓ | ✓ |
 | [`substringBetween(String open, String close)`](apex/system/string.md#substringbetweenstring-open-string-close) | Text between two markers: extract a value from an email or a URL · *built-in* | ✓ | ✓ |
-| [`substringBetween(String tag)`](apex/system/string.md#substringbetweenstring-tag) | Text between two markers: extract a value from an email or a URL | ✓ | ✓ |
+| [`substringBetween(String tag)`](apex/system/string.md#substringbetweenstring-tag) | Text between two markers: extract a value from an email or a URL · *built-in* | ✓ | ✓ |
 | [`swapCase()`](apex/system/string.md#swapcase) | Changes upper case to lower case and the other way round | ✓ | ✓ |
 | [`toLowerCase()`](apex/system/string.md#tolowercase) | Changes all letters to lower case, optionally with the rules of a locale · *built-in* | ✓ | ✓ |
 | [`toLowerCase(String locale)`](apex/system/string.md#tolowercasestring-locale) | Changes all letters to lower case, optionally with the rules of a locale · *built-in* | ✓ | ✓ |

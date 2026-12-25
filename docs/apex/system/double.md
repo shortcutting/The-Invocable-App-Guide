@@ -19,7 +19,7 @@ TIA 63.1.0 offers **5 of 10** methods of this class. [Apex Reference Guide](http
 | `addError(Exception param1)` | `void` | – | ✓ | – | – | – | – | – | – | – |
 | `addError(String param1, Boolean param2)` | `void` | – | ✓ | – | – | – | – | – | – | – |
 | `addError(String param1)` | `void` | – | ✓ | – | – | – | – | – | – | – |
-| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`intValue()`](#intvalue) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`longValue()`](#longvalue) | `Long` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`round()`](#round) | `Long` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -42,6 +42,7 @@ Number as text in the format of the user's locale.
 | **Inputs** | `variableToApplyMethodOn` Double |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Double |
 | **Example** | `[{"variableToApplyMethodOn":1234567.891}]`<br>→ `"1,234,567.891"` |
+| **Built-in** | Text template with {!number}<br>writes all decimal places of the resource, for example 12,000.00 |
 
 ### `intValue()`
 

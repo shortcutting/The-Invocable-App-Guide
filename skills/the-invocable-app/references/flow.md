@@ -104,6 +104,18 @@ One element for all fields that change:
 
 So filter bad values before the action, for example with a decision and `REGEX({!text}, "-?[0-9]+")`, and add a fault path to the action and to the element that saves.
 
+## Frequent tasks without TIA
+
+These solutions were tested in a scratch org.
+
+| Task                                                                             | In Flow                                                                                                                                                                                       |
+| -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Add business days, only weekends matter                                          | Formula `{!date} - MAX(0, MOD({!date} - DATE(1900, 1, 8), 7) - 4) + {!days} + 2 * FLOOR((MIN(4, MOD({!date} - DATE(1900, 1, 8), 7)) + {!days}) / 5)`                                          |
+| Count business days between two dates, only weekends matter, both dates included | Formula `5 * (FLOOR(({!date2} - DATE(1900, 1, 7)) / 7) - FLOOR(({!date} - DATE(1900, 1, 8)) / 7)) + MIN(5, MOD({!date2} - DATE(1900, 1, 7), 7)) - MIN(5, MOD({!date} - DATE(1900, 1, 8), 7))` |
+| Write a number or a date and time in the format of the user                      | Text template with the resource. A date without a time gets the name of the month                                                                                                             |
+| Remove duplicates from a collection                                              | Loop. In an Assignment element, remove the current item from a second collection with `RemoveAll` and put it there again with `Add`                                                           |
+| Copy a record                                                                    | Assignment of the record to a second record variable, then an empty ID, then Create Records                                                                                                   |
+
 ## Frequent tasks
 
 | Task                         | Method                                              | Notes                                                                                                                                                                                    |

@@ -38,7 +38,7 @@ Every method takes a list and returns a list. One call can therefore process man
 
 ## Do you need it?
 
-Not always. For <!--n:builtin-->233<!--/n--> of the <!--n:flow-->483<!--/n--> Flow actions, Flow has a formula, a resource or an element that returns the same. This documentation names it for each method. Read [Do I need TIA?](when-to-use.md) before you install the package.
+Not always. For <!--n:builtin-->250<!--/n--> of the <!--n:flow-->483<!--/n--> Flow actions, Flow has a formula, a resource or an element that returns the same. This documentation names it for each method. Read [Do I need TIA?](when-to-use.md) before you install the package.
 
 ## What else you find here
 

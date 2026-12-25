@@ -27,7 +27,7 @@ TIA 63.1.0 offers **9 of 44** methods of this class. [Apex Reference Guide](http
 | [`addError(String fieldName, String errorMsg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject.html#adderrorfieldname-errormsg) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`clear()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject.html#clear) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | `clone()` | `SObject` | – | ✓ | ✓ | – | – | – | – | – | – |
-| [`clone(Boolean preserveId, Boolean isDeepClone, Boolean preserveReadonlyTimestamps, Boolean preserveAutonumber)`](#cloneboolean-preserveid-boolean-isdeepclone-boolean-preservereadonlytimestamps-boolean-preserveautonumber) | `SObject` | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | ✓ | – |
+| [`clone(Boolean preserveId, Boolean isDeepClone, Boolean preserveReadonlyTimestamps, Boolean preserveAutonumber)`](#cloneboolean-preserveid-boolean-isdeepclone-boolean-preservereadonlytimestamps-boolean-preserveautonumber) | `SObject` | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | ✓ | ✓ |
 | [`clone(Boolean preserveId, Boolean isDeepClone, Boolean preserveReadonlyTimestamps)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject.html#clonepreserveid-isdeepclone-preservereadonlytimestamps) | `SObject` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`clone(Boolean preserveId, Boolean isDeepClone)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject.html#clonepreserveid-isdeepclone) | `SObject` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`clone(Boolean preserveId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject.html#clonepreserveid) | `SObject` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -75,6 +75,7 @@ Creates a copy of a record in memory, with or without ID and system dates.
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSObjectClone587e7.callAuraEnabledCacheable` or `.callAuraEnabled` |
 | **Inputs** | `variableToApplyMethodOn` SObject<br>`preserveId` Boolean<br>`isDeepClone` Boolean<br>`preserveReadonlyTimestamps` Boolean<br>`preserveAutonumber` Boolean |
 | **Outputs** | `result` SObject<br>`variableMethodAppliedOn` SObject |
+| **Built-in** | Assignment element that copies the record to a second record variable<br>with an empty ID, the copy can be created as a new record |
 
 ### `getCloneSourceId()`
 

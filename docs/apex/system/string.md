@@ -30,10 +30,10 @@ TIA 63.1.0 offers **122 of 131** methods of this class. [Apex Reference Guide](h
 | [`codePointCount(Integer beginIndex, Integer endIndex)`](#codepointcountinteger-beginindex-integer-endindex) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`compareTo(String secondString)`](#comparetostring-secondstring) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`contains(String substring)`](#containsstring-substring) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`containsAny(String inputString)`](#containsanystring-inputstring) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`containsAny(String inputString)`](#containsanystring-inputstring) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`containsIgnoreCase(String substring)`](#containsignorecasestring-substring) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`containsNone(String inputString)`](#containsnonestring-inputstring) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`containsOnly(String inputString)`](#containsonlystring-inputstring) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`containsNone(String inputString)`](#containsnonestring-inputstring) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [`containsOnly(String inputString)`](#containsonlystring-inputstring) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`containsWhitespace()`](#containswhitespace) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`countMatches(String substring)`](#countmatchesstring-substring) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`deleteWhitespace()`](#deletewhitespace) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -122,7 +122,7 @@ TIA 63.1.0 offers **122 of 131** methods of this class. [Apex Reference Guide](h
 | [`substringBefore(String separator)`](#substringbeforestring-separator) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`substringBeforeLast(String separator)`](#substringbeforelaststring-separator) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`substringBetween(String open, String close)`](#substringbetweenstring-open-string-close) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`substringBetween(String tag)`](#substringbetweenstring-tag) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`substringBetween(String tag)`](#substringbetweenstring-tag) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`swapCase()`](#swapcase) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`template(Map<String, Object> valueMap)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-string.html#templatevaluemap)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`toLowerCase()`](#tolowercase) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -312,6 +312,7 @@ Whether text contains at least one of the given characters.
 | **Inputs** | `variableToApplyMethodOn` String<br>`inputString` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","inputString":"xyzo"}]`<br>→ `true` |
+| **Built-in** | `REGEX(text, "(?s).*[" & characters & "].*")`<br>the characters ] [ \ ^ - need a backslash |
 
 ### `containsIgnoreCase(String substring)`
 
@@ -339,6 +340,7 @@ Whether text contains none of the given characters.
 | **Inputs** | `variableToApplyMethodOn` String<br>`inputString` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","inputString":"xyz"}]`<br>→ `true` |
+| **Built-in** | `NOT(REGEX(text, "(?s).*[" & characters & "].*"))`<br>the characters ] [ \ ^ - need a backslash |
 
 ### `containsOnly(String inputString)`
 
@@ -352,6 +354,7 @@ Whether text consists only of the given characters.
 | **Inputs** | `variableToApplyMethodOn` String<br>`inputString` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25","inputString":"0123456789-"}]`<br>→ `true` |
+| **Built-in** | `REGEX(text, "[" & characters & "]*")`<br>the characters ] [ \ ^ - need a backslash |
 
 ### `containsWhitespace()`
 
@@ -1527,6 +1530,7 @@ Text between two markers: extract a value from an email or a URL.
 | **Inputs** | `variableToApplyMethodOn` String<br>`tag` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"This is *important* today","tag":"*"}]`<br>→ `"important"` |
+| **Built-in** | `MID(text, FIND(tag, text) + LEN(tag), FIND(tag, text, FIND(tag, text) + LEN(tag)) - FIND(tag, text) - LEN(tag))`<br>only if the marker is in the text twice |
 
 ### `swapCase()`
 

@@ -23,8 +23,8 @@ TIA 63.1.0 offers **16 of 24** methods of this class. [Apex Reference Guide](htt
 | [`divide(Decimal divisor, Integer scale, System.RoundingMode roundingMode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-decimal.html#dividedivisor-scale-roundingmode) | `Decimal` | ✓ | – | ✓ | – | – | – | – | – | – |
 | [`divide(Decimal divisor, Integer scale)`](#dividedecimal-divisor-integer-scale) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `divide(Decimal param1, Integer param2, Object param3)` | `Decimal` | – | ✓ | – | – | – | – | – | – | – |
-| [`doubleValue()`](#doublevalue) | `Double` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`doubleValue()`](#doublevalue) | `Double` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [`format()`](#format) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`intValue()`](#intvalue) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`longValue()`](#longvalue) | `Long` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`pow(Integer exponent)`](#powinteger-exponent) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -36,8 +36,8 @@ TIA 63.1.0 offers **16 of 24** methods of this class. [Apex Reference Guide](htt
 | [`setScale(Integer scale)`](#setscaleinteger-scale) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`stripTrailingZeros()`](#striptrailingzeros) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`toPlainString()`](#toplainstring) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`valueOf(Double doubleToDecimal)`](#valueofdouble-doubletodecimal) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`valueOf(Long longToDecimal)`](#valueoflong-longtodecimal) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`valueOf(Double doubleToDecimal)`](#valueofdouble-doubletodecimal) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [`valueOf(Long longToDecimal)`](#valueoflong-longtodecimal) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`valueOf(String stringToDecimal)`](#valueofstring-stringtodecimal) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ## Methods with TIA
@@ -84,6 +84,7 @@ Converts the number to a Double.
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` Double<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":7.25}]`<br>→ `7.25` |
+| **Built-in** | The number itself<br>Flow has one data type for all numbers |
 
 ### `format()`
 
@@ -97,6 +98,7 @@ Number as text in the format of the user's locale: thousands separator and decim
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":1234567.891}]`<br>→ `"1,234,567.891"` |
+| **Built-in** | Text template with {!number}<br>writes all decimal places of the resource, for example 12,000.00 |
 
 ### `intValue()`
 
@@ -233,6 +235,7 @@ Converts text or another number to a decimal number.
 | **Inputs** | `doubleToDecimal` Double |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"doubleToDecimal":7.25}]`<br>→ `7.25` |
+| **Built-in** | The number itself<br>Flow has one data type for all numbers |
 
 ### `valueOf(Long longToDecimal)`
 
@@ -246,6 +249,7 @@ Converts text or another number to a decimal number.
 | **Inputs** | `longToDecimal` Long |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"longToDecimal":7}]`<br>→ `7` |
+| **Built-in** | The number itself<br>Flow has one data type for all numbers |
 
 ### `valueOf(String stringToDecimal)`
 

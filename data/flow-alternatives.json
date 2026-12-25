@@ -51,6 +51,11 @@
     "type": "combination",
     "use": "DAY(ADDMONTHS(DATE(year, month, 1), 1) - 1)"
   },
+  "System.Date.format/0": {
+    "type": "resource",
+    "use": "Text template with {!date}",
+    "note": "writes December 31, 2026 instead of 12/31/2026"
+  },
   "System.Date.isLeapYear/1": {
     "type": "combination",
     "use": "OR(MOD(year, 400) = 0, AND(MOD(year, 4) = 0, MOD(year, 100) <> 0))"
@@ -142,6 +147,10 @@
     "type": "combination",
     "use": "DAYOFYEAR(DATEVALUE(LEFT(TEXT(datetime), 10)))"
   },
+  "System.Datetime.format/0": {
+    "type": "resource",
+    "use": "Text template with {!datetime}"
+  },
   "System.Datetime.getTime/0": {
     "type": "formula",
     "use": "UNIXTIMESTAMP(datetime) * 1000",
@@ -184,6 +193,14 @@
     "use": "DATETIMEVALUE(TEXT(date) & \" \" & LEFT(TEXT(time), 8))",
     "note": "without milliseconds"
   },
+  "System.Datetime.newInstanceGmt/3": {
+    "type": "combination",
+    "use": "DATETIMEVALUE(DATE(year, month, day))"
+  },
+  "System.Datetime.newInstanceGmt/6": {
+    "type": "combination",
+    "use": "DATETIMEVALUE(DATE(year, month, day)) + (hour * 3600 + minute * 60 + second) / 86400"
+  },
   "System.Datetime.now/0": {
     "type": "formula",
     "use": "NOW()"
@@ -221,6 +238,16 @@
     "use": "ROUND(number / divisor, scale)",
     "note": "2.5 becomes 2 in Apex and 3 in the formula, because Apex rounds to the even number"
   },
+  "System.Decimal.doubleValue/0": {
+    "type": "resource",
+    "use": "The number itself",
+    "note": "Flow has one data type for all numbers"
+  },
+  "System.Decimal.format/0": {
+    "type": "resource",
+    "use": "Text template with {!number}",
+    "note": "writes all decimal places of the resource, for example 12,000.00"
+  },
   "System.Decimal.intValue/0": {
     "type": "formula",
     "use": "TRUNC(number, 0)"
@@ -247,6 +274,16 @@
     "type": "formula",
     "use": "TEXT(number)"
   },
+  "System.Decimal.valueOf(Double)": {
+    "type": "resource",
+    "use": "The number itself",
+    "note": "Flow has one data type for all numbers"
+  },
+  "System.Decimal.valueOf(Long)": {
+    "type": "resource",
+    "use": "The number itself",
+    "note": "Flow has one data type for all numbers"
+  },
   "System.Decimal.valueOf(String)": {
     "type": "formula",
     "use": "VALUE(text)"
@@ -258,6 +295,11 @@
   "System.DomainCreator.getOrgMyDomainHostname/0": {
     "type": "combination",
     "use": "MID({!$Api.Partner_Server_URL_680}, 9, FIND(\"/services\", {!$Api.Partner_Server_URL_680}) - 9)"
+  },
+  "System.Double.format/0": {
+    "type": "resource",
+    "use": "Text template with {!number}",
+    "note": "writes all decimal places of the resource, for example 12,000.00"
   },
   "System.Double.intValue/0": {
     "type": "formula",
@@ -290,6 +332,10 @@
     "use": "CASESAFEID(id)",
     "note": "converts to 18 characters, does not check the value"
   },
+  "System.Integer.format/0": {
+    "type": "resource",
+    "use": "Text template with {!number}"
+  },
   "System.Integer.valueOf(String)": {
     "type": "formula",
     "use": "VALUE(text)"
@@ -298,6 +344,15 @@
     "type": "resource",
     "use": "{!$Label.Name}",
     "note": "for a label that is known when you build the flow"
+  },
+  "System.Long.format/0": {
+    "type": "resource",
+    "use": "Text template with {!number}"
+  },
+  "System.Long.intValue/0": {
+    "type": "resource",
+    "use": "The number itself",
+    "note": "Flow has one data type for all numbers"
   },
   "System.Long.valueOf(String)": {
     "type": "formula",
@@ -421,6 +476,11 @@
     "type": "formula",
     "use": "REGEX(text, pattern)"
   },
+  "System.SObject.clone/4": {
+    "type": "resource",
+    "use": "Assignment element that copies the record to a second record variable",
+    "note": "with an empty ID, the copy can be created as a new record"
+  },
   "System.String.abbreviate/1": {
     "type": "combination",
     "use": "IF(LEN(text) > width, LEFT(text, width - 3) & \"...\", text)"
@@ -445,9 +505,24 @@
     "type": "formula",
     "use": "CONTAINS(text, search)"
   },
+  "System.String.containsAny/1": {
+    "type": "combination",
+    "use": "REGEX(text, \"(?s).*[\" & characters & \"].*\")",
+    "note": "the characters ] [ \\ ^ - need a backslash"
+  },
   "System.String.containsIgnoreCase/1": {
     "type": "combination",
     "use": "CONTAINS(LOWER(text), LOWER(search))"
+  },
+  "System.String.containsNone/1": {
+    "type": "combination",
+    "use": "NOT(REGEX(text, \"(?s).*[\" & characters & \"].*\"))",
+    "note": "the characters ] [ \\ ^ - need a backslash"
+  },
+  "System.String.containsOnly/1": {
+    "type": "combination",
+    "use": "REGEX(text, \"[\" & characters & \"]*\")",
+    "note": "the characters ] [ \\ ^ - need a backslash"
   },
   "System.String.containsWhitespace/0": {
     "type": "combination",
@@ -682,6 +757,11 @@
   "System.String.substringBeforeLast/1": {
     "type": "combination",
     "use": "IF(CONTAINS(text, search), LEFT(text, LEN(text) - FIND(REVERSE(search), REVERSE(text)) - LEN(search) + 1), text)"
+  },
+  "System.String.substringBetween/1": {
+    "type": "combination",
+    "use": "MID(text, FIND(tag, text) + LEN(tag), FIND(tag, text, FIND(tag, text) + LEN(tag)) - FIND(tag, text) - LEN(tag))",
+    "note": "only if the marker is in the text twice"
   },
   "System.String.substringBetween/2": {
     "type": "combination",
