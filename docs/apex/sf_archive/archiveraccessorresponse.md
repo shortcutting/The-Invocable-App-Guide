@@ -19,9 +19,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | `getErrorMessage()` | `String` | – | – | ✓ |
 | `getSearchResponseMap()` | `SF_Archive.ArchiverAccessorSearchResponse` | – | – | ✓ |
 | `getStatusCode()` | `Integer` | – | – | ✓ |
-| [`setBody(String jsonBody)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sf-archive-archiveraccessorresponse.html#setbodyjsonbody) | `void` | ✓ | – | ✓ |
-| [`setErrorMessage(String errorMessage)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sf-archive-archiveraccessorresponse.html#seterrormessageerrormessage) | `void` | ✓ | – | ✓ |
-| [`setStatusCode(Integer statusCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sf-archive-archiveraccessorresponse.html#setstatuscodestatuscode) | `void` | ✓ | – | ✓ |
+| [`setBody(String jsonBody)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sf-archive-archiveraccessorresponse.html#setbodyjsonbody)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | ✓ |
+| [`setErrorMessage(String errorMessage)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sf-archive-archiveraccessorresponse.html#seterrormessageerrormessage)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | ✓ |
+| [`setStatusCode(Integer statusCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sf-archive-archiveraccessorresponse.html#setstatuscodestatuscode)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | ✓ |
 
 ## Constructors
 

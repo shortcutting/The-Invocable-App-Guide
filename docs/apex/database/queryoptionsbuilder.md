@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`build()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptionsbuilder.html#build) | `Database.QueryOptions` | ✓ | ✓ | ✓ |
-| [`withDataspace(String value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptionsbuilder.html#withdataspacevalue) | `Database.QueryOptionsBuilder` | ✓ | ✓ | ✓ |
-| [`withExplicitNamespace(Boolean bool)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptionsbuilder.html#withexplicitnamespacebool) | `Database.QueryOptionsBuilder` | ✓ | ✓ | ✓ |
-| [`withHonorEmptyStrings(Boolean value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptionsbuilder.html#withhonoremptystringsbool) | `Database.QueryOptionsBuilder` | ✓ | ✓ | ✓ |
+| [`build()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptionsbuilder.html#build)<br>new in [Winter '27](../changes/winter-27.md) | `Database.QueryOptions` | ✓ | ✓ | ✓ |
+| [`withDataspace(String value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptionsbuilder.html#withdataspacevalue)<br>new in [Winter '27](../changes/winter-27.md) | `Database.QueryOptionsBuilder` | ✓ | ✓ | ✓ |
+| [`withExplicitNamespace(Boolean bool)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptionsbuilder.html#withexplicitnamespacebool)<br>new in [Winter '27](../changes/winter-27.md) | `Database.QueryOptionsBuilder` | ✓ | ✓ | ✓ |
+| [`withHonorEmptyStrings(Boolean value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptionsbuilder.html#withhonoremptystringsbool)<br>new in [Winter '27](../changes/winter-27.md) | `Database.QueryOptionsBuilder` | ✓ | ✓ | ✓ |

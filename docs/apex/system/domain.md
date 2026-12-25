@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getDomainType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domain.html#getdomaintype) | `System.DomainType` | ✓ | ✓ | ✓ |
-| [`getMyDomainName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domain.html#getmydomainname) | `String` | ✓ | ✓ | ✓ |
-| [`getPackageName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domain.html#getpackagename) | `String` | ✓ | ✓ | ✓ |
-| [`getSandboxName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domain.html#getsandboxname) | `String` | ✓ | ✓ | ✓ |
-| [`getSitesSubdomainName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domain.html#getsitessubdomainname) | `String` | ✓ | ✓ | ✓ |
+| [`getDomainType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domain.html#getdomaintype)<br>new in [Spring '22](../changes/spring-22.md) | `System.DomainType` | ✓ | ✓ | ✓ |
+| [`getMyDomainName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domain.html#getmydomainname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
+| [`getPackageName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domain.html#getpackagename)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
+| [`getSandboxName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domain.html#getsandboxname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
+| [`getSitesSubdomainName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domain.html#getsitessubdomainname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |

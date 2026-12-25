@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`clearMocks()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqltester.html) | `void` | ✓ | – | – |
-| [`enqueueMockRows(List<ConnectApi.QuerySqlRow> rows)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqltester.html) | `void` | ✓ | – | – |
-| [`isRunningTest()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqltester.html) | `Boolean` | ✓ | – | – |
-| [`setMockMetadata(List<ConnectApi.QuerySqlMetadataItem> metadata)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqltester.html) | `void` | ✓ | – | – |
-| [`setMockRows(List<ConnectApi.QuerySqlRow> rows)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqltester.html) | `void` | ✓ | – | – |
+| [`clearMocks()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqltester.html)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | – |
+| [`enqueueMockRows(List<ConnectApi.QuerySqlRow> rows)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqltester.html)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | – |
+| [`isRunningTest()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqltester.html)<br>new in [Summer '26](../changes/summer-26.md) | `Boolean` | ✓ | – | – |
+| [`setMockMetadata(List<ConnectApi.QuerySqlMetadataItem> metadata)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqltester.html)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | – |
+| [`setMockRows(List<ConnectApi.QuerySqlRow> rows)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqltester.html)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | – |

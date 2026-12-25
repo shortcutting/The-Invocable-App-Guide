@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`setLocationCode(String locationCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-addressresponse.html#setlocationcodelocationcode) | `void` | ✓ | ✓ | ✓ |
+| [`setLocationCode(String locationCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-addressresponse.html#setlocationcodelocationcode)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

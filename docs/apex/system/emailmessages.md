@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| `getFormattedThreadingToken(Id recordId)` | `String` | – | ✓ | ✓ |
-| `getRecordIdFromEmail(String subject, String textBody, String htmlBody)` | `Id` | – | ✓ | ✓ |
+| `getFormattedThreadingToken(Id recordId)`<br>new in [Spring '23](../changes/spring-23.md) | `String` | – | ✓ | ✓ |
+| `getRecordIdFromEmail(String subject, String textBody, String htmlBody)`<br>new in [Spring '23](../changes/spring-23.md) | `Id` | – | ✓ | ✓ |
 
 ## Constructors
 

@@ -15,12 +15,12 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`extract(compression.ZipEntry entry)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#extractentry) | `Blob` | ✓ | ✓ | ✓ |
-| [`extract(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#extractname) | `Blob` | ✓ | ✓ | ✓ |
-| [`getEntries()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#getentries) | `List<compression.ZipEntry>` | ✓ | ✓ | ✓ |
-| [`getEntriesMap()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#getentriesmap) | `Map<String,Compression.ZipEntry>` | ✓ | ✓ | ✓ |
-| [`getEntry(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#getentryname) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
-| [`getEntryNames()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#getentrynames) | `List<String>` | ✓ | ✓ | ✓ |
+| [`extract(compression.ZipEntry entry)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#extractentry)<br>new in [Spring '24](../changes/spring-24.md) | `Blob` | ✓ | ✓ | ✓ |
+| [`extract(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#extractname)<br>new in [Spring '24](../changes/spring-24.md) | `Blob` | ✓ | ✓ | ✓ |
+| [`getEntries()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#getentries)<br>new in [Spring '24](../changes/spring-24.md) | `List<compression.ZipEntry>` | ✓ | ✓ | ✓ |
+| [`getEntriesMap()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#getentriesmap)<br>new in [Spring '24](../changes/spring-24.md) | `Map<String,Compression.ZipEntry>` | ✓ | ✓ | ✓ |
+| [`getEntry(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#getentryname)<br>new in [Spring '24](../changes/spring-24.md) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
+| [`getEntryNames()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipreader.html#getentrynames)<br>new in [Spring '24](../changes/spring-24.md) | `List<String>` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

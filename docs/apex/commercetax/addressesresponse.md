@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`setShipFrom(commercetax.AddressResponse shipFrom)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-addressesresponse.html#setshipfromshipfrom) | `void` | ✓ | ✓ | ✓ |
-| [`setShipTo(commercetax.AddressResponse shipTo)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-addressesresponse.html#setshiptoshipto) | `void` | ✓ | ✓ | ✓ |
-| [`setSoldTo(commercetax.AddressResponse soldTo)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-addressesresponse.html#setsoldtosoldto) | `void` | ✓ | ✓ | ✓ |
+| [`setShipFrom(commercetax.AddressResponse shipFrom)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-addressesresponse.html#setshipfromshipfrom)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setShipTo(commercetax.AddressResponse shipTo)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-addressesresponse.html#setshiptoshipto)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setSoldTo(commercetax.AddressResponse soldTo)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-addressesresponse.html#setsoldtosoldto)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

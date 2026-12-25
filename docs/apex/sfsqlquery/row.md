@@ -15,30 +15,30 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getBoolean(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Boolean` | ✓ | – | ✓ |
-| [`getBoolean(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Boolean` | ✓ | – | ✓ |
-| [`getColumnIndex(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Integer` | ✓ | – | ✓ |
-| [`getDate(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Date` | ✓ | – | ✓ |
-| [`getDate(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Date` | ✓ | – | ✓ |
-| [`getDateTime(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Datetime` | ✓ | – | ✓ |
-| [`getDateTime(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Datetime` | ✓ | – | ✓ |
-| [`getDecimal(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Decimal` | ✓ | – | ✓ |
-| [`getDecimal(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Decimal` | ✓ | – | ✓ |
-| [`getDouble(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Double` | ✓ | – | ✓ |
-| [`getDouble(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Double` | ✓ | – | ✓ |
-| [`getInteger(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Integer` | ✓ | – | ✓ |
-| [`getInteger(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Integer` | ✓ | – | ✓ |
-| [`getList(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `List<Object>` | ✓ | – | ✓ |
-| [`getList(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `List<Object>` | ✓ | – | ✓ |
-| [`getLong(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Long` | ✓ | – | ✓ |
-| [`getLong(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Long` | ✓ | – | ✓ |
-| [`getObject(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Object` | ✓ | – | ✓ |
-| [`getObject(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Object` | ✓ | – | ✓ |
-| [`getRawRow()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `ConnectApi.QuerySqlRow` | ✓ | – | ✓ |
-| [`getString(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `String` | ✓ | – | ✓ |
-| [`getString(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `String` | ✓ | – | ✓ |
-| [`getTime(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Time` | ✓ | – | ✓ |
-| [`getTime(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html) | `Time` | ✓ | – | ✓ |
+| [`getBoolean(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Boolean` | ✓ | – | ✓ |
+| [`getBoolean(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Boolean` | ✓ | – | ✓ |
+| [`getColumnIndex(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Integer` | ✓ | – | ✓ |
+| [`getDate(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Date` | ✓ | – | ✓ |
+| [`getDate(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Date` | ✓ | – | ✓ |
+| [`getDateTime(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Datetime` | ✓ | – | ✓ |
+| [`getDateTime(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Datetime` | ✓ | – | ✓ |
+| [`getDecimal(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Decimal` | ✓ | – | ✓ |
+| [`getDecimal(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Decimal` | ✓ | – | ✓ |
+| [`getDouble(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Double` | ✓ | – | ✓ |
+| [`getDouble(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Double` | ✓ | – | ✓ |
+| [`getInteger(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Integer` | ✓ | – | ✓ |
+| [`getInteger(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Integer` | ✓ | – | ✓ |
+| [`getList(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `List<Object>` | ✓ | – | ✓ |
+| [`getList(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `List<Object>` | ✓ | – | ✓ |
+| [`getLong(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Long` | ✓ | – | ✓ |
+| [`getLong(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Long` | ✓ | – | ✓ |
+| [`getObject(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Object` | ✓ | – | ✓ |
+| [`getObject(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Object` | ✓ | – | ✓ |
+| [`getRawRow()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `ConnectApi.QuerySqlRow` | ✓ | – | ✓ |
+| [`getString(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | – | ✓ |
+| [`getString(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | – | ✓ |
+| [`getTime(Integer columnIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Time` | ✓ | – | ✓ |
+| [`getTime(String columnName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-row.html)<br>new in [Summer '26](../changes/summer-26.md) | `Time` | ✓ | – | ✓ |
 
 ## Constructors
 

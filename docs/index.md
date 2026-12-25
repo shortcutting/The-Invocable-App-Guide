@@ -43,6 +43,7 @@ Not always. For <!--n:builtin-->233<!--/n--> of the <!--n:flow-->483<!--/n--> Fl
 ## What else you find here
 
 - [Method finder](finder.md) and [Apex index](apex/index.md): <!--n:methods-->4,904<!--/n--> documented Apex methods, where Salesforce lists them and whether TIA offers them
+- [What is new in Apex](apex/changes/index.md): new classes and methods per Salesforce release since <!--n:firstrelease-->Winter '22<!--/n-->, <!--n:releasemethods-->36<!--/n--> methods in <!--n:release-->Winter '27<!--/n-->
 - [Recipes](recipes.md): eleven tested flows for common tasks
 - [Skill for coding agents](ai-agents.md#skill-for-coding-agents), [llms.txt](llms.txt) and [all methods as JSON](assets/data/tia-methods.json)
 

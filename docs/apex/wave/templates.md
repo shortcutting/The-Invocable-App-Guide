@@ -19,11 +19,11 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | `getSObject(String apiName)` | `Map<String,Object>` | – | ✓ | ✓ |
 | `getSObjects()` | `List<Map<String,Object>>` | – | ✓ | ✓ |
 | `getTemplate(String templateIdOrApiName, String filterGroup, String options)` | `Map<String,Object>` | – | ✓ | ✓ |
-| [`getTemplate(String templateIdOrApiName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-wave-templates.html#gettemplatetemplateidorapiname) | `Map<String,Object>` | ✓ | ✓ | ✓ |
+| [`getTemplate(String templateIdOrApiName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-wave-templates.html#gettemplatetemplateidorapiname)<br>new in [Spring '22](../changes/spring-22.md) | `Map<String,Object>` | ✓ | ✓ | ✓ |
 | `getTemplateConfig(String templateIdOrApiName, String filterGroup, Boolean disableApex, String options)` | `Map<String,Object>` | – | ✓ | ✓ |
-| [`getTemplateConfig(String templateIdOrApiName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-wave-templates.html#gettemplateconfigtemplateidorapiname) | `Map<String,Object>` | ✓ | ✓ | ✓ |
-| [`getTemplates()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-wave-templates.html#gettemplates) | `Map<String,Object>` | ✓ | ✓ | ✓ |
-| [`getTemplates(wave.TemplatesSearchOptions options)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-wave-templates.html#gettemplatesoptions) | `Map<String,Object>` | ✓ | ✓ | ✓ |
+| [`getTemplateConfig(String templateIdOrApiName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-wave-templates.html#gettemplateconfigtemplateidorapiname)<br>new in [Spring '22](../changes/spring-22.md) | `Map<String,Object>` | ✓ | ✓ | ✓ |
+| [`getTemplates()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-wave-templates.html#gettemplates)<br>new in [Spring '22](../changes/spring-22.md) | `Map<String,Object>` | ✓ | ✓ | ✓ |
+| [`getTemplates(wave.TemplatesSearchOptions options)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-wave-templates.html#gettemplatesoptions)<br>new in [Spring '22](../changes/spring-22.md) | `Map<String,Object>` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

@@ -15,12 +15,12 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getCustomErrorMessage()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#getcustomerrormessage) | `String` | ✓ | ✓ | ✓ |
-| [`getData()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#getdata) | `Object` | ✓ | ✓ | ✓ |
-| [`getToken()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#gettoken) | `String` | ✓ | ✓ | ✓ |
-| [`getTokenType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#gettokentype) | `Auth.OAuth2TokenExchangeType` | ✓ | ✓ | ✓ |
-| [`getUserData()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#getuserdata) | `Auth.UserData` | ✓ | ✓ | ✓ |
-| [`isValid()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#isvalid) | `Boolean` | ✓ | ✓ | ✓ |
+| [`getCustomErrorMessage()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#getcustomerrormessage)<br>new in [Spring '24](../changes/spring-24.md) | `String` | ✓ | ✓ | ✓ |
+| [`getData()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#getdata)<br>new in [Spring '24](../changes/spring-24.md) | `Object` | ✓ | ✓ | ✓ |
+| [`getToken()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#gettoken)<br>new in [Spring '24](../changes/spring-24.md) | `String` | ✓ | ✓ | ✓ |
+| [`getTokenType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#gettokentype)<br>new in [Spring '24](../changes/spring-24.md) | `Auth.OAuth2TokenExchangeType` | ✓ | ✓ | ✓ |
+| [`getUserData()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#getuserdata)<br>new in [Spring '24](../changes/spring-24.md) | `Auth.UserData` | ✓ | ✓ | ✓ |
+| [`isValid()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-tokenvalidationresult.html#isvalid)<br>new in [Spring '24](../changes/spring-24.md) | `Boolean` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

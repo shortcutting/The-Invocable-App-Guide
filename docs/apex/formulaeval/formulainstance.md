@@ -15,5 +15,5 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`evaluate(Object contextObject)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-formulaeval-formulainstance.html#evaluatecontextobject) | `Object` | ✓ | ✓ | ✓ |
-| [`getReferencedFields()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-formulaeval-formulainstance.html#getreferencedfields) | `Set<String>` | ✓ | ✓ | ✓ |
+| [`evaluate(Object contextObject)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-formulaeval-formulainstance.html#evaluatecontextobject)<br>new in [Spring '24](../changes/spring-24.md) | `Object` | ✓ | ✓ | ✓ |
+| [`getReferencedFields()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-formulaeval-formulainstance.html#getreferencedfields)<br>new in [Summer '24](../changes/summer-24.md) | `Set<String>` | ✓ | ✓ | ✓ |

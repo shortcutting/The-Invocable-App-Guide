@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getForm(String siteId, String formId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-marketingintegration-static-methods.html#getformsiteid-formid) | `ConnectApi.Form` | ✓ | ✓ | – |
-| [`saveForm(String siteId, ConnectApi.FormInput formInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-marketingintegration-static-methods.html#saveformsiteid-forminput) | `ConnectApi.Form` | ✓ | ✓ | – |
-| [`submitForm(String siteId, String formId, ConnectApi.FormSubmissionInput formSubmissionInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-marketingintegration-static-methods.html#submitformsiteid-formid-formsubmissioninput) | `ConnectApi.FormSubmission` | ✓ | ✓ | – |
+| [`getForm(String siteId, String formId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-marketingintegration-static-methods.html#getformsiteid-formid)<br>new in [Winter '22](../changes/winter-22.md) | `ConnectApi.Form` | ✓ | ✓ | – |
+| [`saveForm(String siteId, ConnectApi.FormInput formInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-marketingintegration-static-methods.html#saveformsiteid-forminput)<br>new in [Winter '22](../changes/winter-22.md) | `ConnectApi.Form` | ✓ | ✓ | – |
+| [`submitForm(String siteId, String formId, ConnectApi.FormSubmissionInput formSubmissionInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-marketingintegration-static-methods.html#submitformsiteid-formid-formsubmissioninput)<br>new in [Winter '22](../changes/winter-22.md) | `ConnectApi.FormSubmission` | ✓ | ✓ | – |
 
 ## Constructors
 

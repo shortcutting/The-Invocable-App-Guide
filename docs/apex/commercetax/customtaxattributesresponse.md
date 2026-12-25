@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`setData(Map<String, Object> data)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-customtaxattributesresponse.html#setdatadata) | `void` | ✓ | ✓ | ✓ |
+| [`setData(Map<String, Object> data)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-customtaxattributesresponse.html#setdatadata)<br>new in [Winter '26](../changes/winter-26.md) | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

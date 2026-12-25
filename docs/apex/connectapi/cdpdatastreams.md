@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`runDataStream(String recordIdOrDeveloperName, Boolean interactive)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpdatastreams-static-methods.html#rundatastreamrecordidordevelopername-interactive) | `ConnectApi.DataStreamActionResponse` | ✓ | ✓ | – |
+| [`runDataStream(String recordIdOrDeveloperName, Boolean interactive)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpdatastreams-static-methods.html#rundatastreamrecordidordevelopername-interactive)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.DataStreamActionResponse` | ✓ | ✓ | – |
 
 ## Constructors
 

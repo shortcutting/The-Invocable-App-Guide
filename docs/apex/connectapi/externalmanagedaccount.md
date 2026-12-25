@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getCommunitiesExternalManagedAccounts(String communityId, Boolean includeMyAccount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-externalmanagedaccount-static-methods.html#getcommunitiesexternalmanagedaccountscommunityid-includemyaccount) | `ConnectApi.ExternalManagedAccountCollectionOutput` | ✓ | ✓ | ✓ |
+| [`getCommunitiesExternalManagedAccounts(String communityId, Boolean includeMyAccount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-externalmanagedaccount-static-methods.html#getcommunitiesexternalmanagedaccountscommunityid-includemyaccount)<br>new in [Winter '22](../changes/winter-22.md) | `ConnectApi.ExternalManagedAccountCollectionOutput` | ✓ | ✓ | ✓ |
 | [`getCommunitiesExternalManagedAccounts(String communityId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-externalmanagedaccount-static-methods.html#getcommunitiesexternalmanagedaccountscommunityid) | `ConnectApi.ExternalManagedAccountCollectionOutput` | ✓ | ✓ | ✓ |
-| [`getExternalManagedAccounts(String webstoreId, Boolean includeMyAccount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-externalmanagedaccount-static-methods.html#getexternalmanagedaccountswebstoreid-includemyaccount) | `ConnectApi.ExternalManagedAccountCollectionOutput` | ✓ | ✓ | ✓ |
+| [`getExternalManagedAccounts(String webstoreId, Boolean includeMyAccount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-externalmanagedaccount-static-methods.html#getexternalmanagedaccountswebstoreid-includemyaccount)<br>new in [Winter '22](../changes/winter-22.md) | `ConnectApi.ExternalManagedAccountCollectionOutput` | ✓ | ✓ | ✓ |
 | [`getExternalManagedAccounts(String webstoreId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-externalmanagedaccount-static-methods.html#getexternalmanagedaccountswebstoreid) | `ConnectApi.ExternalManagedAccountCollectionOutput` | ✓ | ✓ | ✓ |
 
 ## Constructors

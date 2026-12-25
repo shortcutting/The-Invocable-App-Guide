@@ -15,12 +15,12 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`createActivation(ConnectApi.ActivationDefinitionInput input)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#createactivationinput) | `ConnectApi.Activation` | ✓ | ✓ | – |
-| [`deleteActivation(String activationId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#deleteactivationactivationid) | `void` | ✓ | ✓ | – |
-| [`getActivation(String activationId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#getactivationactivationid) | `ConnectApi.Activation` | ✓ | ✓ | – |
-| [`getActivations()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#getactivations) | `ConnectApi.ActivationCollection` | ✓ | ✓ | – |
-| [`getActivationsPaginated(Integer batchSize, Integer offset, String orderBy, String filters)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#getactivationspaginatedbatchsize-offset-orderby-filters) | `ConnectApi.ActivationCollection` | ✓ | ✓ | – |
-| [`updateActivation(String activationId, ConnectApi.ActivationDefinitionInput input)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#updateactivationactivationid-input) | `ConnectApi.Activation` | ✓ | ✓ | – |
+| [`createActivation(ConnectApi.ActivationDefinitionInput input)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#createactivationinput)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.Activation` | ✓ | ✓ | – |
+| [`deleteActivation(String activationId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#deleteactivationactivationid)<br>new in [Summer '25](../changes/summer-25.md) | `void` | ✓ | ✓ | – |
+| [`getActivation(String activationId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#getactivationactivationid)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.Activation` | ✓ | ✓ | – |
+| [`getActivations()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#getactivations)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.ActivationCollection` | ✓ | ✓ | – |
+| [`getActivationsPaginated(Integer batchSize, Integer offset, String orderBy, String filters)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#getactivationspaginatedbatchsize-offset-orderby-filters)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.ActivationCollection` | ✓ | ✓ | – |
+| [`updateActivation(String activationId, ConnectApi.ActivationDefinitionInput input)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivation-static-methods.html#updateactivationactivationid-input)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.Activation` | ✓ | ✓ | – |
 
 ## Constructors
 

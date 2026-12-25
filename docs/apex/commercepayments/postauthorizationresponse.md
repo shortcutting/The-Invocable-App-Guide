@@ -15,22 +15,22 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| `setAmount(Double amount)` | `void` | – | ✓ | ✓ |
-| `setAsync(Boolean async)` | `void` | – | ✓ | ✓ |
-| `setAuthorizationExpirationDate(Datetime authExpDate)` | `void` | – | ✓ | ✓ |
-| `setGatewayAuthCode(String gatewayAuthCode)` | `void` | – | ✓ | ✓ |
-| `setGatewayAvsCode(String gatewayAvsCode)` | `void` | – | ✓ | ✓ |
-| `setGatewayDate(Datetime gatewayDate)` | `void` | – | ✓ | ✓ |
-| `setGatewayMessage(String gatewayMessage)` | `void` | – | ✓ | ✓ |
-| `setGatewayReferenceDetails(String gatewayReferenceDetails)` | `void` | – | ✓ | ✓ |
-| `setGatewayReferenceNumber(String gatewayReferenceNumber)` | `void` | – | ✓ | ✓ |
-| `setGatewayResultCode(String gatewayResultCode)` | `void` | – | ✓ | ✓ |
-| `setGatewayResultCodeDescription(String gatewayResultCodeDescription)` | `void` | – | ✓ | ✓ |
-| `setPaymentMethodDetails(commercepayments.PaymentMethodDetailsResponse paymentMethodDetails)` | `void` | – | ✓ | ✓ |
-| `setPaymentMethodTokenizationResponse(commercepayments.PaymentMethodTokenizationResponse paymentMethodTokenizationResponse)` | `void` | – | ✓ | ✓ |
+| `setAmount(Double amount)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setAsync(Boolean async)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setAuthorizationExpirationDate(Datetime authExpDate)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setGatewayAuthCode(String gatewayAuthCode)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setGatewayAvsCode(String gatewayAvsCode)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setGatewayDate(Datetime gatewayDate)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setGatewayMessage(String gatewayMessage)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setGatewayReferenceDetails(String gatewayReferenceDetails)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setGatewayReferenceNumber(String gatewayReferenceNumber)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setGatewayResultCode(String gatewayResultCode)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setGatewayResultCodeDescription(String gatewayResultCodeDescription)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setPaymentMethodDetails(commercepayments.PaymentMethodDetailsResponse paymentMethodDetails)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setPaymentMethodTokenizationResponse(commercepayments.PaymentMethodTokenizationResponse paymentMethodTokenizationResponse)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
 | `setRetryCategory(commercepayments.RetryCategory retryCategory)` | `void` | – | ✓ | ✓ |
 | `setRetryDecision(commercepayments.RetryDecision retryDecision)` | `void` | – | ✓ | ✓ |
-| `setSalesforceResultCodeInfo(commercepayments.SalesforceResultCodeInfo salesforceResultCodeInfo)` | `void` | – | ✓ | ✓ |
+| `setSalesforceResultCodeInfo(commercepayments.SalesforceResultCodeInfo salesforceResultCodeInfo)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
 
 ## Constructors
 

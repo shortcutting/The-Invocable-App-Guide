@@ -15,12 +15,12 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`setAccountId(Id accountId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setaccountidaccountid) | `void` | ✓ | ✓ | ✓ |
-| [`setComments(String comments)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setcommentscomments) | `void` | ✓ | ✓ | ✓ |
-| [`setEmail(String email)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setemailemail) | `void` | ✓ | ✓ | ✓ |
-| [`setGatewayToken(String gatewayToken)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setgatewaytokengatewaytoken) | `void` | ✓ | ✓ | ✓ |
-| [`setGatewayTokenDetails(String gatewayTokenDetails)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setgatewaytokendetailsgatewaytokendetails) | `void` | ✓ | ✓ | ✓ |
-| [`setName(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setnamename) | `void` | ✓ | ✓ | ✓ |
+| [`setAccountId(Id accountId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setaccountidaccountid)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setComments(String comments)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setcommentscomments)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setEmail(String email)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setemailemail)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setGatewayToken(String gatewayToken)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setgatewaytokengatewaytoken)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setGatewayTokenDetails(String gatewayTokenDetails)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setgatewaytokendetailsgatewaytokendetails)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setName(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-alternativepaymentmethodresponse.html#setnamename)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

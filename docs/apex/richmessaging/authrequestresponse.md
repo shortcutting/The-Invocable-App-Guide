@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getAccessToken()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-richmessaging-authrequestresponse.html#getaccesstoken) | `String` | ✓ | ✓ | ✓ |
-| [`getAuthProviderName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-richmessaging-authrequestresponse.html#getauthprovidername) | `String` | ✓ | ✓ | ✓ |
-| [`getContextRecordId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-richmessaging-authrequestresponse.html#getcontextrecordid) | `String` | ✓ | ✓ | ✓ |
+| [`getAccessToken()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-richmessaging-authrequestresponse.html#getaccesstoken)<br>new in [Spring '23](../changes/spring-23.md) | `String` | ✓ | ✓ | ✓ |
+| [`getAuthProviderName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-richmessaging-authrequestresponse.html#getauthprovidername)<br>new in [Spring '23](../changes/spring-23.md) | `String` | ✓ | ✓ | ✓ |
+| [`getContextRecordId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-richmessaging-authrequestresponse.html#getcontextrecordid)<br>new in [Spring '23](../changes/spring-23.md) | `String` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

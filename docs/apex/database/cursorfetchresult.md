@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getNextIndex()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursorfetchresult.html#getnextindex) | `Integer` | ✓ | ✓ | ✓ |
-| [`getNumDeletedRecords()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursorfetchresult.html#getnumdeletedrecords) | `Integer` | ✓ | ✓ | ✓ |
-| [`getRecords()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursorfetchresult.html#getrecords) | `List<SObject>` | ✓ | ✓ | ✓ |
-| [`isDone()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursorfetchresult.html#isdone) | `Boolean` | ✓ | ✓ | ✓ |
+| [`getNextIndex()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursorfetchresult.html#getnextindex)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ |
+| [`getNumDeletedRecords()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursorfetchresult.html#getnumdeletedrecords)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ |
+| [`getRecords()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursorfetchresult.html#getrecords)<br>new in [Spring '26](../changes/spring-26.md) | `List<SObject>` | ✓ | ✓ | ✓ |
+| [`isDone()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursorfetchresult.html#isdone)<br>new in [Spring '26](../changes/spring-26.md) | `Boolean` | ✓ | ✓ | ✓ |

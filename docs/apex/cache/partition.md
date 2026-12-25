@@ -19,7 +19,7 @@ TIA 63.1.0 offers **2 of 31** methods of this class. [Apex Reference Guide](http
 | [`contains(String key)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-partition.html#containskey) | `Boolean` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`createFullyQualifiedKey(String namespace, String partition, String key)`](#createfullyqualifiedkeystring-namespace-string-partition-string-key) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`createFullyQualifiedPartition(String namespace, String partition)`](#createfullyqualifiedpartitionstring-namespace-string-partition) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`get(Set<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-partition.html#getkeys) | `Map<String, Object>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`get(Set<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-partition.html#getkeys)<br>new in [Spring '22](../changes/spring-22.md) | `Map<String, Object>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`get(String key)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-partition.html#getkey) | `Object` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`get(System.Type cacheBuilder, String key)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-partition.html#getcachebuilder-key) | `Object` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getAvgGetSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-partition.html#getavggetsize) | `Long` | ✓ | ✓ | ✓ | – | – | – | – | – | – |

@@ -16,10 +16,10 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`RuleDetailsResponse()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-ruledetailsresponse.html#ruledetailsresponse) | `void` | ✓ | ✓ | ✓ |
-| [`setNonTaxableRuleId(String nonTaxableRuleId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-ruledetailsresponse.html#setnontaxableruleidnontaxableruleid) | `void` | ✓ | ✓ | ✓ |
-| [`setNonTaxableType(String nonTaxableType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-ruledetailsresponse.html#setnontaxabletypenontaxabletype) | `void` | ✓ | ✓ | ✓ |
-| [`setRateRuleId(String rateRuleId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-ruledetailsresponse.html#setrateruleidrateruleid) | `void` | ✓ | ✓ | ✓ |
-| [`setRateSourceId(String rateSourceId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-ruledetailsresponse.html#setratesourceidratesourceid) | `void` | ✓ | ✓ | ✓ |
+| [`setNonTaxableRuleId(String nonTaxableRuleId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-ruledetailsresponse.html#setnontaxableruleidnontaxableruleid)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setNonTaxableType(String nonTaxableType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-ruledetailsresponse.html#setnontaxabletypenontaxabletype)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setRateRuleId(String rateRuleId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-ruledetailsresponse.html#setrateruleidrateruleid)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setRateSourceId(String rateSourceId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-ruledetailsresponse.html#setratesourceidratesourceid)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

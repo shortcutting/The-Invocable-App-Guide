@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getFlowApprovalProcessWithStatus(String relatedRecordId, List<String> processNames)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-flowapprovalprocesses-static-methods.html#getflowapprovalprocesswithstatusrelatedrecordid-processnames) | `ConnectApi.FlowApprovalProcessCollection` | ✓ | ✓ | ✓ |
+| [`getFlowApprovalProcessWithStatus(String relatedRecordId, List<String> processNames)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-flowapprovalprocesses-static-methods.html#getflowapprovalprocesswithstatusrelatedrecordid-processnames)<br>new in [Spring '26](../changes/spring-26.md) | `ConnectApi.FlowApprovalProcessCollection` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

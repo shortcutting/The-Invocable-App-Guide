@@ -16,7 +16,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`setAmount(Double amount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundresponse.html#setamountamount) | `void` | ✓ | ✓ | ✓ |
-| [`setAsync(Boolean async)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundresponse.html#setasyncasync) | `void` | ✓ | ✓ | ✓ |
+| [`setAsync(Boolean async)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundresponse.html#setasyncasync)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayAvsCode(String gatewayAvsCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundresponse.html#setgatewayavscodegatewayavscode) | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayDate(Datetime gatewayDate)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundresponse.html#setgatewaydategatewaydate) | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayMessage(String gatewayMessage)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundresponse.html#setgatewaymessagegatewaymessage) | `void` | ✓ | ✓ | ✓ |

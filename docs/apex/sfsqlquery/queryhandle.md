@@ -15,6 +15,6 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`create(String queryId, String dataspace)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-queryhandle.html) | `sfsqlquery.QueryHandle` | ✓ | – | ✓ |
-| [`withOffset(Long offset)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-queryhandle.html) | `sfsqlquery.QueryHandle` | ✓ | – | ✓ |
-| [`withWorkloadName(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-queryhandle.html) | `sfsqlquery.QueryHandle` | ✓ | – | ✓ |
+| [`create(String queryId, String dataspace)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-queryhandle.html)<br>new in [Summer '26](../changes/summer-26.md) | `sfsqlquery.QueryHandle` | ✓ | – | ✓ |
+| [`withOffset(Long offset)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-queryhandle.html)<br>new in [Summer '26](../changes/summer-26.md) | `sfsqlquery.QueryHandle` | ✓ | – | ✓ |
+| [`withWorkloadName(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-queryhandle.html)<br>new in [Summer '26](../changes/summer-26.md) | `sfsqlquery.QueryHandle` | ✓ | – | ✓ |

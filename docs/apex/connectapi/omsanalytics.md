@@ -15,11 +15,11 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| `getTextClassificationsBulkResults(List<String> ids)` | `ConnectApi.TextClassificationsBulkResultsOutputRepresentation` | – | ✓ | – |
-| `productsExpand(String scope, List<String> products, List<ConnectApi.ProductExpandType> expand)` | `ConnectApi.ProductsListOutputRepresentation` | – | ✓ | – |
-| `productsReturnRate(Integer pageParam, Integer pageSize, List<String> products)` | `ConnectApi.ProductReturnRateListOutputRepresentation` | – | ✓ | – |
-| `productsReturnRate(Integer pageParam, Integer pageSize)` | `ConnectApi.ProductReturnRateListOutputRepresentation` | – | ✓ | – |
-| `submitTextClassificationsRequest(ConnectApi.TextClassificationsInputRepresentation textClassificationsRequestInput, String llmType)` | `ConnectApi.TextClassificationsOutputRepresentation` | – | ✓ | – |
+| `getTextClassificationsBulkResults(List<String> ids)`<br>new in [Spring '24](../changes/spring-24.md) | `ConnectApi.TextClassificationsBulkResultsOutputRepresentation` | – | ✓ | – |
+| `productsExpand(String scope, List<String> products, List<ConnectApi.ProductExpandType> expand)`<br>new in [Spring '24](../changes/spring-24.md) | `ConnectApi.ProductsListOutputRepresentation` | – | ✓ | – |
+| `productsReturnRate(Integer pageParam, Integer pageSize, List<String> products)`<br>new in [Spring '24](../changes/spring-24.md) | `ConnectApi.ProductReturnRateListOutputRepresentation` | – | ✓ | – |
+| `productsReturnRate(Integer pageParam, Integer pageSize)`<br>new in [Spring '24](../changes/spring-24.md) | `ConnectApi.ProductReturnRateListOutputRepresentation` | – | ✓ | – |
+| `submitTextClassificationsRequest(ConnectApi.TextClassificationsInputRepresentation textClassificationsRequestInput, String llmType)`<br>new in [Spring '24](../changes/spring-24.md) | `ConnectApi.TextClassificationsOutputRepresentation` | – | ✓ | – |
 
 ## Constructors
 

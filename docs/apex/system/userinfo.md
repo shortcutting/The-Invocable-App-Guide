@@ -15,7 +15,7 @@ TIA 63.1.0 offers **21 of 23** methods of this class. [Apex Reference Guide](htt
 
 | Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [`getCurrentUvid()`](#getcurrentuvid) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getCurrentUvid()`](#getcurrentuvid)<br>new in [Spring '24](../changes/spring-24.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getDefaultCurrency()`](#getdefaultcurrency) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getFirstName()`](#getfirstname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`getLanguage()`](#getlanguage) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -34,7 +34,7 @@ TIA 63.1.0 offers **21 of 23** methods of this class. [Apex Reference Guide](htt
 | [`getUserName()`](#getusername) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`getUserRoleId()`](#getuserroleid) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`getUserType()`](#getusertype) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`hasPackageLicense(Id packageId)`](#haspackagelicenseid-packageid) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`hasPackageLicense(Id packageId)`](#haspackagelicenseid-packageid)<br>new in [Winter '22](../changes/winter-22.md) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`isCurrentUserLicensed(String namespace)`](#iscurrentuserlicensedstring-namespace) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`isCurrentUserLicensedForPackage(Id packageId)`](#iscurrentuserlicensedforpackageid-packageid) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`isMultiCurrencyOrganization()`](#ismulticurrencyorganization) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |

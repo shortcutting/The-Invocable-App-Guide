@@ -15,4 +15,4 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`commitTestOnly()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-integrationtest.html#committestonlydeveloper-preview) | `void` | ✓ | ✓ | ✓ |
+| [`commitTestOnly()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-integrationtest.html#committestonlydeveloper-preview)<br>new in [Summer '26](../changes/summer-26.md) (Developer Preview) | `void` | ✓ | ✓ | ✓ |

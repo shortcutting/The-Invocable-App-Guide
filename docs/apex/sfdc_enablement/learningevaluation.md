@@ -15,10 +15,10 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getDetails()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluation.html#getdetails) | `Map<String,Object>` | ✓ | ✓ | ✓ |
-| [`getLearningItemId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluation.html#getlearningitemid) | `String` | ✓ | ✓ | ✓ |
-| [`setDetails(Map<String,Object> details)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluation.html#setdetailsdetails) | `void` | ✓ | ✓ | ✓ |
-| [`setLearningItemId(String learningItemId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluation.html#setlearningitemidlearningitemid) | `void` | ✓ | ✓ | ✓ |
+| [`getDetails()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluation.html#getdetails)<br>new in [Summer '24](../changes/summer-24.md) | `Map<String,Object>` | ✓ | ✓ | ✓ |
+| [`getLearningItemId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluation.html#getlearningitemid)<br>new in [Summer '24](../changes/summer-24.md) | `String` | ✓ | ✓ | ✓ |
+| [`setDetails(Map<String,Object> details)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluation.html#setdetailsdetails)<br>new in [Summer '24](../changes/summer-24.md) | `void` | ✓ | ✓ | ✓ |
+| [`setLearningItemId(String learningItemId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluation.html#setlearningitemidlearningitemid)<br>new in [Summer '24](../changes/summer-24.md) | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

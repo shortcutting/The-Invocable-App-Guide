@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`createContract(ConnectApi.ContractInputRepresentation contractInputPayload)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-clm-static-methods.html#createcontractcontractinputpayload) | `ConnectApi.ContractOutputRepresentation` | ✓ | ✓ | – |
-| [`updateContract(ConnectApi.ContractInputRepresentation contractInputPayload)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-clm-static-methods.html#updatecontractcontractinputpayload) | `ConnectApi.ContractOutputRepresentation` | ✓ | ✓ | – |
+| [`createContract(ConnectApi.ContractInputRepresentation contractInputPayload)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-clm-static-methods.html#createcontractcontractinputpayload)<br>new in [Winter '23](../changes/winter-23.md) | `ConnectApi.ContractOutputRepresentation` | ✓ | ✓ | – |
+| [`updateContract(ConnectApi.ContractInputRepresentation contractInputPayload)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-clm-static-methods.html#updatecontractcontractinputpayload)<br>new in [Winter '23](../changes/winter-23.md) | `ConnectApi.ContractOutputRepresentation` | ✓ | ✓ | – |
 
 ## Constructors
 

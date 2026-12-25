@@ -16,16 +16,16 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`getAccountId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#getaccountid) | `Id` | ✓ | ✓ | ✓ |
-| `getAccountRecord()` | `SObject` | – | ✓ | ✓ |
-| `getBypassAccountDedupeCheck()` | `Boolean` | – | ✓ | ✓ |
-| `getBypassContactDedupeCheck()` | `Boolean` | – | ✓ | ✓ |
+| `getAccountRecord()`<br>new in Winter '24 or earlier | `SObject` | – | ✓ | ✓ |
+| `getBypassAccountDedupeCheck()`<br>new in Winter '24 or earlier | `Boolean` | – | ✓ | ✓ |
+| `getBypassContactDedupeCheck()`<br>new in Winter '24 or earlier | `Boolean` | – | ✓ | ✓ |
 | [`getContactId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#getcontactid) | `Id` | ✓ | ✓ | ✓ |
-| `getContactRecord()` | `SObject` | – | ✓ | ✓ |
+| `getContactRecord()`<br>new in Winter '24 or earlier | `SObject` | – | ✓ | ✓ |
 | [`getConvertedStatus()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#getconvertedstatus) | `String` | ✓ | ✓ | ✓ |
 | [`getLeadId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#getleadid) | `Id` | ✓ | ✓ | ✓ |
-| [`getOpportunityId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#getopportunityid) | `Id` | ✓ | ✓ | ✓ |
+| [`getOpportunityId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#getopportunityid)<br>new in [Spring '23](../changes/spring-23.md) | `Id` | ✓ | ✓ | ✓ |
 | [`getOpportunityName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#getopportunityname) | `String` | ✓ | ✓ | ✓ |
-| `getOpportunityRecord()` | `SObject` | – | ✓ | ✓ |
+| `getOpportunityRecord()`<br>new in Winter '24 or earlier | `SObject` | – | ✓ | ✓ |
 | [`getOwnerId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#getownerid) | `Id` | ✓ | ✓ | ✓ |
 | [`getRelatedPersonAccountId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#getrelatedpersonaccountid) | `Id` | ✓ | ✓ | ✓ |
 | [`getRelatedPersonAccountRecord()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#getrelatedpersonaccountrecord) | `SObject` | ✓ | ✓ | ✓ |
@@ -33,17 +33,17 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | [`isOverwriteLeadSource()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#isoverwriteleadsource) | `Boolean` | ✓ | ✓ | ✓ |
 | [`isSendNotificationEmail()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#issendnotificationemail) | `Boolean` | ✓ | ✓ | ✓ |
 | [`setAccountId(ID accountId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#setaccountidaccountid) | `Void` | ✓ | ✓ | ✓ |
-| `setAccountRecord(SObject param1)` | `void` | – | ✓ | ✓ |
-| `setBypassAccountDedupeCheck(Boolean param1)` | `void` | – | ✓ | ✓ |
-| `setBypassContactDedupeCheck(Boolean param1)` | `void` | – | ✓ | ✓ |
+| `setAccountRecord(SObject param1)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setBypassAccountDedupeCheck(Boolean param1)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
+| `setBypassContactDedupeCheck(Boolean param1)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
 | [`setContactId(ID contactId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#setcontactidcontactid) | `Void` | ✓ | ✓ | ✓ |
-| `setContactRecord(SObject param1)` | `void` | – | ✓ | ✓ |
+| `setContactRecord(SObject param1)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
 | [`setConvertedStatus(String status)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#setconvertedstatusstatus) | `Void` | ✓ | ✓ | ✓ |
 | [`setDoNotCreateOpportunity(Boolean createOpportunity)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#setdonotcreateopportunitycreateopportunity) | `Void` | ✓ | ✓ | ✓ |
 | [`setLeadId(ID leadId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#setleadidleadid) | `Void` | ✓ | ✓ | ✓ |
 | [`setOpportunityId(ID opportunityId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#setopportunityidopportunityid) | `Void` | ✓ | ✓ | ✓ |
 | [`setOpportunityName(String opportunityName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#setopportunitynameopportunityname) | `Void` | ✓ | ✓ | ✓ |
-| `setOpportunityRecord(SObject param1)` | `void` | – | ✓ | ✓ |
+| `setOpportunityRecord(SObject param1)`<br>new in Winter '24 or earlier | `void` | – | ✓ | ✓ |
 | [`setOverwriteLeadSource(Boolean overwriteLeadSource)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#setoverwriteleadsourceoverwriteleadsource) | `Void` | ✓ | ✓ | ✓ |
 | [`setOwnerId(ID ownerId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#setowneridownerid) | `Void` | ✓ | ✓ | ✓ |
 | [`setRelatedPersonAccountId(ID relatedPersonAccountId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-dml-convertlead.html#setrelatedpersonaccountidrelatedpersonaccountid) | `Void` | ✓ | ✓ | ✓ |

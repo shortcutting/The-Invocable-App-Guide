@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getAccountId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergrouprequest.html#getaccountid) | `String` | ✓ | ✓ | ✓ |
-| [`getRequestContextParameters()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergrouprequest.html#getrequestcontextparameters) | `Map<String,Object>` | ✓ | ✓ | ✓ |
-| [`getStoreId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergrouprequest.html#getstoreid) | `String` | ✓ | ✓ | ✓ |
+| [`getAccountId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergrouprequest.html#getaccountid)<br>new in [Summer '25](../changes/summer-25.md) | `String` | ✓ | ✓ | ✓ |
+| [`getRequestContextParameters()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergrouprequest.html#getrequestcontextparameters)<br>new in [Summer '25](../changes/summer-25.md) | `Map<String,Object>` | ✓ | ✓ | ✓ |
+| [`getStoreId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergrouprequest.html#getstoreid)<br>new in [Summer '25](../changes/summer-25.md) | `String` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

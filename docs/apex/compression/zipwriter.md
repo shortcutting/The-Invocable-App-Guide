@@ -15,18 +15,18 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`addEntry(compression.ZipEntry prototype)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#addentryprototype) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
-| [`addEntry(String name, Blob data)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#addentryname-data) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
-| [`addEntry(String name, String comment, Datetime modTime, Compression.Method method, Blob data)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#addentryname-comment-modtime-method-data) | `Compression.ZipEntry` | ✓ | ✓ | ✓ |
-| [`getArchive()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getarchive) | `Blob` | ✓ | ✓ | ✓ |
-| [`getEntries()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getentries) | `List<Compression.ZipEntry>` | ✓ | ✓ | ✓ |
-| [`getEntry(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getentryname) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
-| [`getEntryNames()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getentrynames) | `Set<String>` | ✓ | ✓ | ✓ |
-| [`getLevel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getlevel) | `compression.Level` | ✓ | ✓ | ✓ |
-| [`getMethod()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getmethod) | `compression.Method` | ✓ | ✓ | ✓ |
-| [`removeEntry(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#removeentryname) | `void` | ✓ | ✓ | ✓ |
-| [`setLevel(compression.Level value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#setlevellevel) | `compression.ZipWriter` | ✓ | ✓ | ✓ |
-| [`setMethod(compression.Method value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#setmethodmethod) | `compression.ZipWriter` | ✓ | ✓ | ✓ |
+| [`addEntry(compression.ZipEntry prototype)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#addentryprototype)<br>new in [Spring '24](../changes/spring-24.md) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
+| [`addEntry(String name, Blob data)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#addentryname-data)<br>new in [Spring '24](../changes/spring-24.md) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
+| [`addEntry(String name, String comment, Datetime modTime, Compression.Method method, Blob data)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#addentryname-comment-modtime-method-data)<br>new in [Spring '25](../changes/spring-25.md) | `Compression.ZipEntry` | ✓ | ✓ | ✓ |
+| [`getArchive()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getarchive)<br>new in [Spring '24](../changes/spring-24.md) | `Blob` | ✓ | ✓ | ✓ |
+| [`getEntries()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getentries)<br>new in [Spring '24](../changes/spring-24.md) | `List<Compression.ZipEntry>` | ✓ | ✓ | ✓ |
+| [`getEntry(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getentryname)<br>new in [Spring '24](../changes/spring-24.md) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
+| [`getEntryNames()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getentrynames)<br>new in [Spring '25](../changes/spring-25.md) | `Set<String>` | ✓ | ✓ | ✓ |
+| [`getLevel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getlevel)<br>new in [Spring '24](../changes/spring-24.md) | `compression.Level` | ✓ | ✓ | ✓ |
+| [`getMethod()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#getmethod)<br>new in [Spring '24](../changes/spring-24.md) | `compression.Method` | ✓ | ✓ | ✓ |
+| [`removeEntry(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#removeentryname)<br>new in [Spring '24](../changes/spring-24.md) | `void` | ✓ | ✓ | ✓ |
+| [`setLevel(compression.Level value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#setlevellevel)<br>new in [Spring '24](../changes/spring-24.md) | `compression.ZipWriter` | ✓ | ✓ | ✓ |
+| [`setMethod(compression.Method value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipwriter.html#setmethodmethod)<br>new in [Spring '24](../changes/spring-24.md) | `compression.ZipWriter` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

@@ -15,22 +15,22 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`addInvocation()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#addinvocation) | `Invocable.Action` | ✓ | ✓ | ✓ |
-| [`clearInvocations()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#clearinvocations) | `Invocable.Action` | ✓ | ✓ | ✓ |
+| [`addInvocation()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#addinvocation)<br>new in [Winter '23](../changes/winter-23.md) | `Invocable.Action` | ✓ | ✓ | ✓ |
+| [`clearInvocations()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#clearinvocations)<br>new in [Winter '23](../changes/winter-23.md) | `Invocable.Action` | ✓ | ✓ | ✓ |
 | [`clone()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#clone) | `Object` | ✓ | – | ✓ |
-| [`createCustomAction(String type, String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#createcustomactiontype-name) | `Invocable.Action` | ✓ | ✓ | ✓ |
-| [`createCustomAction(String type, String namespace, String name, String version)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#createcustomactiontype-namespace-name-version) | `Invocable.Action` | ✓ | ✓ | ✓ |
-| [`createCustomAction(String type, String namespace, String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#createcustomactiontype-namespace-name) | `Invocable.Action` | ✓ | ✓ | ✓ |
-| [`createStandardAction(String type, String version)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#createstandardactiontype-version) | `Invocable.Action` | ✓ | ✓ | ✓ |
-| [`createStandardAction(String type)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#createstandardactiontype) | `Invocable.Action` | ✓ | ✓ | ✓ |
-| [`getDescribe()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#getdescribe) | `List<Invocable.Action.DescribeResult>` | ✓ | ✓ | ✓ |
-| [`getName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#getname) | `String` | ✓ | ✓ | ✓ |
-| [`getNamespace()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#getnamespace) | `String` | ✓ | ✓ | ✓ |
-| [`getType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#gettype) | `String` | ✓ | ✓ | ✓ |
-| [`getVersion()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#getversion) | `String` | ✓ | ✓ | ✓ |
-| [`invoke()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#invoke) | `List<Invocable.Action.Result>` | ✓ | ✓ | ✓ |
-| [`isStandard()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#isstandard) | `Boolean` | ✓ | ✓ | ✓ |
-| [`setInvocationParameter(String parameterName, Object parameterValue)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#setinvocationparameterparametername-parametervalue) | `Invocable.Action` | ✓ | ✓ | ✓ |
-| `setInvocations(List invocations)` | `Invocable.Action` | – | ✓ | – |
+| [`createCustomAction(String type, String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#createcustomactiontype-name)<br>new in [Winter '23](../changes/winter-23.md) | `Invocable.Action` | ✓ | ✓ | ✓ |
+| [`createCustomAction(String type, String namespace, String name, String version)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#createcustomactiontype-namespace-name-version)<br>new in [Spring '26](../changes/spring-26.md) | `Invocable.Action` | ✓ | ✓ | ✓ |
+| [`createCustomAction(String type, String namespace, String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#createcustomactiontype-namespace-name)<br>new in [Winter '23](../changes/winter-23.md) | `Invocable.Action` | ✓ | ✓ | ✓ |
+| [`createStandardAction(String type, String version)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#createstandardactiontype-version)<br>new in [Spring '26](../changes/spring-26.md) | `Invocable.Action` | ✓ | ✓ | ✓ |
+| [`createStandardAction(String type)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#createstandardactiontype)<br>new in [Winter '23](../changes/winter-23.md) | `Invocable.Action` | ✓ | ✓ | ✓ |
+| [`getDescribe()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#getdescribe)<br>new in [Summer '26](../changes/summer-26.md) | `List<Invocable.Action.DescribeResult>` | ✓ | ✓ | ✓ |
+| [`getName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#getname)<br>new in [Winter '23](../changes/winter-23.md) | `String` | ✓ | ✓ | ✓ |
+| [`getNamespace()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#getnamespace)<br>new in [Winter '23](../changes/winter-23.md) | `String` | ✓ | ✓ | ✓ |
+| [`getType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#gettype)<br>new in [Winter '23](../changes/winter-23.md) | `String` | ✓ | ✓ | ✓ |
+| [`getVersion()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#getversion)<br>new in [Spring '26](../changes/spring-26.md) | `String` | ✓ | ✓ | ✓ |
+| [`invoke()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#invoke)<br>new in [Winter '23](../changes/winter-23.md) | `List<Invocable.Action.Result>` | ✓ | ✓ | ✓ |
+| [`isStandard()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#isstandard)<br>new in [Winter '23](../changes/winter-23.md) | `Boolean` | ✓ | ✓ | ✓ |
+| [`setInvocationParameter(String parameterName, Object parameterValue)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#setinvocationparameterparametername-parametervalue)<br>new in [Winter '23](../changes/winter-23.md) | `Invocable.Action` | ✓ | ✓ | ✓ |
+| `setInvocations(List invocations)`<br>new in [Winter '23](../changes/winter-23.md) | `Invocable.Action` | – | ✓ | – |
 | [`setInvocations(List<Map<String,ANY>> invocations)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action.html#setinvocationsinvocations) | `Invocable.Action` | ✓ | – | – |
 | `setInvocations(List<Map<String,Object>> invocations)` | `Invocable.Action` | – | – | ✓ |

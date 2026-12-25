@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`productDetails(String webstoreId, String skuOrProductId, String effectiveAccountId, String currencyCode, String locale)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-repricing-static-methods.html#productdetailswebstoreid-skuorproductid-effectiveaccountid-currencycode-locale) | `ConnectApi.ProductDetailsOutputRepresentation` | ✓ | ✓ | – |
-| [`searchProducts(String webstoreId, String searchTerm, Integer pageParam, Integer pageSize, String effectiveAccountId, String facets)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-repricing-static-methods.html#searchproductswebstoreid-searchterm-pageparam-pagesize-effectiveaccountid-facets) | `ConnectApi.ProductSearchOutputRepresentation` | ✓ | ✓ | – |
+| [`productDetails(String webstoreId, String skuOrProductId, String effectiveAccountId, String currencyCode, String locale)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-repricing-static-methods.html#productdetailswebstoreid-skuorproductid-effectiveaccountid-currencycode-locale)<br>new in [Summer '22](../changes/summer-22.md) | `ConnectApi.ProductDetailsOutputRepresentation` | ✓ | ✓ | – |
+| [`searchProducts(String webstoreId, String searchTerm, Integer pageParam, Integer pageSize, String effectiveAccountId, String facets)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-repricing-static-methods.html#searchproductswebstoreid-searchterm-pageparam-pagesize-effectiveaccountid-facets)<br>new in [Winter '24](../changes/winter-24.md) | `ConnectApi.ProductSearchOutputRepresentation` | ✓ | ✓ | – |
 
 ## Constructors
 

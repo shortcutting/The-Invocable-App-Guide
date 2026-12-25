@@ -20,8 +20,8 @@ TIA 63.1.0 offers **2 of 8** methods of this class. [Apex Reference Guide](https
 | [`addError(String errorMsg, Boolean escape)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-id.html#adderrorerrormsg-escape) | `Void` | ✓ | ✓ | – | – | – | – | – | – | – |
 | [`addError(String errorMsg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-id.html#adderrorerrormsg) | `Void` | ✓ | ✓ | – | – | – | – | – | – | – |
 | [`getSobjectType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-id.html#getsobjecttype) | `Schema.SObjectType` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`to15()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-id.html#to15) | `String` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`valueOf(String str, Boolean restoreCasing)`](#valueofstring-str-boolean-restorecasing) | `Id` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`to15()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-id.html#to15)<br>new in Winter '24 or earlier | `String` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`valueOf(String str, Boolean restoreCasing)`](#valueofstring-str-boolean-restorecasing)<br>new in [Spring '22](../changes/spring-22.md) | `Id` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`valueOf(String toID)`](#valueofstring-toid) | `ID` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ## Methods with TIA

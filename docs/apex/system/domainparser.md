@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`parse(String hostname)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domainparser.html#parsehostname) | `System.Domain` | ✓ | ✓ | ✓ |
-| [`parse(System.Url url)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domainparser.html#parseurl) | `System.Domain` | ✓ | ✓ | ✓ |
+| [`parse(String hostname)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domainparser.html#parsehostname)<br>new in [Spring '22](../changes/spring-22.md) | `System.Domain` | ✓ | ✓ | ✓ |
+| [`parse(System.Url url)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-domainparser.html#parseurl)<br>new in [Spring '22](../changes/spring-22.md) | `System.Domain` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

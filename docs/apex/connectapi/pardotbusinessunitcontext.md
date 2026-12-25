@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getBusinessUnitContext()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-pardotbusinessunitcontext-static-methods.html#getbusinessunitcontext) | `ConnectApi.PardotBusinessUnitContextOutput` | ✓ | ✓ | ✓ |
-| [`getBusinessUnitContextByIsCurrentStatus(Boolean isCurrent)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-pardotbusinessunitcontext-static-methods.html#getbusinessunitcontextbyiscurrentstatusiscurrent) | `ConnectApi.PardotBusinessUnitContextOutput` | ✓ | ✓ | ✓ |
+| [`getBusinessUnitContext()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-pardotbusinessunitcontext-static-methods.html#getbusinessunitcontext)<br>new in [Summer '22](../changes/summer-22.md) | `ConnectApi.PardotBusinessUnitContextOutput` | ✓ | ✓ | ✓ |
+| [`getBusinessUnitContextByIsCurrentStatus(Boolean isCurrent)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-pardotbusinessunitcontext-static-methods.html#getbusinessunitcontextbyiscurrentstatusiscurrent)<br>new in [Summer '22](../changes/summer-22.md) | `ConnectApi.PardotBusinessUnitContextOutput` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

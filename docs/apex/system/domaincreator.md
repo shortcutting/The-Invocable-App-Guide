@@ -15,17 +15,17 @@ TIA 63.1.0 offers **11 of 11** methods of this class. [Apex Reference Guide](htt
 
 | Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [`getContentHostname()`](#getcontenthostname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getExperienceCloudSitesBuilderHostname()`](#getexperiencecloudsitesbuilderhostname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getExperienceCloudSitesHostname()`](#getexperiencecloudsiteshostname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getExperienceCloudSitesLivePreviewHostname()`](#getexperiencecloudsiteslivepreviewhostname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getExperienceCloudSitesPreviewHostname()`](#getexperiencecloudsitespreviewhostname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getLightningContainerComponentHostname(String packageName)`](#getlightningcontainercomponenthostnamestring-packagename) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getLightningHostname()`](#getlightninghostname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`getOrgMyDomainHostname()`](#getorgmydomainhostname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`getSalesforceSitesHostname()`](#getsalesforcesiteshostname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getSetupHostname()`](#getsetuphostname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getVisualforceHostname(String packageName)`](#getvisualforcehostnamestring-packagename) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getContentHostname()`](#getcontenthostname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getExperienceCloudSitesBuilderHostname()`](#getexperiencecloudsitesbuilderhostname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getExperienceCloudSitesHostname()`](#getexperiencecloudsiteshostname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getExperienceCloudSitesLivePreviewHostname()`](#getexperiencecloudsiteslivepreviewhostname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getExperienceCloudSitesPreviewHostname()`](#getexperiencecloudsitespreviewhostname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getLightningContainerComponentHostname(String packageName)`](#getlightningcontainercomponenthostnamestring-packagename)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getLightningHostname()`](#getlightninghostname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [`getOrgMyDomainHostname()`](#getorgmydomainhostname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [`getSalesforceSitesHostname()`](#getsalesforcesiteshostname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getSetupHostname()`](#getsetuphostname)<br>new in [Winter '24](../changes/winter-24.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getVisualforceHostname(String packageName)`](#getvisualforcehostnamestring-packagename)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 
 ## Constructors
 

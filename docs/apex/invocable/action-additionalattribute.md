@@ -15,15 +15,15 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getApexClass()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getapexclass) | `String` | ✓ | ✓ | – |
-| [`getDataType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getdatatype) | `String` | ✓ | ✓ | – |
-| [`getIsCollection()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getiscollection) | `Boolean` | ✓ | ✓ | – |
-| [`getName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getname) | `String` | ✓ | ✓ | – |
-| [`getValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalue) | `Object` | ✓ | ✓ | – |
-| [`getValueAsBooleanList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueasbooleanlist) | `List<Boolean>` | ✓ | ✓ | – |
-| [`getValueAsDateList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueasdatelist) | `List<Date>` | ✓ | ✓ | – |
-| [`getValueAsDoubleList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueasdoublelist) | `List<Double>` | ✓ | ✓ | – |
-| [`getValueAsIntegerList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueasintegerlist) | `List<Integer>` | ✓ | ✓ | – |
-| [`getValueAsList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueaslist) | `List<ANY>` | ✓ | ✓ | – |
-| [`getValueAsLongList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueaslonglist) | `List<Long>` | ✓ | ✓ | – |
-| [`getValueAsStringList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueasstringlist) | `List<String>` | ✓ | ✓ | – |
+| [`getApexClass()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getapexclass)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getDataType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getdatatype)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getIsCollection()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getiscollection)<br>new in [Summer '26](../changes/summer-26.md) | `Boolean` | ✓ | ✓ | – |
+| [`getName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getname)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalue)<br>new in [Summer '26](../changes/summer-26.md) | `Object` | ✓ | ✓ | – |
+| [`getValueAsBooleanList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueasbooleanlist)<br>new in [Summer '26](../changes/summer-26.md) | `List<Boolean>` | ✓ | ✓ | – |
+| [`getValueAsDateList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueasdatelist)<br>new in [Summer '26](../changes/summer-26.md) | `List<Date>` | ✓ | ✓ | – |
+| [`getValueAsDoubleList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueasdoublelist)<br>new in [Summer '26](../changes/summer-26.md) | `List<Double>` | ✓ | ✓ | – |
+| [`getValueAsIntegerList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueasintegerlist)<br>new in [Summer '26](../changes/summer-26.md) | `List<Integer>` | ✓ | ✓ | – |
+| [`getValueAsList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueaslist)<br>new in [Summer '26](../changes/summer-26.md) | `List<ANY>` | ✓ | ✓ | – |
+| [`getValueAsLongList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueaslonglist)<br>new in [Summer '26](../changes/summer-26.md) | `List<Long>` | ✓ | ✓ | – |
+| [`getValueAsStringList()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-additionalattribute.html#getvalueasstringlist)<br>new in [Summer '26](../changes/summer-26.md) | `List<String>` | ✓ | ✓ | – |

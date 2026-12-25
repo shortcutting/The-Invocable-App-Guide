@@ -21,7 +21,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | [`getPath()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-sites-cookie.html#getpath) | `String` | ✓ | ✓ | ✓ |
 | [`getSameSite()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-sites-cookie.html#getsamesite) | `String` | ✓ | ✓ | ✓ |
 | [`getValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-sites-cookie.html#getvalue) | `String` | ✓ | ✓ | ✓ |
-| [`isHttpOnly()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-sites-cookie.html#ishttponly) | `Boolean` | ✓ | ✓ | ✓ |
+| [`isHttpOnly()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-sites-cookie.html#ishttponly)<br>new in [Spring '25](../changes/spring-25.md) | `Boolean` | ✓ | ✓ | ✓ |
 | [`isSecure()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-sites-cookie.html#issecure) | `Boolean` | ✓ | ✓ | ✓ |
 
 ## Constructors

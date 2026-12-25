@@ -16,7 +16,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`setAmount(Double amount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-authorizationresponse.html#setamountamount) | `void` | ✓ | ✓ | ✓ |
-| [`setAsync(Boolean async)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-authorizationresponse.html#setasyncasync) | `void` | ✓ | ✓ | ✓ |
+| [`setAsync(Boolean async)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-authorizationresponse.html#setasyncasync)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 | [`setAuthorizationExpirationDate(Datetime authExpDate)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-authorizationresponse.html#setauthorizationexpirationdateauthexpdate) | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayAuthCode(String gatewayAuthCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-authorizationresponse.html#setgatewayauthcodegatewayauthcode) | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayAvsCode(String gatewayAvsCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-authorizationresponse.html#setgatewayavscodegatewayavscode) | `void` | ✓ | ✓ | ✓ |

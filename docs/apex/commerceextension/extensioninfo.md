@@ -15,10 +15,10 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 | Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [`getClientApiVersion()`](#getclientapiversion) | `Double` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getCustomParameterField(String fieldName)`](#getcustomparameterfieldstring-fieldname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getLocaleString()`](#getlocalestring) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`isCustomParametersAvailable()`](#iscustomparametersavailable) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getClientApiVersion()`](#getclientapiversion)<br>new in Winter '24 or earlier | `Double` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getCustomParameterField(String fieldName)`](#getcustomparameterfieldstring-fieldname)<br>new in [Spring '24](../changes/spring-24.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getLocaleString()`](#getlocalestring)<br>new in Winter '24 or earlier | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`isCustomParametersAvailable()`](#iscustomparametersavailable)<br>new in [Spring '24](../changes/spring-24.md) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 
 ## Constructors
 

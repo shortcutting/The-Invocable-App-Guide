@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`FetchOptimizationFiles(ConnectApi.fetchFilesInput fetchFilesInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-optimizationfiles-static-methods.html#fetchoptimizationfilesfetchfilesinput) | `ConnectApi.FetchFilesOutputRepresentation` | ✓ | ✓ | – |
+| [`FetchOptimizationFiles(ConnectApi.fetchFilesInput fetchFilesInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-optimizationfiles-static-methods.html#fetchoptimizationfilesfetchfilesinput)<br>new in [Summer '26](../changes/summer-26.md) | `ConnectApi.FetchFilesOutputRepresentation` | ✓ | ✓ | – |
 
 ## Constructors
 

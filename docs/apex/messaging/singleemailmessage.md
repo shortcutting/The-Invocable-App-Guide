@@ -19,13 +19,13 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | `getBccSender()` | `Boolean` | – | ✓ | ✓ |
 | `getCcAddresses()` | `List<String>` | – | ✓ | ✓ |
 | `getCharset()` | `String` | – | ✓ | ✓ |
-| [`getCustomHeaders()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#getcustomheaders) | `Map<String,String>` | ✓ | ✓ | ✓ |
+| [`getCustomHeaders()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#getcustomheaders)<br>new in [Summer '26](../changes/summer-26.md) | `Map<String,String>` | ✓ | ✓ | ✓ |
 | `getEmailPriority()` | `String` | – | ✓ | ✓ |
 | `getEntityAttachments()` | `List<String>` | – | ✓ | ✓ |
 | `getFileAttachments()` | `List<Messaging.EmailFileAttachment>` | – | ✓ | ✓ |
 | `getHtmlBody()` | `String` | – | ✓ | ✓ |
 | `getInReplyTo()` | `String` | – | ✓ | ✓ |
-| [`getOneClickPost()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#getoneclickpost) | `Boolean` | ✓ | ✓ | ✓ |
+| [`getOneClickPost()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#getoneclickpost)<br>new in [Spring '25](../changes/spring-25.md) | `Boolean` | ✓ | ✓ | ✓ |
 | `getOptOutPolicy()` | `String` | – | ✓ | ✓ |
 | `getOrgWideEmailAddressId()` | `Id` | – | ✓ | ✓ |
 | `getPlainTextBody()` | `String` | – | ✓ | ✓ |
@@ -49,14 +49,14 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | `setBccSender(Boolean param1)` | `void` | – | ✓ | ✓ |
 | [`setCcAddresses(String[] ccAddresses)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setccaddressesccaddresses) | `Void` | ✓ | ✓ | ✓ |
 | [`setCharset(String characterSet)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setcharsetcharacterset) | `Void` | ✓ | ✓ | ✓ |
-| [`setCustomHeaders(Map<String,String> customHeaders)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setcustomheaderscustomheaders) | `void` | ✓ | ✓ | ✓ |
+| [`setCustomHeaders(Map<String,String> customHeaders)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setcustomheaderscustomheaders)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | ✓ | ✓ |
 | [`setDocumentAttachments(ID[] documentIds)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setdocumentattachmentsdocumentids) | `Void` | ✓ | – | – |
 | `setEmailPriority(String param1)` | `void` | – | ✓ | ✓ |
 | [`setEntityAttachments(List<String> ids)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setentityattachmentsids) | `void` | ✓ | ✓ | ✓ |
 | [`setFileAttachments(EmailFileAttachment[] fileNames)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setfileattachmentsfilenames) | `Void` | ✓ | ✓ | ✓ |
 | [`setHtmlBody(String htmlBody)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#sethtmlbodyhtmlbody) | `Void` | ✓ | ✓ | ✓ |
 | [`setInReplyTo(String parentMessageIds)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setinreplytoparentmessageids) | `Void` | ✓ | ✓ | ✓ |
-| [`setOneClickPost(Boolean oneClickPost)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setoneclickpostoneclickpost) | `void` | ✓ | ✓ | ✓ |
+| [`setOneClickPost(Boolean oneClickPost)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setoneclickpostoneclickpost)<br>new in [Spring '25](../changes/spring-25.md) | `void` | ✓ | ✓ | ✓ |
 | [`setOptOutPolicy(String emailOptOutPolicy)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setoptoutpolicyemailoptoutpolicy) | `void` | ✓ | ✓ | ✓ |
 | [`setOrgWideEmailAddressId(ID emailAddressId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setorgwideemailaddressidemailaddressid) | `Void` | ✓ | ✓ | ✓ |
 | [`setPlainTextBody(String plainTextBody)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setplaintextbodyplaintextbody) | `Void` | ✓ | ✓ | ✓ |
@@ -70,8 +70,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | [`setToAddresses(String[] toAddresses)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#settoaddressestoaddresses) | `Void` | ✓ | ✓ | ✓ |
 | [`setTreatBodiesAsTemplate(Boolean treatAsTemplate)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#settreatbodiesastemplatetreatastemplate) | `void` | ✓ | ✓ | ✓ |
 | [`setTreatTargetObjectAsRecipient(Boolean treatAsRecipient)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#settreattargetobjectasrecipienttreatasrecipient) | `void` | ✓ | ✓ | ✓ |
-| [`setUnsubscribeComment(String unsubscribeComment)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setunsubscribecommentunsubscribecomment) | `void` | ✓ | ✓ | ✓ |
-| [`setUnsubscribeUrls(List<String> unsubscribeUrls)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setunsubscribeurlsunsubscribeurls) | `void` | ✓ | ✓ | ✓ |
+| [`setUnsubscribeComment(String unsubscribeComment)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setunsubscribecommentunsubscribecomment)<br>new in [Spring '25](../changes/spring-25.md) | `void` | ✓ | ✓ | ✓ |
+| [`setUnsubscribeUrls(List<String> unsubscribeUrls)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setunsubscribeurlsunsubscribeurls)<br>new in [Spring '25](../changes/spring-25.md) | `void` | ✓ | ✓ | ✓ |
 | `setUseSignature(Boolean param1)` | `void` | – | ✓ | ✓ |
 | [`setWhatId(ID whatId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html#setwhatidwhatid) | `Void` | ✓ | ✓ | ✓ |
 

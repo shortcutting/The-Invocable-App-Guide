@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| `generateThreadingMessageId(Id caseId)` | `String` | – | ✓ | ✓ |
+| `generateThreadingMessageId(Id caseId)`<br>new in [Winter '23](../changes/winter-23.md) | `String` | – | ✓ | ✓ |
 | `getCaseIdFromEmailHeaders(List<Messaging.InboundEmail.Header> headers)` | `Id` | – | ✓ | ✓ |
 | `getCaseIdFromEmailThreadId(String emailThreadId)` | `Id` | – | ✓ | ✓ |
 | `reparentFeedToCaseId(Id feedItemId, Id currentCaseId, Id correctCaseId)` | `Boolean` | – | ✓ | ✓ |

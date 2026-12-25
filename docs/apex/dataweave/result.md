@@ -15,5 +15,5 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-dataweave-result.html#getvalue) | `Object` | ✓ | ✓ | ✓ |
-| [`getValueAsString()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-dataweave-result.html#getvalueasstring) | `String` | ✓ | ✓ | ✓ |
+| [`getValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-dataweave-result.html#getvalue)<br>new in [Winter '24](../changes/winter-24.md) | `Object` | ✓ | ✓ | ✓ |
+| [`getValueAsString()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-dataweave-result.html#getvalueasstring)<br>new in [Winter '24](../changes/winter-24.md) | `String` | ✓ | ✓ | ✓ |

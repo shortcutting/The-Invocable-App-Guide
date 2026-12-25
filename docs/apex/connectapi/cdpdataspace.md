@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getAllDataSpaces(Integer batchSize, Integer offset, String orderBy)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpdataspace-static-methods.html#getalldataspacesbatchsize-offset-orderby) | `ConnectApi.DataSpaceCollectionRepresentation` | ✓ | ✓ | – |
-| [`getDataSpace(String idOrName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpdataspace-static-methods.html#getdataspaceidorname) | `ConnectApi.DataSpaceInfoRepresentation` | ✓ | ✓ | – |
+| [`getAllDataSpaces(Integer batchSize, Integer offset, String orderBy)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpdataspace-static-methods.html#getalldataspacesbatchsize-offset-orderby)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.DataSpaceCollectionRepresentation` | ✓ | ✓ | – |
+| [`getDataSpace(String idOrName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpdataspace-static-methods.html#getdataspaceidorname)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.DataSpaceInfoRepresentation` | ✓ | ✓ | – |
 
 ## Constructors
 

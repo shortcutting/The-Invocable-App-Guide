@@ -16,7 +16,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`deliver()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-eventbus-testbroker.html#deliver) | `void` | ✓ | ✓ | ✓ |
-| [`fail()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-eventbus-testbroker.html#fail) | `void` | ✓ | ✓ | ✓ |
+| [`fail()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-eventbus-testbroker.html#fail)<br>new in [Summer '23](../changes/summer-23.md) | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

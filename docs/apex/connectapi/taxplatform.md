@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`calculateTax(ConnectApi.CalculateTaxRequest calculateTax)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-taxplatform-static-methods.html#calculatetaxcalculatetax) | `ConnectApi.CalculateTaxResponse` | ✓ | ✓ | – |
+| [`calculateTax(ConnectApi.CalculateTaxRequest calculateTax)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-taxplatform-static-methods.html#calculatetaxcalculatetax)<br>new in [Summer '22](../changes/summer-22.md) | `ConnectApi.CalculateTaxResponse` | ✓ | ✓ | – |
 
 ## Constructors
 

@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getProviderName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commerceextension-resolution.html#getprovidername) | `String` | ✓ | ✓ | ✓ |
-| [`getResolutionState()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commerceextension-resolution.html#getresolutionstate) | `CommerceExtension.ResolutionStates` | ✓ | ✓ | ✓ |
+| [`getProviderName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commerceextension-resolution.html#getprovidername)<br>new in Winter '24 or earlier | `String` | ✓ | ✓ | ✓ |
+| [`getResolutionState()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commerceextension-resolution.html#getresolutionstate)<br>new in Winter '24 or earlier | `CommerceExtension.ResolutionStates` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

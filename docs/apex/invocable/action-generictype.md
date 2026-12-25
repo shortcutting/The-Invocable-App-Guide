@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getDescription()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-generictype.html#getdescription) | `String` | ✓ | ✓ | – |
-| [`getLabel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-generictype.html#getlabel) | `String` | ✓ | ✓ | – |
-| [`getName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-generictype.html#getname) | `String` | ✓ | ✓ | – |
-| [`getSuperType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-generictype.html#getsupertype) | `String` | ✓ | ✓ | – |
+| [`getDescription()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-generictype.html#getdescription)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getLabel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-generictype.html#getlabel)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-generictype.html#getname)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getSuperType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-generictype.html#getsupertype)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |

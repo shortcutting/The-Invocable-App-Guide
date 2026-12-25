@@ -15,12 +15,12 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getAdditionalAttributes()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getadditionalattributes) | `List<Invocable.Action.AdditionalAttribute>` | ✓ | ✓ | – |
-| [`getApexClass()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getapexclass) | `String` | ✓ | ✓ | – |
-| [`getDescription()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getdescription) | `String` | ✓ | ✓ | – |
-| [`getLabel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getlabel) | `String` | ✓ | ✓ | – |
-| [`getMaxOccurs()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getmaxoccurs) | `Integer` | ✓ | ✓ | – |
-| [`getName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getname) | `String` | ✓ | ✓ | – |
-| [`getPicklistValues()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getpicklistvalues) | `List<Invocable.Action.PicklistValue>` | ✓ | ✓ | – |
-| [`getSObjectType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getsobjecttype) | `String` | ✓ | ✓ | – |
-| [`getType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#gettype) | `String` | ✓ | ✓ | – |
+| [`getAdditionalAttributes()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getadditionalattributes)<br>new in [Summer '26](../changes/summer-26.md) | `List<Invocable.Action.AdditionalAttribute>` | ✓ | ✓ | – |
+| [`getApexClass()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getapexclass)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getDescription()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getdescription)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getLabel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getlabel)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getMaxOccurs()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getmaxoccurs)<br>new in [Summer '26](../changes/summer-26.md) | `Integer` | ✓ | ✓ | – |
+| [`getName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getname)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getPicklistValues()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getpicklistvalues)<br>new in [Summer '26](../changes/summer-26.md) | `List<Invocable.Action.PicklistValue>` | ✓ | ✓ | – |
+| [`getSObjectType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#getsobjecttype)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-outputparameter.html#gettype)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |

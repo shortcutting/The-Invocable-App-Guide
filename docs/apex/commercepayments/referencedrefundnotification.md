@@ -16,7 +16,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`setAmount(Double amount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundnotification.html#setamountamount) | `void` | ✓ | ✓ | ✓ |
-| [`setGatewayAvsCode(String gatewayAvsCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundnotification.html#setgatewayavscodegatewayavscode) | `void` | ✓ | ✓ | ✓ |
+| [`setGatewayAvsCode(String gatewayAvsCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundnotification.html#setgatewayavscodegatewayavscode)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayDate(Datetime gatewayDate)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundnotification.html#setgatewaydategatewaydate) | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayMessage(String gatewayMessage)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundnotification.html#setgatewaymessagegatewaymessage) | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayReferenceDetails(String gatewayReferenceDetails)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-referencedrefundnotification.html#setgatewayreferencedetailsgatewayreferencedetails) | `void` | ✓ | ✓ | ✓ |

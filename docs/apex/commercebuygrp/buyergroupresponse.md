@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getBuyerGroupIds()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergroupresponse.html#getbuyergroupids) | `Set<String>` | ✓ | ✓ | ✓ |
-| [`setBuyerGroupIds(Set<String> buyerGroupIds)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergroupresponse.html#setbuyergroupidsbuyergroupids) | `void` | ✓ | ✓ | ✓ |
-| [`setError(String errorMessage, String localizedErrorMessage)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergroupresponse.html#seterrorerrormessage-localizederrormessage) | `void` | ✓ | ✓ | ✓ |
+| [`getBuyerGroupIds()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergroupresponse.html#getbuyergroupids)<br>new in [Summer '25](../changes/summer-25.md) | `Set<String>` | ✓ | ✓ | ✓ |
+| [`setBuyerGroupIds(Set<String> buyerGroupIds)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergroupresponse.html#setbuyergroupidsbuyergroupids)<br>new in [Summer '25](../changes/summer-25.md) | `void` | ✓ | ✓ | ✓ |
+| [`setError(String errorMessage, String localizedErrorMessage)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergroupresponse.html#seterrorerrormessage-localizederrormessage)<br>new in [Summer '25](../changes/summer-25.md) | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

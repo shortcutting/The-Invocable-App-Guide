@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`evaluate(sfdc_enablement.LearningEvaluation learningEvaluation)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningitemevaluationhandler.html#evaluatelearningevaluation) | `sfdc_enablement.LearningEvaluationResult` | ✓ | ✓ | ✓ |
+| [`evaluate(sfdc_enablement.LearningEvaluation learningEvaluation)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningitemevaluationhandler.html#evaluatelearningevaluation)<br>new in [Summer '24](../changes/summer-24.md) | `sfdc_enablement.LearningEvaluationResult` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

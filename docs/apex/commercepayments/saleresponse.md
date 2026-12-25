@@ -16,7 +16,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`setAmount(Double amount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setamountamount) | `void` | ✓ | ✓ | ✓ |
-| [`setAsync(Boolean async)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setasyncasync) | `void` | ✓ | ✓ | ✓ |
+| [`setAsync(Boolean async)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setasyncasync)<br>new in [Winter '26](../changes/winter-26.md) | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayAvsCode(String gatewayAvsCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setgatewayavscodegatewayavscode) | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayDate(Datetime gatewayDate)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setgatewaydategatewaydate) | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayMessage(String gatewayMessage)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setgatewaymessagegatewaymessage) | `void` | ✓ | ✓ | ✓ |
@@ -25,8 +25,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | [`setGatewayResultCode(String gatewayResultCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setgatewayresultcodegatewayresultcode) | `void` | ✓ | ✓ | ✓ |
 | [`setGatewayResultCodeDescription(String gatewayResultCodeDescription)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setgatewayresultcodedescriptiongatewayresultcodedescription) | `void` | ✓ | ✓ | ✓ |
 | [`setPaymentMethodTokenizationResponse(commercepayments.PaymentMethodTokenizationResponse paymentMethodTokenizationResponse)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setpaymentmethodtokenizationresponsepaymentmethodtokenizationresponse) | `void` | ✓ | ✓ | ✓ |
-| [`setRetryCategory(commercepayments.RetryCategory retryCategory)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setretrycategoryretrycategory) | `void` | ✓ | ✓ | ✓ |
-| [`setRetryDecision(commercepayments.RetryDecision retryDecision)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setretrydecisionretrydecision) | `void` | ✓ | ✓ | ✓ |
+| [`setRetryCategory(commercepayments.RetryCategory retryCategory)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setretrycategoryretrycategory)<br>new in [Spring '26](../changes/spring-26.md) | `void` | ✓ | ✓ | ✓ |
+| [`setRetryDecision(commercepayments.RetryDecision retryDecision)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setretrydecisionretrydecision)<br>new in [Spring '26](../changes/spring-26.md) | `void` | ✓ | ✓ | ✓ |
 | [`setSalesforceResultCodeInfo(commercepayments.SalesforceResultCodeInfo salesforceResultCodeInfo)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-saleresponse.html#setsalesforceresultcodeinfosalesforceresultcodeinfo) | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors

@@ -15,5 +15,5 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`fromString(String str)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-uuid.html#fromstringstr) | `System.UUID` | ✓ | ✓ | ✓ |
-| [`randomUUID()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-uuid.html#randomuuid) | `System.UUID` | ✓ | ✓ | ✓ |
+| [`fromString(String str)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-uuid.html#fromstringstr)<br>new in [Spring '24](../changes/spring-24.md) | `System.UUID` | ✓ | ✓ | ✓ |
+| [`randomUUID()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-uuid.html#randomuuid)<br>new in [Spring '24](../changes/spring-24.md) | `System.UUID` | ✓ | ✓ | ✓ |

@@ -16,8 +16,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`clone()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#clone) | `Invocable.Action.Result` | ✓ | ✓ | – |
-| [`getAction()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#getaction) | `Invocable.Action` | ✓ | ✓ | – |
-| [`getErrors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#geterrors) | `List<Invocable.Action.Error>` | ✓ | ✓ | – |
-| [`getInvocationParameters()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#getinvocationparameters) | `Map<String,Object>` | ✓ | ✓ | – |
-| [`getOutputParameters()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#getoutputparameters) | `Map<String,Object>` | ✓ | ✓ | – |
-| [`isSuccess()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#issuccess) | `Boolean` | ✓ | ✓ | – |
+| [`getAction()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#getaction)<br>new in [Winter '23](../changes/winter-23.md) | `Invocable.Action` | ✓ | ✓ | – |
+| [`getErrors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#geterrors)<br>new in [Winter '23](../changes/winter-23.md) | `List<Invocable.Action.Error>` | ✓ | ✓ | – |
+| [`getInvocationParameters()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#getinvocationparameters)<br>new in [Winter '23](../changes/winter-23.md) | `Map<String,Object>` | ✓ | ✓ | – |
+| [`getOutputParameters()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#getoutputparameters)<br>new in [Winter '23](../changes/winter-23.md) | `Map<String,Object>` | ✓ | ✓ | – |
+| [`isSuccess()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-result.html#issuccess)<br>new in [Winter '23](../changes/winter-23.md) | `Boolean` | ✓ | ✓ | – |

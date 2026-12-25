@@ -16,8 +16,8 @@ TIA 63.1.0 offers **8 of 12** methods of this class. [Apex Reference Guide](http
 | Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`communitiesLanding()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-network.html#communitieslanding) | `System.PageReference` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`createExternalUserAsync(SObject user, SObject contact, SObject account)`](#createexternaluserasyncsobject-user-sobject-contact-sobject-account) | `String` | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | ✓ | – |
-| [`createRecordAsync(String processType, SObject mbObject)`](#createrecordasyncstring-processtype-sobject-mbobject) | `String` | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | ✓ | – |
+| [`createExternalUserAsync(SObject user, SObject contact, SObject account)`](#createexternaluserasyncsobject-user-sobject-contact-sobject-account)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | ✓ | – |
+| [`createRecordAsync(String processType, SObject mbObject)`](#createrecordasyncstring-processtype-sobject-mbobject)<br>new in [Summer '22](../changes/summer-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | ✓ | – |
 | `forwardToAuthPage(String startUrl, String displayType)` | `System.PageReference` | – | ✓ | ✓ | – | – | – | – | – | – |
 | [`forwardToAuthPage(String startUrl)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-network.html#forwardtoauthpagestarturl) | `System.PageReference` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getLoginUrl(String networkId)`](#getloginurlstring-networkid) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |

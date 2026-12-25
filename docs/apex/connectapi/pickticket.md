@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`distributePickedQuantities(ConnectApi.DistributePickedQuantitiesInputRepresentation distributePickedQuantitiesInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-pickticket-static-methods.html#distributepickedquantitiesdistributepickedquantitiesinput) | `ConnectApi.DistributePickedQuantitiesOutputRepresentation` | ✓ | – | – |
+| [`distributePickedQuantities(ConnectApi.DistributePickedQuantitiesInputRepresentation distributePickedQuantitiesInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-pickticket-static-methods.html#distributepickedquantitiesdistributepickedquantitiesinput)<br>new in [Summer '23](../changes/summer-23.md) | `ConnectApi.DistributePickedQuantitiesOutputRepresentation` | ✓ | – | – |
 
 ## Constructors
 

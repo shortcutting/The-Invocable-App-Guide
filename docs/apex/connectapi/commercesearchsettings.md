@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`createCommerceSearchIndex(String webstoreId, String indexBuildType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercesearchsettings-static-methods.html#createcommercesearchindexwebstoreid-indexbuildtype) | `ConnectApi.CommerceSearchIndex` | ✓ | ✓ | – |
+| [`createCommerceSearchIndex(String webstoreId, String indexBuildType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercesearchsettings-static-methods.html#createcommercesearchindexwebstoreid-indexbuildtype)<br>new in [Spring '23](../changes/spring-23.md) | `ConnectApi.CommerceSearchIndex` | ✓ | ✓ | – |
 | [`getCommerceSearchIndexes(String webstoreId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercesearchsettings-static-methods.html#getcommercesearchindexeswebstoreid) | `ConnectApi.CommerceSearchIndexCollection` | ✓ | ✓ | – |
-| [`getCommerceSearchIndexLogs(String webstoreId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercesearchsettings-static-methods.html#getcommercesearchindexlogswebstoreid) | `ConnectApi.CommerceSearchIndexLogCollection` | ✓ | ✓ | – |
+| [`getCommerceSearchIndexLogs(String webstoreId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercesearchsettings-static-methods.html#getcommercesearchindexlogswebstoreid)<br>new in [Spring '23](../changes/spring-23.md) | `ConnectApi.CommerceSearchIndexLogCollection` | ✓ | ✓ | – |
 | [`getSingleCommerceSearchIndex(String webstoreId, String indexId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercesearchsettings-static-methods.html#getcommercesearchindexwebstoreid-indexid) | `ConnectApi.CommerceSearchIndex` | ✓ | ✓ | – |
 
 ## Constructors

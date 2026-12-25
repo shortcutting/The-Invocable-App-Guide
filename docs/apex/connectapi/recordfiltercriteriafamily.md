@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`evaluateRecordsetFilterCriteria(ConnectApi.RecordsetFilterCriteriaInput recordsetFilterCriteriaInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-recordfiltercriteriafamily-static-methods.html#evaluaterecordsetfiltercriteriarecordsetfiltercriteriainput) | `ConnectApi.RecordsetFilterCriteriaCollection` | ✓ | ✓ | – |
+| [`evaluateRecordsetFilterCriteria(ConnectApi.RecordsetFilterCriteriaInput recordsetFilterCriteriaInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-recordfiltercriteriafamily-static-methods.html#evaluaterecordsetfiltercriteriarecordsetfiltercriteriainput)<br>new in [Spring '24](../changes/spring-24.md) | `ConnectApi.RecordsetFilterCriteriaCollection` | ✓ | ✓ | – |
 
 ## Constructors
 

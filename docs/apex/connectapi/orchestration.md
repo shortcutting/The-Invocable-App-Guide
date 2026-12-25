@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getOrchestrationInstance(String instanceId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-orchestration-static-methods.html#getorchestrationinstanceinstanceid) | `ConnectApi.OrchestrationInstance` | ✓ | ✓ | ✓ |
-| [`getOrchestrationInstanceCollection(String relatedRecordId, String relatedOrchestrationId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-orchestration-static-methods.html#getorchestrationinstancecollectionrelatedrecordid-relatedorchestrationid) | `ConnectApi.OrchestrationInstanceCollection` | ✓ | ✓ | ✓ |
-| [`getOrchestrationInstanceCollection(String relatedRecordId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-orchestration-static-methods.html#getorchestrationinstancecollectionrelatedrecordid) | `ConnectApi.OrchestrationInstanceCollection` | ✓ | ✓ | ✓ |
+| [`getOrchestrationInstance(String instanceId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-orchestration-static-methods.html#getorchestrationinstanceinstanceid)<br>new in [Spring '25](../changes/spring-25.md) | `ConnectApi.OrchestrationInstance` | ✓ | ✓ | ✓ |
+| [`getOrchestrationInstanceCollection(String relatedRecordId, String relatedOrchestrationId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-orchestration-static-methods.html#getorchestrationinstancecollectionrelatedrecordid-relatedorchestrationid)<br>new in [Spring '26](../changes/spring-26.md) | `ConnectApi.OrchestrationInstanceCollection` | ✓ | ✓ | ✓ |
+| [`getOrchestrationInstanceCollection(String relatedRecordId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-orchestration-static-methods.html#getorchestrationinstancecollectionrelatedrecordid)<br>new in [Spring '22](../changes/spring-22.md) | `ConnectApi.OrchestrationInstanceCollection` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

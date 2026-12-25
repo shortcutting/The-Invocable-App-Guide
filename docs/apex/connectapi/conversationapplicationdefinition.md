@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getConversationApplicationDefinition(String integrationName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-conversationapplicationdefinition-static-methods.html#getconversationapplicationdefinitionintegrationname) | `ConnectApi.ConversationApplicationDefinitionDetailRespresentation` | ✓ | ✓ | – |
+| [`getConversationApplicationDefinition(String integrationName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-conversationapplicationdefinition-static-methods.html#getconversationapplicationdefinitionintegrationname)<br>new in [Winter '23](../changes/winter-23.md) | `ConnectApi.ConversationApplicationDefinitionDetailRespresentation` | ✓ | ✓ | – |
 
 ## Constructors
 

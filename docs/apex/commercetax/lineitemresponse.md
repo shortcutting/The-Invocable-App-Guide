@@ -15,16 +15,16 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`setAddresses(commercetax.AddressesResponse addresses)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setaddressesaddresses) | `void` | ✓ | ✓ | ✓ |
-| [`setAmountDetails(commercetax.AmountDetailsResponse amountDetails)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setamountdetailsamountdetails) | `void` | ✓ | ✓ | ✓ |
-| [`setCustomTaxAttributes(commercetax.CustomTaxAttributesResponse customTaxAttributes)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setcustomtaxattributescustomtaxattributes) | `void` | ✓ | ✓ | ✓ |
-| [`setEffectiveDate(Datetime effectiveDate)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#seteffectivedateeffectivedate) | `void` | ✓ | ✓ | ✓ |
-| [`setIsTaxable(Boolean isTaxable)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setistaxableistaxable) | `void` | ✓ | ✓ | ✓ |
-| [`setLineNumber(String lineNumber)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setlinenumberlinenumber) | `void` | ✓ | ✓ | ✓ |
-| [`setProductCode(String productCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setproductcodeproductcode) | `void` | ✓ | ✓ | ✓ |
-| [`setQuantity(Double quantity)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setquantityquantity) | `void` | ✓ | ✓ | ✓ |
-| [`setTaxCode(String taxCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#settaxcodetaxcode) | `void` | ✓ | ✓ | ✓ |
-| [`setTaxes(List<commercetax.TaxDetailsResponse> taxes)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#settaxestaxes) | `void` | ✓ | ✓ | ✓ |
+| [`setAddresses(commercetax.AddressesResponse addresses)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setaddressesaddresses)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setAmountDetails(commercetax.AmountDetailsResponse amountDetails)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setamountdetailsamountdetails)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setCustomTaxAttributes(commercetax.CustomTaxAttributesResponse customTaxAttributes)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setcustomtaxattributescustomtaxattributes)<br>new in [Winter '26](../changes/winter-26.md) | `void` | ✓ | ✓ | ✓ |
+| [`setEffectiveDate(Datetime effectiveDate)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#seteffectivedateeffectivedate)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setIsTaxable(Boolean isTaxable)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setistaxableistaxable)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setLineNumber(String lineNumber)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setlinenumberlinenumber)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setProductCode(String productCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setproductcodeproductcode)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setQuantity(Double quantity)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#setquantityquantity)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTaxCode(String taxCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#settaxcodetaxcode)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTaxes(List<commercetax.TaxDetailsResponse> taxes)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-lineitemresponse.html#settaxestaxes)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

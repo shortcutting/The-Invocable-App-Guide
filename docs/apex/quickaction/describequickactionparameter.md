@@ -15,6 +15,6 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getParameterName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-quickaction-describequickactionparameter.html#getparametername) | `String` | ✓ | ✓ | ✓ |
-| [`getParameterType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-quickaction-describequickactionparameter.html#getparametertype) | `String` | ✓ | ✓ | ✓ |
-| [`getParameterValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-quickaction-describequickactionparameter.html#getparametervalue) | `String` | ✓ | ✓ | ✓ |
+| [`getParameterName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-quickaction-describequickactionparameter.html#getparametername)<br>new in [Spring '25](../changes/spring-25.md) | `String` | ✓ | ✓ | ✓ |
+| [`getParameterType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-quickaction-describequickactionparameter.html#getparametertype)<br>new in [Spring '25](../changes/spring-25.md) | `String` | ✓ | ✓ | ✓ |
+| [`getParameterValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-quickaction-describequickactionparameter.html#getparametervalue)<br>new in [Spring '25](../changes/spring-25.md) | `String` | ✓ | ✓ | ✓ |

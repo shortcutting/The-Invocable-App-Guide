@@ -7,7 +7,7 @@ description: All documented Apex classes and methods, where Salesforce lists the
 
 # Apex index
 
-630 documented Apex classes with 4,904 methods, compared across three sources of Salesforce and with TIA 63.1.0. Collected on 2026-12-25. If you look for a certain method, use the [method finder](../finder.md).
+630 documented Apex classes with 4,904 methods, compared across three sources of Salesforce and with TIA 63.1.0. Collected on 2026-12-25. If you look for a certain method, use the [method finder](../finder.md). The latest additions are in [What is new in Apex](changes/index.md).
 
 ## Columns
 
@@ -22,7 +22,7 @@ description: All documented Apex classes and methods, where Salesforce lists the
 | SOAP | TIA has a SOAP web service for the method |
 | Built-in | You do not need TIA: a formula, a resource or an element in Flow does the same |
 
-"In the platform" below a signature means that the guide and the other two sources name different types.
+"In the platform" below a signature means that the guide and the other two sources name different types. "New in" names the release that added the method, if that was Winter '22 or later. The list per release is in [What is new in Apex](changes/index.md).
 
 ## What the comparison shows
 

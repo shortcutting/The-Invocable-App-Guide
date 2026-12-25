@@ -15,13 +15,13 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getButtonClicked()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getbuttonclicked) | `String` | ✓ | ✓ | ✓ |
-| [`getOldSelectedValue(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getoldselectedvaluefieldid) | `String` | ✓ | ✓ | ✓ |
-| [`getOldSelectedValues(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getoldselectedvaluesfieldid) | `List<String>` | ✓ | ✓ | ✓ |
-| [`getOldStringValue(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getoldstringvaluefieldid) | `String` | ✓ | ✓ | ✓ |
-| [`getSelectedValue(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getselectedvaluefieldid) | `String` | ✓ | ✓ | ✓ |
-| [`getSelectedValues(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getselectedvaluesfieldid) | `List<String>` | ✓ | ✓ | ✓ |
-| [`getStringValue(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getstringvaluefieldid) | `String` | ✓ | ✓ | ✓ |
+| [`getButtonClicked()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getbuttonclicked)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
+| [`getOldSelectedValue(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getoldselectedvaluefieldid)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
+| [`getOldSelectedValues(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getoldselectedvaluesfieldid)<br>new in [Spring '22](../changes/spring-22.md) | `List<String>` | ✓ | ✓ | ✓ |
+| [`getOldStringValue(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getoldstringvaluefieldid)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
+| [`getSelectedValue(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getselectedvaluefieldid)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
+| [`getSelectedValues(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getselectedvaluesfieldid)<br>new in [Spring '22](../changes/spring-22.md) | `List<String>` | ✓ | ✓ | ✓ |
+| [`getStringValue(String fieldId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-submitformdata.html#getstringvaluefieldid)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

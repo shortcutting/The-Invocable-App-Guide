@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`logCustomInteraction(Object interactionLabel, Id interactionId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-isvpartners-appanalytics.html#logcustominteractioninteractionlabel-interactionid) | `void` | ✓ | ✓ | ✓ |
-| [`logCustomInteraction(Object interactionLabel, System.UUID interactionUuid)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-isvpartners-appanalytics.html#logcustominteractioninteractionlabel-interactionuuid) | `void` | ✓ | ✓ | ✓ |
-| [`logCustomInteraction(Object interactionLabel)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-isvpartners-appanalytics.html#logcustominteractioninteractionlabel) | `void` | ✓ | ✓ | ✓ |
+| [`logCustomInteraction(Object interactionLabel, Id interactionId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-isvpartners-appanalytics.html#logcustominteractioninteractionlabel-interactionid)<br>new in [Spring '24](../changes/spring-24.md) | `void` | ✓ | ✓ | ✓ |
+| [`logCustomInteraction(Object interactionLabel, System.UUID interactionUuid)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-isvpartners-appanalytics.html#logcustominteractioninteractionlabel-interactionuuid)<br>new in [Spring '24](../changes/spring-24.md) | `void` | ✓ | ✓ | ✓ |
+| [`logCustomInteraction(Object interactionLabel)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-isvpartners-appanalytics.html#logcustominteractioninteractionlabel)<br>new in [Spring '24](../changes/spring-24.md) | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

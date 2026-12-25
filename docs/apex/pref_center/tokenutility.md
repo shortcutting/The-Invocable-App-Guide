@@ -15,11 +15,11 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`generateToken(String tokenValue, pref_center.TokenType tokenType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-tokenutility.html#generatetokentokenvalue-tokentype) | `String` | ✓ | ✓ | ✓ |
-| [`generateToken(String tokenValue)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-tokenutility.html#generatetokentokenvalue) | `String` | ✓ | ✓ | ✓ |
+| [`generateToken(String tokenValue, pref_center.TokenType tokenType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-tokenutility.html#generatetokentokenvalue-tokentype)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
+| [`generateToken(String tokenValue)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-tokenutility.html#generatetokentokenvalue)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
 | `generateTokens(List<String> tokenValues, pref_center.TokenType tokenType, pref_center.DataCloudIdTokenType dataCloudIdTokenType)` | `Map<String,String>` | – | ✓ | ✓ |
-| [`generateTokens(List<String> tokenValues, pref_center.TokenType tokenType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-tokenutility.html#generatetokenstokenvalues-tokentype) | `Map<String,String>` | ✓ | ✓ | ✓ |
-| [`generateTokens(List<String> tokenValues)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-tokenutility.html#generatetokenstokenvalues) | `Map<String,String>` | ✓ | ✓ | ✓ |
+| [`generateTokens(List<String> tokenValues, pref_center.TokenType tokenType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-tokenutility.html#generatetokenstokenvalues-tokentype)<br>new in [Spring '22](../changes/spring-22.md) | `Map<String,String>` | ✓ | ✓ | ✓ |
+| [`generateTokens(List<String> tokenValues)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-tokenutility.html#generatetokenstokenvalues)<br>new in [Spring '22](../changes/spring-22.md) | `Map<String,String>` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

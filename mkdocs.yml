@@ -31,6 +31,7 @@ nav:
     - Reference:
           - TIA reference: tia-reference-guide.md
           - Apex index: apex/index.md
+          - What is new in Apex: apex/changes/index.md
     - Project:
           - Issues: https://github.com/shortcutting/The-Invocable-App-Guide/issues
           - Milestones: https://github.com/shortcutting/The-Invocable-App-Guide/milestones
@@ -38,7 +39,7 @@ nav:
           - TIA on AppExchange: https://appexchange.salesforce.com/appxListingDetail?listingId=fbb2c87d-242b-4766-9d64-b5ac376cea1c
           - Imprint: imprint.md
 
-# The pages of the Apex classes are linked from the index. In the navigation they would make each page several times larger.
+# The pages of the Apex classes and releases are linked from the index. In the navigation they would make each page several times larger.
 not_in_nav: |
     /apex/*/
 
@@ -86,7 +87,6 @@ theme:
         - content.tabs.link
         - content.tooltips
         - navigation.footer
-        - navigation.indexes
         - navigation.instant
         - navigation.instant.progress
         - navigation.path

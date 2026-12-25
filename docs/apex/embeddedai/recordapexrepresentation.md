@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`toRecordApexRep(String jsonString)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-embeddedai-recordapexrepresentation.html#torecordapexrepjsonstring) | `embeddedai.RecordApexRepresentation` | ✓ | ✓ | ✓ |
+| [`toRecordApexRep(String jsonString)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-embeddedai-recordapexrepresentation.html#torecordapexrepjsonstring)<br>new in [Spring '26](../changes/spring-26.md) | `embeddedai.RecordApexRepresentation` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getBuyerGroupIds(CommerceBuyGrp.BuyerGroupRequest request)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergroupevaluationservice.html#getbuyergroupidsrequest) | `CommerceBuyGrp.BuyerGroupResponse` | ✓ | ✓ | ✓ |
+| [`getBuyerGroupIds(CommerceBuyGrp.BuyerGroupRequest request)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercebuygrp-buyergroupevaluationservice.html#getbuyergroupidsrequest)<br>new in [Summer '25](../changes/summer-25.md) | `CommerceBuyGrp.BuyerGroupResponse` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

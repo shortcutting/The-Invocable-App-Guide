@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`create(ConnectApi.QuerySqlInput query, String dataspace)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlstatement.html) | `sfsqlquery.SqlStatement` | ✓ | – | ✓ |
-| [`create(String sql, String dataspace)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlstatement.html) | `sfsqlquery.SqlStatement` | ✓ | – | ✓ |
-| [`execute()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlstatement.html) | `sfsqlquery.SqlRowIterator` | ✓ | – | ✓ |
-| [`withWorkloadName(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlstatement.html) | `sfsqlquery.SqlStatement` | ✓ | – | ✓ |
+| [`create(ConnectApi.QuerySqlInput query, String dataspace)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlstatement.html)<br>new in [Summer '26](../changes/summer-26.md) | `sfsqlquery.SqlStatement` | ✓ | – | ✓ |
+| [`create(String sql, String dataspace)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlstatement.html)<br>new in [Summer '26](../changes/summer-26.md) | `sfsqlquery.SqlStatement` | ✓ | – | ✓ |
+| [`execute()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlstatement.html)<br>new in [Summer '26](../changes/summer-26.md) | `sfsqlquery.SqlRowIterator` | ✓ | – | ✓ |
+| [`withWorkloadName(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlstatement.html)<br>new in [Summer '26](../changes/summer-26.md) | `sfsqlquery.SqlStatement` | ✓ | – | ✓ |

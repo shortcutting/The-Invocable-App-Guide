@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getActivationExternalPlatforms()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationexternalplatform-static-methods.html#getactivationexternalplatforms) | `ConnectApi.ActivationExternalPlatformCollection` | ✓ | ✓ | – |
-| [`getActivationExternalPlatformsPaginated(Integer limit, Integer offset, String orderBy)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationexternalplatform-static-methods.html#getactivationexternalplatformspaginatedlimit-offset-orderby) | `ConnectApi.ActivationExternalPlatformCollection` | ✓ | ✓ | – |
+| [`getActivationExternalPlatforms()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationexternalplatform-static-methods.html#getactivationexternalplatforms)<br>new in [Spring '26](../changes/spring-26.md) | `ConnectApi.ActivationExternalPlatformCollection` | ✓ | ✓ | – |
+| [`getActivationExternalPlatformsPaginated(Integer limit, Integer offset, String orderBy)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationexternalplatform-static-methods.html#getactivationexternalplatformspaginatedlimit-offset-orderby)<br>new in [Spring '26](../changes/spring-26.md) | `ConnectApi.ActivationExternalPlatformCollection` | ✓ | ✓ | – |
 
 ## Constructors
 

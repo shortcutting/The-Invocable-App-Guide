@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`authorize(Id userId, Id ecAppId, Boolean isAdminApproved, Auth.InvocationContext context)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-externalclientappoauthhandler.html#authorizeuserid-ecappid-isadminapproved-context) | `Boolean` | ✓ | ✓ | ✓ |
-| [`customAttributes(Id userId, Id ecAppId, Map<String,String> formulaDefinedAttributes, Auth.InvocationContext context)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-externalclientappoauthhandler.html#customattributesuserid-ecappid-formuladefinedattributes-context) | `Map<String,String>` | ✓ | ✓ | ✓ |
-| [`refresh(Id userId, Id ecAppId, Auth.InvocationContext context)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-externalclientappoauthhandler.html#refreshuserid-ecappid-context) | `void` | ✓ | ✓ | ✓ |
+| [`authorize(Id userId, Id ecAppId, Boolean isAdminApproved, Auth.InvocationContext context)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-externalclientappoauthhandler.html#authorizeuserid-ecappid-isadminapproved-context)<br>new in [Summer '24](../changes/summer-24.md) | `Boolean` | ✓ | ✓ | ✓ |
+| [`customAttributes(Id userId, Id ecAppId, Map<String,String> formulaDefinedAttributes, Auth.InvocationContext context)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-externalclientappoauthhandler.html#customattributesuserid-ecappid-formuladefinedattributes-context)<br>new in [Summer '24](../changes/summer-24.md) | `Map<String,String>` | ✓ | ✓ | ✓ |
+| [`refresh(Id userId, Id ecAppId, Auth.InvocationContext context)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-externalclientappoauthhandler.html#refreshuserid-ecappid-context)<br>new in [Summer '24](../changes/summer-24.md) | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

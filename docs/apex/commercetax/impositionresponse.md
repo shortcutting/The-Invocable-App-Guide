@@ -15,10 +15,10 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`setId(String id)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-impositionresponse.html#setidid) | `void` | ✓ | ✓ | ✓ |
-| [`setName(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-impositionresponse.html#setnamename) | `void` | ✓ | ✓ | ✓ |
-| [`setSubType(String subType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-impositionresponse.html#setsubtypesubtype) | `void` | ✓ | ✓ | ✓ |
-| [`setType(String type)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-impositionresponse.html#settypetype) | `void` | ✓ | ✓ | ✓ |
+| [`setId(String id)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-impositionresponse.html#setidid)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setName(String name)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-impositionresponse.html#setnamename)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setSubType(String subType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-impositionresponse.html#setsubtypesubtype)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setType(String type)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-impositionresponse.html#settypetype)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

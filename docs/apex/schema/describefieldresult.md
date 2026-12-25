@@ -40,7 +40,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | [`getScale()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#getscale) | `Integer` | ✓ | ✓ | ✓ |
 | [`getSoapType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#getsoaptype) | `Schema.SoapType` | ✓ | ✓ | ✓ |
 | [`getSobjectField()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#getsobjectfield) | `Schema.SObjectField` | ✓ | ✓ | ✓ |
-| [`getSObjectType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#getsobjecttype) | `Schema.SObjectType` | ✓ | ✓ | ✓ |
+| [`getSObjectType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#getsobjecttype)<br>new in [Spring '23](../changes/spring-23.md) | `Schema.SObjectType` | ✓ | ✓ | ✓ |
 | [`getType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#gettype) | `Schema.DisplayType` | ✓ | ✓ | ✓ |
 | [`isAccessible()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#isaccessible) | `Boolean` | ✓ | ✓ | ✓ |
 | `isAggregatable()` | `Boolean` | – | ✓ | ✓ |
@@ -55,7 +55,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | [`isDependentPicklist()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#isdependentpicklist) | `Boolean` | ✓ | ✓ | ✓ |
 | [`isDeprecatedAndHidden()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#isdeprecatedandhidden) | `Boolean` | ✓ | ✓ | ✓ |
 | `isDisplayLocationInDecimal()` | `Boolean` | – | ✓ | ✓ |
-| [`isEncrypted()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#isencrypted) | `Boolean` | ✓ | ✓ | ✓ |
+| [`isEncrypted()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#isencrypted)<br>new in [Spring '23](../changes/spring-23.md) | `Boolean` | ✓ | ✓ | ✓ |
 | [`isExternalId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#isexternalid) | `Boolean` | ✓ | ✓ | ✓ |
 | [`isFilterable()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#isfilterable) | `Boolean` | ✓ | ✓ | ✓ |
 | [`isFormulaTreatNullNumberAsZero()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-fields-describe.html#isformulatreatnullnumberaszero) | `Boolean` | ✓ | ✓ | ✓ |

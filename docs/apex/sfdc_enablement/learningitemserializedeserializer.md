@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`deserialize(String serializedOutput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningitemserializedeserializer.html#deserializeserializedoutput) | `String` | ✓ | ✓ | ✓ |
-| [`serialize(String learningItemId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningitemserializedeserializer.html#serializelearningitemid) | `String` | ✓ | ✓ | ✓ |
+| [`deserialize(String serializedOutput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningitemserializedeserializer.html#deserializeserializedoutput)<br>new in [Winter '25](../changes/winter-25.md) | `String` | ✓ | ✓ | ✓ |
+| [`serialize(String learningItemId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningitemserializedeserializer.html#serializelearningitemid)<br>new in [Winter '25](../changes/winter-25.md) | `String` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

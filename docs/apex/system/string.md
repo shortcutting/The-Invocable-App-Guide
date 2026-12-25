@@ -124,7 +124,7 @@ TIA 63.1.0 offers **122 of 131** methods of this class. [Apex Reference Guide](h
 | [`substringBetween(String open, String close)`](#substringbetweenstring-open-string-close) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`substringBetween(String tag)`](#substringbetweenstring-tag) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`swapCase()`](#swapcase) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`template(Map<String, Object> valueMap)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-string.html#templatevaluemap) | `String` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`template(Map<String, Object> valueMap)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-string.html#templatevaluemap)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`toLowerCase()`](#tolowercase) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`toLowerCase(String locale)`](#tolowercasestring-locale) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`toUpperCase()`](#touppercase) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |

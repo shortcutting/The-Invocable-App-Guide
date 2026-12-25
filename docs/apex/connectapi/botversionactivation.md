@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getVersionActivationInfo(String botVersionId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-botversionactivation-static-methods.html#getversionactivationinfobotversionid) | `ConnectApi.BotVersionActivationInfo` | ✓ | ✓ | – |
-| [`updateVersionStatus(String botVersionId, ConnectApi.BotVersionActivationStatus status, ConnectApi.BotVersionActivationInput postBody)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-botversionactivation-static-methods.html#updateversionstatusbotversionid-status-postbody) | `ConnectApi.BotVersionActivationInfo` | ✓ | ✓ | – |
+| [`getVersionActivationInfo(String botVersionId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-botversionactivation-static-methods.html#getversionactivationinfobotversionid)<br>new in [Winter '23](../changes/winter-23.md) | `ConnectApi.BotVersionActivationInfo` | ✓ | ✓ | – |
+| [`updateVersionStatus(String botVersionId, ConnectApi.BotVersionActivationStatus status, ConnectApi.BotVersionActivationInput postBody)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-botversionactivation-static-methods.html#updateversionstatusbotversionid-status-postbody)<br>new in [Winter '23](../changes/winter-23.md) | `ConnectApi.BotVersionActivationInfo` | ✓ | ✓ | – |
 
 ## Constructors
 

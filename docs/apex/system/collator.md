@@ -15,5 +15,5 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`compare(String source, String target)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-collator.html#comparesource-target) | `Integer` | ✓ | ✓ | ✓ |
-| [`getInstance()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-collator.html#getinstance) | `System.Collator` | ✓ | ✓ | ✓ |
+| [`compare(String source, String target)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-collator.html#comparesource-target)<br>new in [Winter '24](../changes/winter-24.md) | `Integer` | ✓ | ✓ | ✓ |
+| [`getInstance()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-collator.html#getinstance)<br>new in [Winter '24](../changes/winter-24.md) | `System.Collator` | ✓ | ✓ | ✓ |

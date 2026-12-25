@@ -15,15 +15,15 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getComment()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getcomment) | `String` | ✓ | ✓ | ✓ |
-| [`getCompressedSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getcompressedsize) | `Long` | ✓ | ✓ | ✓ |
-| [`getContent()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getcontent) | `Blob` | ✓ | ✓ | ✓ |
-| [`getCrc()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getcrc) | `Long` | ✓ | ✓ | ✓ |
-| [`getLastModifiedTime()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getlastmodifiedtime) | `Datetime` | ✓ | ✓ | ✓ |
-| [`getMethod()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getmethod) | `compression.Method` | ✓ | ✓ | ✓ |
-| [`getName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getname) | `String` | ✓ | ✓ | ✓ |
-| [`getUncompressedSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getuncompressedsize) | `Long` | ✓ | ✓ | ✓ |
-| [`setComment(String comment)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#setcommentcomment) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
-| [`setContent(Blob blob)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#setcontentblob) | `Compression.ZipEntry` | ✓ | ✓ | ✓ |
-| [`setLastModifiedTime(Datetime modTime)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#setlastmodifiedtimemodtime) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
-| [`setMethod(Compression.Method method)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#setmethodmethod) | `Compression.ZipEntry` | ✓ | ✓ | ✓ |
+| [`getComment()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getcomment)<br>new in [Spring '24](../changes/spring-24.md) | `String` | ✓ | ✓ | ✓ |
+| [`getCompressedSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getcompressedsize)<br>new in [Spring '24](../changes/spring-24.md) | `Long` | ✓ | ✓ | ✓ |
+| [`getContent()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getcontent)<br>new in [Spring '24](../changes/spring-24.md) | `Blob` | ✓ | ✓ | ✓ |
+| [`getCrc()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getcrc)<br>new in [Spring '24](../changes/spring-24.md) | `Long` | ✓ | ✓ | ✓ |
+| [`getLastModifiedTime()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getlastmodifiedtime)<br>new in [Spring '24](../changes/spring-24.md) | `Datetime` | ✓ | ✓ | ✓ |
+| [`getMethod()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getmethod)<br>new in [Spring '24](../changes/spring-24.md) | `compression.Method` | ✓ | ✓ | ✓ |
+| [`getName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getname)<br>new in [Spring '24](../changes/spring-24.md) | `String` | ✓ | ✓ | ✓ |
+| [`getUncompressedSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#getuncompressedsize)<br>new in [Spring '24](../changes/spring-24.md) | `Long` | ✓ | ✓ | ✓ |
+| [`setComment(String comment)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#setcommentcomment)<br>new in [Spring '24](../changes/spring-24.md) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
+| [`setContent(Blob blob)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#setcontentblob)<br>new in [Spring '24](../changes/spring-24.md) | `Compression.ZipEntry` | ✓ | ✓ | ✓ |
+| [`setLastModifiedTime(Datetime modTime)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#setlastmodifiedtimemodtime)<br>new in [Spring '24](../changes/spring-24.md) | `compression.ZipEntry` | ✓ | ✓ | ✓ |
+| [`setMethod(Compression.Method method)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-compression-zipentry.html#setmethodmethod)<br>new in [Spring '24](../changes/spring-24.md) | `Compression.ZipEntry` | ✓ | ✓ | ✓ |

@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`searchSite(String siteId, String queryTerm, String pageToken, Integer pageSize, String language)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-sites-static-methods.html#searchsitesiteid-queryterm-pagetoken-pagesize-language) | `ConnectApi.SiteSearchResult` | ✓ | ✓ | – |
+| [`searchSite(String siteId, String queryTerm, String pageToken, Integer pageSize, String language)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-sites-static-methods.html#searchsitesiteid-queryterm-pagetoken-pagesize-language)<br>new in [Spring '22](../changes/spring-22.md) | `ConnectApi.SiteSearchResult` | ✓ | ✓ | – |
 
 ## Constructors
 

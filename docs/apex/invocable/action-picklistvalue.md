@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getActive()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-picklistvalue.html#getactive) | `Boolean` | ✓ | ✓ | – |
-| [`getDefaultValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-picklistvalue.html#getdefaultvalue) | `Boolean` | ✓ | ✓ | – |
-| [`getLabel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-picklistvalue.html#getlabel) | `String` | ✓ | ✓ | – |
-| [`getValidFor()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-picklistvalue.html#getvalidfor) | `String` | ✓ | ✓ | – |
-| [`getValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-picklistvalue.html#getvalue) | `String` | ✓ | ✓ | – |
+| [`getActive()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-picklistvalue.html#getactive)<br>new in [Summer '26](../changes/summer-26.md) | `Boolean` | ✓ | ✓ | – |
+| [`getDefaultValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-picklistvalue.html#getdefaultvalue)<br>new in [Summer '26](../changes/summer-26.md) | `Boolean` | ✓ | ✓ | – |
+| [`getLabel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-picklistvalue.html#getlabel)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getValidFor()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-picklistvalue.html#getvalidfor)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |
+| [`getValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-picklistvalue.html#getvalue)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | ✓ | – |

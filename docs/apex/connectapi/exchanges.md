@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`previewCartToExchangeOrder(ConnectApi.PreviewCartToExchangeOrderInputRepresentation previewCartToExchangeOrderInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-exchanges-static-methods.html#previewcarttoexchangeorderpreviewcarttoexchangeorderinput) | `ConnectApi.PreviewCartToExchangeOrderOutputRepresentation` | ✓ | ✓ | – |
-| [`submitCartToExchangeOrder(ConnectApi.SubmitCartToExchangeOrderInputRepresentation submitCartToExchangeOrderInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-exchanges-static-methods.html#submitcarttoexchangeordersubmitcarttoexchangeorderinput) | `ConnectApi.SubmitCartToExchangeOrderOutputRepresentation` | ✓ | – | – |
+| [`previewCartToExchangeOrder(ConnectApi.PreviewCartToExchangeOrderInputRepresentation previewCartToExchangeOrderInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-exchanges-static-methods.html#previewcarttoexchangeorderpreviewcarttoexchangeorderinput)<br>new in [Spring '24](../changes/spring-24.md) | `ConnectApi.PreviewCartToExchangeOrderOutputRepresentation` | ✓ | ✓ | – |
+| [`submitCartToExchangeOrder(ConnectApi.SubmitCartToExchangeOrderInputRepresentation submitCartToExchangeOrderInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-exchanges-static-methods.html#submitcarttoexchangeordersubmitcarttoexchangeorderinput)<br>new in [Spring '24](../changes/spring-24.md) | `ConnectApi.SubmitCartToExchangeOrderOutputRepresentation` | ✓ | – | – |
 
 ## Constructors
 

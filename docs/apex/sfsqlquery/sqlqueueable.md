@@ -15,14 +15,14 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`cancel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html) | `void` | ✓ | – | ✓ |
-| [`chainNextJob(sfsqlquery.QueryHandle handle)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html) | `void` | ✓ | – | ✓ |
-| [`getColumnNames()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html) | `List<String>` | ✓ | – | ✓ |
-| [`getMetadata()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html) | `List<ConnectApi.QuerySqlMetadataItem>` | ✓ | – | ✓ |
-| [`getPageOutput()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html) | `ConnectApi.QuerySqlPageOutput` | ✓ | – | ✓ |
-| [`getQueryId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html) | `String` | ✓ | – | ✓ |
-| [`getRows()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html) | `Iterable<sfsqlquery.Row>` | ✓ | – | ✓ |
-| [`processDataChunk()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html) | `void` | ✓ | – | ✓ |
+| [`cancel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | ✓ |
+| [`chainNextJob(sfsqlquery.QueryHandle handle)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | ✓ |
+| [`getColumnNames()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html)<br>new in [Summer '26](../changes/summer-26.md) | `List<String>` | ✓ | – | ✓ |
+| [`getMetadata()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html)<br>new in [Summer '26](../changes/summer-26.md) | `List<ConnectApi.QuerySqlMetadataItem>` | ✓ | – | ✓ |
+| [`getPageOutput()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html)<br>new in [Summer '26](../changes/summer-26.md) | `ConnectApi.QuerySqlPageOutput` | ✓ | – | ✓ |
+| [`getQueryId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | – | ✓ |
+| [`getRows()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html)<br>new in [Summer '26](../changes/summer-26.md) | `Iterable<sfsqlquery.Row>` | ✓ | – | ✓ |
+| [`processDataChunk()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlqueueable.html)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | ✓ |
 
 ## Constructors
 

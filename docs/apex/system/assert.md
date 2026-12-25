@@ -15,24 +15,24 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`areEqual(Object expected, Object actual, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#areequalexpected-actual-msg) | `void` | ✓ | ✓ | ✓ |
-| [`areEqual(Object expected, Object actual)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#areequalexpected-actual) | `void` | ✓ | ✓ | ✓ |
-| [`areNotEqual(Object notExpected, Object actual, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#arenotequalnotexpected-actual-msg) | `void` | ✓ | ✓ | ✓ |
-| [`areNotEqual(Object notExpected, Object actual)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#arenotequalnotexpected-actual) | `void` | ✓ | ✓ | ✓ |
-| [`fail()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#fail) | `void` | ✓ | ✓ | ✓ |
-| [`fail(String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#failmsg) | `void` | ✓ | ✓ | ✓ |
-| [`isFalse(Boolean condition, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isfalsecondition-msg) | `void` | ✓ | ✓ | ✓ |
-| [`isFalse(Boolean condition)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isfalsecondition) | `void` | ✓ | ✓ | ✓ |
-| [`isInstanceOfType(Object instance, System.Type expectedType, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isinstanceoftypeinstance-expectedtype-msg) | `void` | ✓ | ✓ | ✓ |
-| [`isInstanceOfType(Object instance, System.Type expectedType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isinstanceoftypeinstance-expectedtype) | `void` | ✓ | ✓ | ✓ |
-| [`isNotInstanceOfType(Object instance, System.Type notExpectedType, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnotinstanceoftypeinstance-notexpectedtype-msg) | `void` | ✓ | ✓ | ✓ |
-| [`isNotInstanceOfType(Object instance, System.Type notExpectedType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnotinstanceoftypeinstance-notexpectedtype) | `void` | ✓ | ✓ | ✓ |
-| [`isNotNull(Object value, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnotnullvalue-msg) | `void` | ✓ | ✓ | ✓ |
-| [`isNotNull(Object value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnotnullvalue) | `void` | ✓ | ✓ | ✓ |
-| [`isNull(Object value, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnullvalue-msg) | `void` | ✓ | ✓ | ✓ |
-| [`isNull(Object value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnullvalue) | `void` | ✓ | ✓ | ✓ |
-| [`isTrue(Boolean condition, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#istruecondition-msg) | `void` | ✓ | ✓ | ✓ |
-| [`isTrue(Boolean condition)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#istruecondition) | `void` | ✓ | ✓ | ✓ |
+| [`areEqual(Object expected, Object actual, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#areequalexpected-actual-msg)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`areEqual(Object expected, Object actual)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#areequalexpected-actual)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`areNotEqual(Object notExpected, Object actual, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#arenotequalnotexpected-actual-msg)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`areNotEqual(Object notExpected, Object actual)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#arenotequalnotexpected-actual)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`fail()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#fail)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`fail(String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#failmsg)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isFalse(Boolean condition, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isfalsecondition-msg)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isFalse(Boolean condition)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isfalsecondition)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isInstanceOfType(Object instance, System.Type expectedType, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isinstanceoftypeinstance-expectedtype-msg)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isInstanceOfType(Object instance, System.Type expectedType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isinstanceoftypeinstance-expectedtype)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isNotInstanceOfType(Object instance, System.Type notExpectedType, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnotinstanceoftypeinstance-notexpectedtype-msg)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isNotInstanceOfType(Object instance, System.Type notExpectedType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnotinstanceoftypeinstance-notexpectedtype)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isNotNull(Object value, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnotnullvalue-msg)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isNotNull(Object value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnotnullvalue)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isNull(Object value, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnullvalue-msg)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isNull(Object value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#isnullvalue)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isTrue(Boolean condition, String msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#istruecondition-msg)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
+| [`isTrue(Boolean condition)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-assert.html#istruecondition)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

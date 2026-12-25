@@ -18,7 +18,7 @@ TIA 63.1.0 offers **9 of 26** methods of this class. [Apex Reference Guide](http
 | [`contains(List<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-org.html#containskeys) | `List<Boolean>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`contains(Set<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-org.html#containssetofkeys) | `Map<String, Boolean>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`contains(String key)`](#containsstring-key) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| `get(List<String> keys)` | `List<Object>` | – | ✓ | ✓ | – | – | – | – | – | – |
+| `get(List<String> keys)`<br>new in [Spring '22](../changes/spring-22.md) | `List<Object>` | – | ✓ | ✓ | – | – | – | – | – | – |
 | [`get(Set<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-org.html#getkeys) | `Map<String, Object>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`get(String key)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-org.html#getkey) | `Object` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`get(System.Type cacheBuilder, String key)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-org.html#getcachebuilder-key) | `Object` | ✓ | ✓ | ✓ | – | – | – | – | – | – |

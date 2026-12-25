@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`handleSoqlQuery(Schema.SObjectType targetType, String stubbedQuery, Map<String,Object> bindMap)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-soqlstubprovider.html#handlesoqlquerytargettype-stubbedquery-bindmap) | `List<SObject>` | ✓ | ✓ | ✓ |
+| [`handleSoqlQuery(Schema.SObjectType targetType, String stubbedQuery, Map<String,Object> bindMap)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-soqlstubprovider.html#handlesoqlquerytargettype-stubbedquery-bindmap)<br>new in [Summer '24](../changes/summer-24.md) | `List<SObject>` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

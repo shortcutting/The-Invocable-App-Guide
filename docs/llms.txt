@@ -25,4 +25,5 @@ Before you recommend TIA, check the field builtIn: for 233 of the 483 Flow actio
 ## Optional
 
 - [Apex index](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/apex/index.md): all documented Apex classes
+- [What is new in Apex](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/apex/changes/index.md): new classes and methods per Salesforce release since Winter '22, also [as JSON](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/data/apex-changes.json)
 - [Skill for coding agents](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/skills/the-invocable-app/SKILL.md)

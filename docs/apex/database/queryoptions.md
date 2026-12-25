@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`builder()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptions.html#builder) | `Database.QueryOptionsBuilder` | ✓ | ✓ | ✓ |
-| [`getDataspace()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptions.html#getdataspace) | `String` | ✓ | ✓ | ✓ |
-| [`getExplicitNamespace()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptions.html#getexplicitnamespace) | `Boolean` | ✓ | ✓ | ✓ |
-| [`getHonorEmptyStrings()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptions.html#gethonoremptystrings) | `Boolean` | ✓ | ✓ | ✓ |
+| [`builder()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptions.html#builder)<br>new in [Winter '27](../changes/winter-27.md) | `Database.QueryOptionsBuilder` | ✓ | ✓ | ✓ |
+| [`getDataspace()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptions.html#getdataspace)<br>new in [Winter '27](../changes/winter-27.md) | `String` | ✓ | ✓ | ✓ |
+| [`getExplicitNamespace()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptions.html#getexplicitnamespace)<br>new in [Winter '27](../changes/winter-27.md) | `Boolean` | ✓ | ✓ | ✓ |
+| [`getHonorEmptyStrings()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-queryoptions.html#gethonoremptystrings)<br>new in [Winter '27](../changes/winter-27.md) | `Boolean` | ✓ | ✓ | ✓ |

@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`licenseCompliance(String cartId, String orderId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-checkout-b2bcheckoutcontroller.html#licensecompliancecartid-orderid) | `void` | ✓ | ✓ | – |
+| [`licenseCompliance(String cartId, String orderId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-checkout-b2bcheckoutcontroller.html#licensecompliancecartid-orderid)<br>new in [Winter '23](../changes/winter-23.md) | `void` | ✓ | ✓ | – |
 
 ## Constructors
 

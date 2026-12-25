@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`builder()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-formula.html#builder) | `formulaeval.FormulaBuilder` | ✓ | ✓ | ✓ |
+| [`builder()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-formula.html#builder)<br>new in [Summer '24](../changes/summer-24.md) | `formulaeval.FormulaBuilder` | ✓ | ✓ | ✓ |
 | [`recalculateFormulas(List<SObject> sobjects)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-formula.html#recalculateformulassobjects) | `List<System.FormulaRecalcResult>` | ✓ | ✓ | ✓ |
 
 ## Constructors

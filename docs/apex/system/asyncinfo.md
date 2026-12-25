@@ -15,10 +15,10 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 | Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [`getCurrentQueueableStackDepth()`](#getcurrentqueueablestackdepth) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getMaximumQueueableStackDepth()`](#getmaximumqueueablestackdepth) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getMinimumQueueableDelayInMinutes()`](#getminimumqueueabledelayinminutes) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`hasMaxStackDepth()`](#hasmaxstackdepth) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getCurrentQueueableStackDepth()`](#getcurrentqueueablestackdepth)<br>new in [Summer '23](../changes/summer-23.md) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getMaximumQueueableStackDepth()`](#getmaximumqueueablestackdepth)<br>new in [Summer '23](../changes/summer-23.md) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getMinimumQueueableDelayInMinutes()`](#getminimumqueueabledelayinminutes)<br>new in [Summer '23](../changes/summer-23.md) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`hasMaxStackDepth()`](#hasmaxstackdepth)<br>new in [Summer '23](../changes/summer-23.md) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 
 ## Constructors
 

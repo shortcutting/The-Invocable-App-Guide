@@ -15,19 +15,19 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`setCustomTaxAttributes(commercetax.CustomTaxAttributesResponse customTaxAttributes)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setcustomtaxattributescustomtaxattributes) | `void` | ✓ | ✓ | ✓ |
-| [`setExemptAmount(Double exemptAmount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setexemptamountexemptamount) | `void` | ✓ | ✓ | ✓ |
-| [`setExemptReason(String reason)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setexemptreasonreason) | `void` | ✓ | ✓ | ✓ |
-| [`setImposition(commercetax.ImpositionResponse imposition)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setimpositionimposition) | `void` | ✓ | ✓ | ✓ |
-| [`setJurisdiction(commercetax.JurisdictionResponse jurisdiction)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setjurisdictionjurisdiction) | `void` | ✓ | ✓ | ✓ |
-| [`setRate(Double rate)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setraterate) | `void` | ✓ | ✓ | ✓ |
-| [`setSerCode(String serCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setsercodesercode) | `void` | ✓ | ✓ | ✓ |
-| [`setTax(Double tax)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxtax) | `void` | ✓ | ✓ | ✓ |
-| [`setTaxableAmount(Double taxableAmount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxableamounttaxableamount) | `void` | ✓ | ✓ | ✓ |
-| [`setTaxAuthorityTypeId(String taxAuthorityTypeId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxauthoritytypeidtaxauthoritytypeid) | `void` | ✓ | ✓ | ✓ |
-| [`setTaxId(String taxId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxidtaxid) | `void` | ✓ | ✓ | ✓ |
-| [`setTaxRegionId(String taxRegionId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxregionidtaxregionid) | `void` | ✓ | ✓ | ✓ |
-| [`setTaxRuleDetails(commercetax.RuleDetailsResponse taxRuleDetails)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxruledetailstaxruledetails) | `void` | ✓ | ✓ | ✓ |
+| [`setCustomTaxAttributes(commercetax.CustomTaxAttributesResponse customTaxAttributes)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setcustomtaxattributescustomtaxattributes)<br>new in [Winter '26](../changes/winter-26.md) | `void` | ✓ | ✓ | ✓ |
+| [`setExemptAmount(Double exemptAmount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setexemptamountexemptamount)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setExemptReason(String reason)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setexemptreasonreason)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setImposition(commercetax.ImpositionResponse imposition)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setimpositionimposition)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setJurisdiction(commercetax.JurisdictionResponse jurisdiction)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setjurisdictionjurisdiction)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setRate(Double rate)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setraterate)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setSerCode(String serCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#setsercodesercode)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTax(Double tax)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxtax)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTaxableAmount(Double taxableAmount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxableamounttaxableamount)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTaxAuthorityTypeId(String taxAuthorityTypeId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxauthoritytypeidtaxauthoritytypeid)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTaxId(String taxId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxidtaxid)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTaxRegionId(String taxRegionId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxregionidtaxregionid)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTaxRuleDetails(commercetax.RuleDetailsResponse taxRuleDetails)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxdetailsresponse.html#settaxruledetailstaxruledetails)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

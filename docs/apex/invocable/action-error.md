@@ -16,5 +16,5 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`clone()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-error.html#clone) | `Invocable.Action.Error` | ✓ | ✓ | – |
-| [`getCode()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-error.html#getcode) | `String` | ✓ | ✓ | – |
-| [`getMessage()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-error.html#getmessage) | `String` | ✓ | ✓ | – |
+| [`getCode()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-error.html#getcode)<br>new in [Winter '23](../changes/winter-23.md) | `String` | ✓ | ✓ | – |
+| [`getMessage()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-invocable-action-error.html#getmessage)<br>new in [Winter '23](../changes/winter-23.md) | `String` | ✓ | ✓ | – |

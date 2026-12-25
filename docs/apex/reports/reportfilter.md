@@ -16,12 +16,12 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`getColumn()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#getcolumn) | `String` | ✓ | ✓ | ✓ |
-| [`getEntityName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#getentityname) | `String` | ✓ | ✓ | ✓ |
+| [`getEntityName()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#getentityname)<br>new in [Winter '25](../changes/winter-25.md) | `String` | ✓ | ✓ | ✓ |
 | [`getFilterType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#getfiltertype) | `reports.ReportFilterType` | ✓ | ✓ | ✓ |
 | [`getOperator()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#getoperator) | `String` | ✓ | ✓ | ✓ |
 | [`getValue()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#getvalue) | `String` | ✓ | ✓ | ✓ |
 | [`setColumn(String column)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#setcolumncolumn) | `void` | ✓ | ✓ | ✓ |
-| [`setEntityName(String entityName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#setentitynameentityname) | `void` | ✓ | ✓ | ✓ |
+| [`setEntityName(String entityName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#setentitynameentityname)<br>new in [Winter '25](../changes/winter-25.md) | `void` | ✓ | ✓ | ✓ |
 | `setFilterType(reports.ReportFilterType filterType)` | `void` | – | ✓ | ✓ |
 | [`setFilterType(String column)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#setfiltertype) | `Void` | ✓ | ✓ | ✓ |
 | [`setOperator(String operator)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-reports-reportfilter.html#setoperatoroperator) | `void` | ✓ | ✓ | ✓ |

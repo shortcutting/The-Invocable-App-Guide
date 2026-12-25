@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getPicklistValuesByRecordType(String objectApiName, String recordTypeId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-recordui-static-methods.html#getpicklistvaluesbyrecordtypeobjectapiname-recordtypeid) | `ConnectApi.PicklistValuesCollection` | ✓ | ✓ | ✓ |
+| [`getPicklistValuesByRecordType(String objectApiName, String recordTypeId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-recordui-static-methods.html#getpicklistvaluesbyrecordtypeobjectapiname-recordtypeid)<br>new in [Spring '26](../changes/spring-26.md) | `ConnectApi.PicklistValuesCollection` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

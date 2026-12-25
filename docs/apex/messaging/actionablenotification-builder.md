@@ -15,13 +15,13 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`build()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#build) | `Messaging.ActionableNotification` | ✓ | ✓ | – |
-| [`withActionIdentifier(String actionIdentifier)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withactionidentifieractionidentifier) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
-| [`withNotificationTypeId(String notificationTypeId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withnotificationtypeidnotificationtypeid) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
-| [`withRecipientId(String recipientId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withrecipientidrecipientid) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
-| [`withSenderId(String senderId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withsenderidsenderid) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
-| [`withTargetId(String targetId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withtargetidtargetid) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
-| [`withTargetPageRef(String targetPageRef)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withtargetpagereftargetpageref) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
+| [`build()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#build)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionableNotification` | ✓ | ✓ | – |
+| [`withActionIdentifier(String actionIdentifier)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withactionidentifieractionidentifier)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
+| [`withNotificationTypeId(String notificationTypeId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withnotificationtypeidnotificationtypeid)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
+| [`withRecipientId(String recipientId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withrecipientidrecipientid)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
+| [`withSenderId(String senderId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withsenderidsenderid)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
+| [`withTargetId(String targetId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withtargetidtargetid)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
+| [`withTargetPageRef(String targetPageRef)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionablenotification-builder.html#withtargetpagereftargetpageref)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionableNotification.Builder` | ✓ | ✓ | – |
 
 ## Constructors
 

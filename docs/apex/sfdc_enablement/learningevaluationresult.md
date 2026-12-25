@@ -15,10 +15,10 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getLearningItemProgress()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluationresult.html#getlearningitemprogress) | `Double` | ✓ | ✓ | ✓ |
-| [`getLearningItemProgressStatus()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluationresult.html#getlearningitemprogressstatus) | `sfdc_enablement.LearningItemProgressStatus` | ✓ | ✓ | ✓ |
-| [`setLearningItemProgress(Double learningItemProgress)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluationresult.html#setlearningitemprogresslearningitemprogress) | `void` | ✓ | ✓ | ✓ |
-| [`setLearningItemProgressStatus(sfdc_enablement.LearningItemProgressStatus learningItemProgressStatus)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluationresult.html#setlearningitemprogressstatuslearningitemprogressstatus) | `void` | ✓ | ✓ | ✓ |
+| [`getLearningItemProgress()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluationresult.html#getlearningitemprogress)<br>new in [Summer '24](../changes/summer-24.md) | `Double` | ✓ | ✓ | ✓ |
+| [`getLearningItemProgressStatus()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluationresult.html#getlearningitemprogressstatus)<br>new in [Summer '24](../changes/summer-24.md) | `sfdc_enablement.LearningItemProgressStatus` | ✓ | ✓ | ✓ |
+| [`setLearningItemProgress(Double learningItemProgress)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluationresult.html#setlearningitemprogresslearningitemprogress)<br>new in [Summer '24](../changes/summer-24.md) | `void` | ✓ | ✓ | ✓ |
+| [`setLearningItemProgressStatus(sfdc_enablement.LearningItemProgressStatus learningItemProgressStatus)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfdc-enablement-learningevaluationresult.html#setlearningitemprogressstatuslearningitemprogressstatus)<br>new in [Summer '24](../changes/summer-24.md) | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

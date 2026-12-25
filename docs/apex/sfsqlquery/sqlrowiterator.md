@@ -15,13 +15,13 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`cancel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html) | `void` | ✓ | – | ✓ |
-| [`getColumnNames()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html) | `List<String>` | ✓ | – | ✓ |
-| [`getMetadata()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html) | `List<ConnectApi.QuerySqlMetadataItem>` | ✓ | – | ✓ |
-| [`getQueryId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html) | `String` | ✓ | – | ✓ |
-| [`hasNext()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html) | `Boolean` | ✓ | – | ✓ |
-| [`iterator()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html) | `System.Iterator` | ✓ | – | ✓ |
-| [`next()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html) | `sfsqlquery.Row` | ✓ | – | ✓ |
+| [`cancel()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | ✓ |
+| [`getColumnNames()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html)<br>new in [Summer '26](../changes/summer-26.md) | `List<String>` | ✓ | – | ✓ |
+| [`getMetadata()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html)<br>new in [Summer '26](../changes/summer-26.md) | `List<ConnectApi.QuerySqlMetadataItem>` | ✓ | – | ✓ |
+| [`getQueryId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html)<br>new in [Summer '26](../changes/summer-26.md) | `String` | ✓ | – | ✓ |
+| [`hasNext()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html)<br>new in [Summer '26](../changes/summer-26.md) | `Boolean` | ✓ | – | ✓ |
+| [`iterator()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html)<br>new in [Summer '26](../changes/summer-26.md) | `System.Iterator` | ✓ | – | ✓ |
+| [`next()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sfsqlquery-sqlrowiterator.html)<br>new in [Summer '26](../changes/summer-26.md) | `sfsqlquery.Row` | ✓ | – | ✓ |
 
 ## Constructors
 

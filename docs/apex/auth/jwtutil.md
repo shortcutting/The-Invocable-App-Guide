@@ -15,11 +15,11 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`generateDPoPProofForToken(String httpMethod, String httpUri, String dpopCert, String nonce, String token)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-jwtutil.html#generatedpopprooffortokenhttpmethod-httpuri-dpopcert-nonce-token) | `String` | ✓ | ✓ | ✓ |
-| [`parseJWTFromStringWithoutValidation(String incomingJWT)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-jwtutil.html#parsejwtfromstringwithoutvalidationincomingjwt) | `Auth.JWT` | ✓ | ✓ | ✓ |
-| [`validateJWTWithCert(String incomingJWT, String certDeveloperName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-jwtutil.html#validatejwtwithcertincomingjwt-certdevelopername) | `Auth.JWT` | ✓ | ✓ | ✓ |
-| [`validateJWTWithKey(String incomingJWT, String publicKey)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-jwtutil.html#validatejwtwithkeyincomingjwt-publickey) | `Auth.JWT` | ✓ | ✓ | ✓ |
-| [`validateJWTWithKeysEndpoint(String incomingJWT, String keysEndpoint, Boolean shouldUseCache)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-jwtutil.html#validatejwtwithkeysendpointincomingjwt-keysendpoint-shouldusecache) | `Auth.JWT` | ✓ | ✓ | ✓ |
+| [`generateDPoPProofForToken(String httpMethod, String httpUri, String dpopCert, String nonce, String token)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-jwtutil.html#generatedpopprooffortokenhttpmethod-httpuri-dpopcert-nonce-token)<br>new in [Winter '27](../changes/winter-27.md) | `String` | ✓ | ✓ | ✓ |
+| [`parseJWTFromStringWithoutValidation(String incomingJWT)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-jwtutil.html#parsejwtfromstringwithoutvalidationincomingjwt)<br>new in [Spring '24](../changes/spring-24.md) | `Auth.JWT` | ✓ | ✓ | ✓ |
+| [`validateJWTWithCert(String incomingJWT, String certDeveloperName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-jwtutil.html#validatejwtwithcertincomingjwt-certdevelopername)<br>new in [Spring '24](../changes/spring-24.md) | `Auth.JWT` | ✓ | ✓ | ✓ |
+| [`validateJWTWithKey(String incomingJWT, String publicKey)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-jwtutil.html#validatejwtwithkeyincomingjwt-publickey)<br>new in [Spring '24](../changes/spring-24.md) | `Auth.JWT` | ✓ | ✓ | ✓ |
+| [`validateJWTWithKeysEndpoint(String incomingJWT, String keysEndpoint, Boolean shouldUseCache)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-jwtutil.html#validatejwtwithkeysendpointincomingjwt-keysendpoint-shouldusecache)<br>new in [Spring '24](../changes/spring-24.md) | `Auth.JWT` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

@@ -15,4 +15,4 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`withPermissionSetId(String permissionSetId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-accesslevel.html#withpermissionsetidpermissionsetid-developer-preview) | `System.AccessLevel` | ✓ | ✓ | – |
+| [`withPermissionSetId(String permissionSetId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-accesslevel.html#withpermissionsetidpermissionsetid-developer-preview)<br>new in [Winter '24](../changes/winter-24.md) (Developer Preview) | `System.AccessLevel` | ✓ | ✓ | – |

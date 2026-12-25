@@ -16,7 +16,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | [`describeDataCategoryGroups(List<String> sObjectNames)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-schema.html#describedatacategorygroupssobjectnames) | `List<Schema.DescribeDataCategoryGroupResult>` | ✓ | ✓ | ✓ |
-| `describeDataCategoryGroupStructures(List<Schema.DataCategoryGroupSobjectTypePair> pairs, Boolean topCategoriesOnly)` | `List<Schema.DescribeDataCategoryGroupStructureResult>` | – | ✓ | ✓ |
+| `describeDataCategoryGroupStructures(List<Schema.DataCategoryGroupSobjectTypePair> pairs, Boolean topCategoriesOnly)`<br>new in [Summer '22](../changes/summer-22.md) | `List<Schema.DescribeDataCategoryGroupStructureResult>` | – | ✓ | ✓ |
 | [`describeSObjects(List<String> SObjectTypes, Object SObjectDescribeOptions)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-schema.html#describesobjectssobjecttypes-sobjectdescribeoptions)<br>in the platform: `describeSObjects(List<String> types, Schema.SObjectDescribeOptions options)` | `List<Schema.DescribeSObjectResult>` | ✓ | ✓ | ✓ |
 | [`describeSObjects(List<String> sObjectTypes)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-schema.html#describesobjectssobjecttypes) | `List<Schema.DescribeSObjectResult>` | ✓ | ✓ | ✓ |
 | [`describeTabs()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-schema.html#describetabs) | `List<Schema.DescribeTabSetResult>` | ✓ | ✓ | ✓ |

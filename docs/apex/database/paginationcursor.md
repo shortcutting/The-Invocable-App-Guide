@@ -15,6 +15,6 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`fetchDeleted(Integer start, Integer pageSize)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-paginationcursor.html#fetchdeletedstart-pagesize) | `Integer` | ✓ | ✓ | ✓ |
-| [`fetchPage(Integer start, Integer pageSize)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-paginationcursor.html#fetchpagestart-pagesize) | `Database.CursorFetchResult` | ✓ | ✓ | ✓ |
-| [`getNumRecords()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-paginationcursor.html#getnumrecords) | `Integer` | ✓ | ✓ | ✓ |
+| [`fetchDeleted(Integer start, Integer pageSize)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-paginationcursor.html#fetchdeletedstart-pagesize)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ |
+| [`fetchPage(Integer start, Integer pageSize)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-paginationcursor.html#fetchpagestart-pagesize)<br>new in [Spring '26](../changes/spring-26.md) | `Database.CursorFetchResult` | ✓ | ✓ | ✓ |
+| [`getNumRecords()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-paginationcursor.html#getnumrecords)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ |

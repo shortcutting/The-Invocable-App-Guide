@@ -44,7 +44,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | `performArchiverGlobalSearch(String sobjectName, List<SF_Archive.SearchFilter> filters)` | `SF_Archive.ArchiverAccessorResponse` | – | – | ✓ |
 | `performUnarchiveSdk(String sobjectName, List<SF_Archive.SearchFilter> filters, SF_Archive.DateRange dateRange)` | `SF_Archive.ArchiverAccessorResponse` | – | – | ✓ |
 | `performUnarchiveSdk(String sobjectName, List<SF_Archive.SearchFilter> filters)` | `SF_Archive.ArchiverAccessorResponse` | – | – | ✓ |
-| [`setMock(System.HttpCalloutMock mock)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sf-archive-archiveraccessor.html#setmockmock) | `void` | ✓ | – | ✓ |
+| [`setMock(System.HttpCalloutMock mock)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-sf-archive-archiveraccessor.html#setmockmock)<br>new in [Summer '26](../changes/summer-26.md) | `void` | ✓ | – | ✓ |
 | `viewArchivedRecords(String parentType, String parentRecordId, String childType, String searchTerm, Integer offset, String fieldsToReturn)` | `SF_Archive.ArchiverAccessorResponse` | – | – | ✓ |
 
 ## Constructors

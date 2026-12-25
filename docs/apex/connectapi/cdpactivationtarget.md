@@ -15,11 +15,11 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`createActivationTarget(ConnectApi.ActivationTargetInput input)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationtarget-static-methods.html#createactivationtargetinput) | `ConnectApi.ActivationTarget` | ✓ | ✓ | – |
-| [`getActivationTarget(String activationTargetId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationtarget-static-methods.html#getactivationtargetactivationtargetid) | `ConnectApi.ActivationTarget` | ✓ | ✓ | – |
-| [`getActivationTargets()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationtarget-static-methods.html#getactivationtargets) | `ConnectApi.ActivationTargetCollection` | ✓ | ✓ | – |
-| [`getActivationTargetsPaginated(Integer batchSize, Integer offset, String orderBy, String filters)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationtarget-static-methods.html#getactivationtargetspaginatedbatchsize-offset-orderby-filters) | `ConnectApi.ActivationTargetCollection` | ✓ | ✓ | – |
-| [`updateActivationTarget(String activationTargetId, ConnectApi.ActivationTargetInput input)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationtarget-static-methods.html#updateactivationtargetactivationtargetid-input) | `ConnectApi.ActivationTarget` | ✓ | ✓ | – |
+| [`createActivationTarget(ConnectApi.ActivationTargetInput input)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationtarget-static-methods.html#createactivationtargetinput)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.ActivationTarget` | ✓ | ✓ | – |
+| [`getActivationTarget(String activationTargetId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationtarget-static-methods.html#getactivationtargetactivationtargetid)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.ActivationTarget` | ✓ | ✓ | – |
+| [`getActivationTargets()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationtarget-static-methods.html#getactivationtargets)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.ActivationTargetCollection` | ✓ | ✓ | – |
+| [`getActivationTargetsPaginated(Integer batchSize, Integer offset, String orderBy, String filters)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationtarget-static-methods.html#getactivationtargetspaginatedbatchsize-offset-orderby-filters)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.ActivationTargetCollection` | ✓ | ✓ | – |
+| [`updateActivationTarget(String activationTargetId, ConnectApi.ActivationTargetInput input)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpactivationtarget-static-methods.html#updateactivationtargetactivationtargetid-input)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.ActivationTarget` | ✓ | ✓ | – |
 
 ## Constructors
 

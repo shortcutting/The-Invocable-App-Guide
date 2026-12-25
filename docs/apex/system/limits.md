@@ -16,44 +16,44 @@ TIA 63.1.0 offers **36 of 70** methods of this class. [Apex Reference Guide](htt
 | Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`getAggregateQueries()`](#getaggregatequeries) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getApexCursorRows()`](#getapexcursorrows) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getApexCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getapexcursors) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`getApexPaginationCursorRows()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getapexpaginationcursorrows) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`getApexPaginationCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getapexpaginationcursors) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getApexCursorRows()`](#getapexcursorrows)<br>new in [Summer '24](../changes/summer-24.md) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getApexCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getapexcursors)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getApexPaginationCursorRows()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getapexpaginationcursorrows)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getApexPaginationCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getapexpaginationcursors)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getAsyncCalls()`](#getasynccalls) | `Integer` | ✓ | – | – | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getCallouts()`](#getcallouts) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getChildRelationshipsDescribes()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getchildrelationshipsdescribes) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getCpuTime()`](#getcputime) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | `getDatabaseTime()` | `Integer` | – | ✓ | ✓ | – | – | – | – | – | – |
-| [`getDataCloudCursorRows()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getdatacloudcursorrows) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`getDataCloudCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getdatacloudcursors) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`getDataCloudFlexCredits()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getdatacloudflexcredits) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getDataCloudCursorRows()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getdatacloudcursorrows)<br>new in [Winter '27](../changes/winter-27.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getDataCloudCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getdatacloudcursors)<br>new in [Winter '27](../changes/winter-27.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getDataCloudFlexCredits()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getdatacloudflexcredits)<br>new in [Winter '27](../changes/winter-27.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getDmlRows()`](#getdmlrows) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getDmlStatements()`](#getdmlstatements) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getEmailInvocations()`](#getemailinvocations) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getFetchCallsOnApexCursor()`](#getfetchcallsonapexcursor) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getFetchCallsOnApexCursor()`](#getfetchcallsonapexcursor)<br>new in [Summer '24](../changes/summer-24.md) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | `getFieldsDescribes()` | `Integer` | – | ✓ | ✓ | – | – | – | – | – | – |
 | `getFieldSetsDescribes()` | `Integer` | – | ✓ | ✓ | – | – | – | – | – | – |
 | [`getFindSimilarCalls()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getfindsimilarcalls) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getFutureCalls()`](#getfuturecalls) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getHeapSize()`](#getheapsize) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getLimitAggregateQueries()`](#getlimitaggregatequeries) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getLimitApexCursorRows()`](#getlimitapexcursorrows) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getLimitApexCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitapexcursors) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`getLimitApexPaginationCursorRows()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitapexpaginationcursorrows) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`getLimitApexPaginationCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitapexpaginationcursors) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getLimitApexCursorRows()`](#getlimitapexcursorrows)<br>new in [Summer '24](../changes/summer-24.md) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getLimitApexCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitapexcursors)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getLimitApexPaginationCursorRows()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitapexpaginationcursorrows)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getLimitApexPaginationCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitapexpaginationcursors)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getLimitAsyncCalls()`](#getlimitasynccalls) | `Integer` | ✓ | – | – | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getLimitCallouts()`](#getlimitcallouts) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | `getLimitChildRelationshipsDescribes()` | `Integer` | – | ✓ | ✓ | – | – | – | – | – | – |
 | [`getLimitCpuTime()`](#getlimitcputime) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | `getLimitDatabaseTime()` | `Integer` | – | ✓ | ✓ | – | – | – | – | – | – |
-| [`getLimitDataCloudCursorRows()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitdatacloudcursorrows) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`getLimitDataCloudCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitdatacloudcursors) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`getLimitDataCloudFlexCredits()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitdatacloudflexcredits) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getLimitDataCloudCursorRows()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitdatacloudcursorrows)<br>new in [Winter '27](../changes/winter-27.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getLimitDataCloudCursors()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitdatacloudcursors)<br>new in [Winter '27](../changes/winter-27.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`getLimitDataCloudFlexCredits()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitdatacloudflexcredits)<br>new in [Winter '27](../changes/winter-27.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getLimitDmlRows()`](#getlimitdmlrows) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getLimitDmlStatements()`](#getlimitdmlstatements) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getLimitEmailInvocations()`](#getlimitemailinvocations) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`getLimitFetchCallsOnApexCursor()`](#getlimitfetchcallsonapexcursor) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`getLimitFetchCallsOnApexCursor()`](#getlimitfetchcallsonapexcursor)<br>new in [Summer '24](../changes/summer-24.md) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | `getLimitFieldsDescribes()` | `Integer` | – | ✓ | ✓ | – | – | – | – | – | – |
 | `getLimitFieldSetsDescribes()` | `Integer` | – | ✓ | ✓ | – | – | – | – | – | – |
 | [`getLimitFindSimilarCalls()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html#getlimitfindsimilarcalls) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |

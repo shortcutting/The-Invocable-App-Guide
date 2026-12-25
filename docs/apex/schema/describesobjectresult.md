@@ -15,13 +15,13 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getAssociateEntityType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getassociateentitytype) | `String` | ✓ | ✓ | ✓ |
-| [`getAssociateParentEntity()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getassociateparententity) | `String` | ✓ | ✓ | ✓ |
+| [`getAssociateEntityType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getassociateentitytype)<br>new in [Winter '22](../changes/winter-22.md) | `String` | ✓ | ✓ | ✓ |
+| [`getAssociateParentEntity()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getassociateparententity)<br>new in [Winter '22](../changes/winter-22.md) | `String` | ✓ | ✓ | ✓ |
 | [`getChildRelationships()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getchildrelationships) | `List<Schema.ChildRelationship>` | ✓ | ✓ | ✓ |
-| [`getDataTranslationEnabled()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getdatatranslationenabled) | `Boolean` | ✓ | ✓ | ✓ |
+| [`getDataTranslationEnabled()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getdatatranslationenabled)<br>new in Winter '24 or earlier | `Boolean` | ✓ | ✓ | ✓ |
 | [`getDefaultImplementation()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getdefaultimplementation) | `String` | ✓ | ✓ | ✓ |
-| [`getFields()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getfields) | `Schema.SObjectTypeFields` | ✓ | ✓ | ✓ |
-| [`getFieldSets()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getfieldsets) | `Schema.SObjectTypeFieldSets` | ✓ | ✓ | ✓ |
+| [`getFields()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getfields)<br>new in Winter '24 or earlier | `Schema.SObjectTypeFields` | ✓ | ✓ | ✓ |
+| [`getFieldSets()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getfieldsets)<br>new in Winter '24 or earlier | `Schema.SObjectTypeFieldSets` | ✓ | ✓ | ✓ |
 | [`getHasSubtypes()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#gethassubtypes) | `Boolean` | ✓ | ✓ | ✓ |
 | [`getImplementedBy()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getimplementedby) | `String` | ✓ | ✓ | ✓ |
 | [`getImplementsInterfaces()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject-describe.html#getimplementsinterfaces) | `String` | ✓ | ✓ | ✓ |

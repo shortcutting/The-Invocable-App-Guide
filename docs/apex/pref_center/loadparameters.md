@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getRecordId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadparameters.html#getrecordid) | `String` | ✓ | ✓ | ✓ |
+| [`getRecordId()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadparameters.html#getrecordid)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

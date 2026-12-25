@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`sendCallback(System.HttpRequest request)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-externalservicetest.html#sendcallbackrequest) | `System.HttpResponse` | ✓ | ✓ | ✓ |
+| [`sendCallback(System.HttpRequest request)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-externalservicetest.html#sendcallbackrequest)<br>new in [Spring '24](../changes/spring-24.md) | `System.HttpResponse` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

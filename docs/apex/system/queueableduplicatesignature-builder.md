@@ -15,13 +15,13 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`addId(Id id)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#addidinputid) | `System.QueueableDuplicateSignature.Builder` | ✓ | ✓ | – |
-| [`addInteger(Integer i)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#addintegerinputinteger) | `System.QueueableDuplicateSignature.Builder` | ✓ | ✓ | – |
-| [`addString(String s)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#addstringinputstring) | `System.QueueableDuplicateSignature.Builder` | ✓ | ✓ | – |
-| [`build()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#build) | `System.QueueableDuplicateSignature` | ✓ | ✓ | – |
-| [`getMaxSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#getmaxsize) | `Integer` | ✓ | ✓ | – |
-| [`getRemainingSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#getremainingsize) | `Integer` | ✓ | ✓ | – |
-| [`getSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#getsize) | `Integer` | ✓ | ✓ | – |
+| [`addId(Id id)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#addidinputid)<br>new in Winter '24 or earlier | `System.QueueableDuplicateSignature.Builder` | ✓ | ✓ | – |
+| [`addInteger(Integer i)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#addintegerinputinteger)<br>new in Winter '24 or earlier | `System.QueueableDuplicateSignature.Builder` | ✓ | ✓ | – |
+| [`addString(String s)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#addstringinputstring)<br>new in Winter '24 or earlier | `System.QueueableDuplicateSignature.Builder` | ✓ | ✓ | – |
+| [`build()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#build)<br>new in Winter '24 or earlier | `System.QueueableDuplicateSignature` | ✓ | ✓ | – |
+| [`getMaxSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#getmaxsize)<br>new in Winter '24 or earlier | `Integer` | ✓ | ✓ | – |
+| [`getRemainingSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#getremainingsize)<br>new in Winter '24 or earlier | `Integer` | ✓ | ✓ | – |
+| [`getSize()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-queueableduplicatesignature-builder.html#getsize)<br>new in Winter '24 or earlier | `Integer` | ✓ | ✓ | – |
 
 ## Constructors
 

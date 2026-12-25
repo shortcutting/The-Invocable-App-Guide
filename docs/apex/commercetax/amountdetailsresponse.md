@@ -15,10 +15,10 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`setExemptAmount(Double exemptAmount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-amountdetailsresponse.html#setexemptamountexemptamount) | `void` | ✓ | ✓ | ✓ |
-| [`setTaxAmount(Double taxAmount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-amountdetailsresponse.html#settaxamounttaxamount) | `void` | ✓ | ✓ | ✓ |
-| [`setTotalAmount(Double totalAmount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-amountdetailsresponse.html#settotalamounttotalamount) | `void` | ✓ | ✓ | ✓ |
-| [`setTotalAmountWithTax(Double totalAmtWithTax)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-amountdetailsresponse.html#settotalamountwithtaxtotalamtwithtax) | `void` | ✓ | ✓ | ✓ |
+| [`setExemptAmount(Double exemptAmount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-amountdetailsresponse.html#setexemptamountexemptamount)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTaxAmount(Double taxAmount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-amountdetailsresponse.html#settaxamounttaxamount)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTotalAmount(Double totalAmount)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-amountdetailsresponse.html#settotalamounttotalamount)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setTotalAmountWithTax(Double totalAmtWithTax)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-amountdetailsresponse.html#settotalamountwithtaxtotalamtwithtax)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

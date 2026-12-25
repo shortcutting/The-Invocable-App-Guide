@@ -15,14 +15,14 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getAad()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getaad) | `Blob` | ✓ | ✓ | ✓ |
-| [`getAlgorithm()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getalgorithm) | `String` | ✓ | ✓ | ✓ |
-| [`getCiphertext()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getciphertext) | `Blob` | ✓ | ✓ | ✓ |
-| [`getEncryptedKey()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getencryptedkey) | `Blob` | ✓ | ✓ | ✓ |
-| [`getEncryptionAlgorithm()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getencryptionalgorithm) | `String` | ✓ | ✓ | ✓ |
-| [`getEphemeralPublicKey()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getephemeralpublickey) | `Blob` | ✓ | ✓ | ✓ |
-| [`getIv()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getiv) | `Blob` | ✓ | ✓ | ✓ |
-| [`getTag()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#gettag) | `Blob` | ✓ | ✓ | ✓ |
+| [`getAad()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getaad)<br>new in [Winter '27](../changes/winter-27.md) | `Blob` | ✓ | ✓ | ✓ |
+| [`getAlgorithm()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getalgorithm)<br>new in [Winter '27](../changes/winter-27.md) | `String` | ✓ | ✓ | ✓ |
+| [`getCiphertext()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getciphertext)<br>new in [Winter '27](../changes/winter-27.md) | `Blob` | ✓ | ✓ | ✓ |
+| [`getEncryptedKey()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getencryptedkey)<br>new in [Winter '27](../changes/winter-27.md) | `Blob` | ✓ | ✓ | ✓ |
+| [`getEncryptionAlgorithm()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getencryptionalgorithm)<br>new in [Winter '27](../changes/winter-27.md) | `String` | ✓ | ✓ | ✓ |
+| [`getEphemeralPublicKey()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getephemeralpublickey)<br>new in [Winter '27](../changes/winter-27.md) | `Blob` | ✓ | ✓ | ✓ |
+| [`getIv()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#getiv)<br>new in [Winter '27](../changes/winter-27.md) | `Blob` | ✓ | ✓ | ✓ |
+| [`getTag()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-jwetoken.html#gettag)<br>new in [Winter '27](../changes/winter-27.md) | `Blob` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

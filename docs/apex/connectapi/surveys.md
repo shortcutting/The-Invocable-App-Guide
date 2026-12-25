@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`sendSurveyInvitationEmail(String surveyID, ConnectApi.SurveyInvitationEmailInput SurveyEmailInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-survey-static-methods.html#sendsurveyinvitationemailsurveyid-surveyemailinput) | `ConnectApi.SurveyInvitationEmailOutput` | ✓ | ✓ | ✓ |
+| [`sendSurveyInvitationEmail(String surveyID, ConnectApi.SurveyInvitationEmailInput SurveyEmailInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-survey-static-methods.html#sendsurveyinvitationemailsurveyid-surveyemailinput)<br>new in [Winter '23](../changes/winter-23.md) | `ConnectApi.SurveyInvitationEmailOutput` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

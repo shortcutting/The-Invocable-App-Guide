@@ -15,6 +15,6 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getErrorCode()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult.html#geterrorcode) | `Messaging.ActionError` | ✓ | ✓ | ✓ |
-| [`getMessage()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult.html#getmessage) | `String` | ✓ | ✓ | ✓ |
-| [`isSuccess()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult.html#issuccess) | `Boolean` | ✓ | ✓ | ✓ |
+| [`getErrorCode()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult.html#geterrorcode)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionError` | ✓ | ✓ | ✓ |
+| [`getMessage()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult.html#getmessage)<br>new in [Winter '26](../changes/winter-26.md) | `String` | ✓ | ✓ | ✓ |
+| [`isSuccess()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult.html#issuccess)<br>new in [Winter '26](../changes/winter-26.md) | `Boolean` | ✓ | ✓ | ✓ |

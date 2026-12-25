@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`estimateDeliveryDate(ConnectApi.EstimateDeliveryDateInputRepresentation estimateDeliveryDateInput, String externalReference)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-extendedcommercedelivery-static-methods.html#estimatedeliverydateestimatedeliverydateinput-externalreference) | `ConnectApi.EstimateDeliveryDateOutputRepresentation` | ✓ | ✓ | – |
+| [`estimateDeliveryDate(ConnectApi.EstimateDeliveryDateInputRepresentation estimateDeliveryDateInput, String externalReference)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-extendedcommercedelivery-static-methods.html#estimatedeliverydateestimatedeliverydateinput-externalreference)<br>new in [Spring '25](../changes/spring-25.md) | `ConnectApi.EstimateDeliveryDateOutputRepresentation` | ✓ | ✓ | – |
 
 ## Constructors
 

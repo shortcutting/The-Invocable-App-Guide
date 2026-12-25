@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`setAlternativePaymentMethod(commercepayments.AlternativePaymentMethodResponse alternativePaymentMethod)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-paymentmethoddetailsresponse.html#setalternativepaymentmethodalternativepaymentmethod) | `void` | ✓ | ✓ | ✓ |
-| [`setCardPaymentMethod(commercepayments.CardPaymentMethodResponse cardPaymentMethod)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-paymentmethoddetailsresponse.html#setcardpaymentmethodcardpaymentmethod) | `void` | ✓ | ✓ | ✓ |
+| [`setAlternativePaymentMethod(commercepayments.AlternativePaymentMethodResponse alternativePaymentMethod)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-paymentmethoddetailsresponse.html#setalternativepaymentmethodalternativepaymentmethod)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
+| [`setCardPaymentMethod(commercepayments.CardPaymentMethodResponse cardPaymentMethod)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercepayments-paymentmethoddetailsresponse.html#setcardpaymentmethodcardpaymentmethod)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

@@ -15,15 +15,15 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`addOption(String fieldId, String value, String label)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#addoptionfieldid-value-label) | `void` | ✓ | ✓ | ✓ |
-| [`addOption(String fieldId, System.SelectOption option)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#addoptionfieldid-option) | `void` | ✓ | ✓ | ✓ |
-| [`addSelectedOption(String fieldId, String option)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#addselectedoptionfieldid-option) | `void` | ✓ | ✓ | ✓ |
-| [`setButtonLabel(String fieldId, String label)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#setbuttonlabelfieldid-label) | `void` | ✓ | ✓ | ✓ |
-| [`setOptions(String fieldId, List<System.SelectOption> options)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#setoptionsfieldid-options) | `void` | ✓ | ✓ | ✓ |
-| [`setSelectedOption(String fieldId, String optionValue)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#setselectedoptionfieldid-optionvalue) | `void` | ✓ | ✓ | ✓ |
-| [`setSelectedOptions(String fieldId, List<String> options)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#setselectedoptionsfieldid-options) | `void` | ✓ | ✓ | ✓ |
-| [`setTextHint(String fieldId, String hintText)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#settexthintfieldid-hinttext) | `void` | ✓ | ✓ | ✓ |
-| [`setTextValue(String fieldId, String value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#settextvaluefieldid-value) | `void` | ✓ | ✓ | ✓ |
+| [`addOption(String fieldId, String value, String label)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#addoptionfieldid-value-label)<br>new in [Spring '22](../changes/spring-22.md) | `void` | ✓ | ✓ | ✓ |
+| [`addOption(String fieldId, System.SelectOption option)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#addoptionfieldid-option)<br>new in [Spring '22](../changes/spring-22.md) | `void` | ✓ | ✓ | ✓ |
+| [`addSelectedOption(String fieldId, String option)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#addselectedoptionfieldid-option)<br>new in [Spring '22](../changes/spring-22.md) | `void` | ✓ | ✓ | ✓ |
+| [`setButtonLabel(String fieldId, String label)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#setbuttonlabelfieldid-label)<br>new in [Spring '22](../changes/spring-22.md) | `void` | ✓ | ✓ | ✓ |
+| [`setOptions(String fieldId, List<System.SelectOption> options)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#setoptionsfieldid-options)<br>new in [Spring '22](../changes/spring-22.md) | `void` | ✓ | ✓ | ✓ |
+| [`setSelectedOption(String fieldId, String optionValue)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#setselectedoptionfieldid-optionvalue)<br>new in [Spring '22](../changes/spring-22.md) | `void` | ✓ | ✓ | ✓ |
+| [`setSelectedOptions(String fieldId, List<String> options)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#setselectedoptionsfieldid-options)<br>new in [Spring '22](../changes/spring-22.md) | `void` | ✓ | ✓ | ✓ |
+| [`setTextHint(String fieldId, String hintText)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#settexthintfieldid-hinttext)<br>new in [Spring '22](../changes/spring-22.md) | `void` | ✓ | ✓ | ✓ |
+| [`setTextValue(String fieldId, String value)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-pref-center-loadformdata.html#settextvaluefieldid-value)<br>new in [Spring '22](../changes/spring-22.md) | `void` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

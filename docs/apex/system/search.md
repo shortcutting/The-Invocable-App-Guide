@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`find(String searchQuery, System.AccessLevel accessLevel)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-search.html#findsearchquery-accesslevel) | `Search.SearchResults` | ✓ | ✓ | ✓ |
+| [`find(String searchQuery, System.AccessLevel accessLevel)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-search.html#findsearchquery-accesslevel)<br>new in [Summer '22](../changes/summer-22.md) | `Search.SearchResults` | ✓ | ✓ | ✓ |
 | [`find(String searchQuery)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-search.html#findsearchquery) | `Search.SearchResults` | ✓ | ✓ | ✓ |
-| [`query(String query, System.AccessLevel accessLevel)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-search.html#queryquery-accesslevel) | `List<List<SObject>>` | ✓ | ✓ | ✓ |
+| [`query(String query, System.AccessLevel accessLevel)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-search.html#queryquery-accesslevel)<br>new in [Summer '22](../changes/summer-22.md) | `List<List<SObject>>` | ✓ | ✓ | ✓ |
 | [`query(String query)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-search.html#queryquery) | `sObject[sObject[]]` | ✓ | ✓ | ✓ |
-| [`suggest(String searchQuery, String sObjectType, Search.SuggestionOption suggestions, System.AccessLevel accessLevel)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-search.html#suggestsearchquery-sobjecttype-suggestions-accesslevel) | `Search.SuggestionResults` | ✓ | ✓ | ✓ |
+| [`suggest(String searchQuery, String sObjectType, Search.SuggestionOption suggestions, System.AccessLevel accessLevel)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-search.html#suggestsearchquery-sobjecttype-suggestions-accesslevel)<br>new in [Summer '22](../changes/summer-22.md) | `Search.SuggestionResults` | ✓ | ✓ | ✓ |
 | [`suggest(String searchQuery, String sObjectType, Search.SuggestionOption suggestions)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-search.html#suggestsearchquery-sobjecttype-suggestions) | `Search.SuggestionResults` | ✓ | ✓ | ✓ |

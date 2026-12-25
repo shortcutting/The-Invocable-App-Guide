@@ -15,9 +15,9 @@ TIA 63.1.0 offers **3 of 3** methods of this class. [Apex Reference Guide](https
 
 | Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [`get(String namespace, String label, String language)`](#getstring-namespace-string-label-string-language) | `String` | ✓ | – | – | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`get(String namespace, String label)`](#getstring-namespace-string-label) | `String` | ✓ | – | – | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`translationExists(string namespace, string label, string language)`](#translationexistsstring-namespace-string-label-string-language) | `Boolean` | ✓ | – | – | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`get(String namespace, String label, String language)`](#getstring-namespace-string-label-string-language)<br>new in [Summer '23](../changes/summer-23.md) | `String` | ✓ | – | – | ✓ | ✓ | ✓ | ✓ | ✓ | – |
+| [`get(String namespace, String label)`](#getstring-namespace-string-label)<br>new in [Summer '23](../changes/summer-23.md) | `String` | ✓ | – | – | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [`translationExists(string namespace, string label, string language)`](#translationexistsstring-namespace-string-label-string-language)<br>new in [Summer '23](../changes/summer-23.md) | `Boolean` | ✓ | – | – | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 
 ## Methods with TIA
 

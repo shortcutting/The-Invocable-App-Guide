@@ -15,5 +15,5 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`fetch(Integer position, Integer count)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursor.html#fetchposition-count) | `List<SObject>` | ✓ | ✓ | ✓ |
-| [`getNumRecords()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursor.html#getnumrecords) | `Integer` | ✓ | ✓ | ✓ |
+| [`fetch(Integer position, Integer count)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursor.html#fetchposition-count)<br>new in [Spring '24](../changes/spring-24.md) | `List<SObject>` | ✓ | ✓ | ✓ |
+| [`getNumRecords()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-database-cursor.html#getnumrecords)<br>new in [Spring '24](../changes/spring-24.md) | `Integer` | ✓ | ✓ | ✓ |

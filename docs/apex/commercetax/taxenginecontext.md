@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getNamedUri()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxenginecontext.html#getnameduri) | `String` | ✓ | ✓ | ✓ |
-| [`getRequest()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxenginecontext.html#getrequest) | `commercetax.TaxEngineRequest` | ✓ | ✓ | ✓ |
-| [`getRequestType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxenginecontext.html#getrequesttype) | `commercetax.RequestType` | ✓ | ✓ | ✓ |
+| [`getNamedUri()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxenginecontext.html#getnameduri)<br>new in Winter '24 or earlier | `String` | ✓ | ✓ | ✓ |
+| [`getRequest()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxenginecontext.html#getrequest)<br>new in Winter '24 or earlier | `commercetax.TaxEngineRequest` | ✓ | ✓ | ✓ |
+| [`getRequestType()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-commercetax-taxenginecontext.html#getrequesttype)<br>new in Winter '24 or earlier | `commercetax.RequestType` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`predict(ConnectApi.CdpMlBasePredictInput predict)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpmachinelearning-static-methods.html#predictpredict) | `ConnectApi.CdpMlPredictResult` | ✓ | ✓ | ✓ |
+| [`predict(ConnectApi.CdpMlBasePredictInput predict)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpmachinelearning-static-methods.html#predictpredict)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.CdpMlPredictResult` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

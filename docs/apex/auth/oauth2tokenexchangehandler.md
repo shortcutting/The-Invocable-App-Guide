@@ -16,9 +16,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
 | `getContactForTokenSubject(Id networkId, Auth.TokenValidationResult result, Boolean canCreateContact, String appDeveloperName, Auth.IntegratingAppType appType)` | `Contact` | – | ✓ | ✓ |
-| [`getUserForTokenSubject(Id networkId, Auth.TokenValidationResult result, Boolean canCreateUser, String appDeveloperName, Auth.IntegratingAppType appType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-oauth2tokenexchangehandler.html#getuserfortokensubjectnetworkid-result-cancreateuser-appdevelopername-apptype) | `User` | ✓ | ✓ | ✓ |
+| [`getUserForTokenSubject(Id networkId, Auth.TokenValidationResult result, Boolean canCreateUser, String appDeveloperName, Auth.IntegratingAppType appType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-oauth2tokenexchangehandler.html#getuserfortokensubjectnetworkid-result-cancreateuser-appdevelopername-apptype)<br>new in [Spring '24](../changes/spring-24.md) | `User` | ✓ | ✓ | ✓ |
 | `mapToUser(Id networkId, Auth.TokenValidationResult result, Boolean canCreateUser, Boolean canCreateContact, String appDeveloperName, Auth.IntegratingAppType appType)` | `Boolean` | – | ✓ | ✓ |
-| [`validateIncomingToken(String appDeveloperName, Auth.IntegratingAppType appType, String incomingToken, Auth.OAuth2TokenExchangeType tokenType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-oauth2tokenexchangehandler.html#validateincomingtokenappdevelopername-apptype-incomingtoken-tokentype) | `Auth.TokenValidationResult` | ✓ | ✓ | ✓ |
+| [`validateIncomingToken(String appDeveloperName, Auth.IntegratingAppType appType, String incomingToken, Auth.OAuth2TokenExchangeType tokenType)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-oauth2tokenexchangehandler.html#validateincomingtokenappdevelopername-apptype-incomingtoken-tokentype)<br>new in [Spring '24](../changes/spring-24.md) | `Auth.TokenValidationResult` | ✓ | ✓ | ✓ |
 
 ## Constructors
 

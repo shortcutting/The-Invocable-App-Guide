@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`getDatabaseSchemas(String connectionId, ConnectApi.ConnectionDbSchemaCollectionInputRepresentation getDatabaseSchemasInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpconnection-static-methods.html#getdatabaseschemasconnectionid-getdatabaseschemasinput) | `ConnectApi.ConnectionDbSchemaCollection` | ✓ | ✓ | – |
+| [`getDatabaseSchemas(String connectionId, ConnectApi.ConnectionDbSchemaCollectionInputRepresentation getDatabaseSchemasInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-cdpconnection-static-methods.html#getdatabaseschemasconnectionid-getdatabaseschemasinput)<br>new in [Summer '25](../changes/summer-25.md) | `ConnectApi.ConnectionDbSchemaCollection` | ✓ | ✓ | – |
 
 ## Constructors
 

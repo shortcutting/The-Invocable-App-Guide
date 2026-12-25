@@ -19,7 +19,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 | `getCommunityDomainSsoUrl(String startUrl, String developerName)` | `String` | – | ✓ | ✓ |
 | `getSamlProviders()` | `List<SamlSsoConfig>` | – | ✓ | ✓ |
 | `getSamlSsoUrl(String startUrl, String samlId)` | `String` | – | ✓ | ✓ |
-| `getSamlSsoUrlNoCache(String startUrl, String samlId)` | `String` | – | ✓ | ✓ |
+| `getSamlSsoUrlNoCache(String startUrl, String samlId)`<br>new in [Summer '22](../changes/summer-22.md) | `String` | – | ✓ | ✓ |
 | `getSsoUrl(String startUrl, String developerName)` | `String` | – | ✓ | ✓ |
 | `handleIdp()` | `String` | – | ✓ | ✓ |
 

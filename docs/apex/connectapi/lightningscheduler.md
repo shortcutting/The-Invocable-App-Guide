@@ -15,8 +15,8 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`createServiceAppointment(ConnectApi.CreateServiceAppointmentInput createServiceAppointmentInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-lightningscheduler-static-methods.html#createserviceappointmentcreateserviceappointmentinput) | `ConnectApi.ServiceAppointmentOutput` | ✓ | ✓ | – |
-| [`updateServiceAppointment(ConnectApi.UpdateServiceAppointmentInput updateServiceAppointmentInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-lightningscheduler-static-methods.html#updateserviceappointmentupdateserviceappointmentinput) | `ConnectApi.ServiceAppointmentOutput` | ✓ | ✓ | – |
+| [`createServiceAppointment(ConnectApi.CreateServiceAppointmentInput createServiceAppointmentInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-lightningscheduler-static-methods.html#createserviceappointmentcreateserviceappointmentinput)<br>new in [Winter '22](../changes/winter-22.md) | `ConnectApi.ServiceAppointmentOutput` | ✓ | ✓ | – |
+| [`updateServiceAppointment(ConnectApi.UpdateServiceAppointmentInput updateServiceAppointmentInput)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-lightningscheduler-static-methods.html#updateserviceappointmentupdateserviceappointmentinput)<br>new in [Winter '22](../changes/winter-22.md) | `ConnectApi.ServiceAppointmentOutput` | ✓ | ✓ | – |
 
 ## Constructors
 

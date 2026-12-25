@@ -22,15 +22,15 @@ TIA 63.1.0 offers **12 of 51** methods of this class. [Apex Reference Guide](htt
 | `assertEquals(Object expected, Object actual)` | `void` | – | ✓ | ✓ | – | – | – | – | – | – |
 | [`assertNotEquals(Object expected, Object actual, Object msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#assertnotequalsexpected-actual-msg) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | `assertNotEquals(Object expected, Object actual)` | `void` | – | ✓ | ✓ | – | – | – | – | – | – |
-| [`attachFinalizer(Object finalizer)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#attachfinalizerfinalizer) | `void` | ✓ | ✓ | – | – | – | – | – | – | – |
+| [`attachFinalizer(Object finalizer)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#attachfinalizerfinalizer)<br>new in Winter '24 or earlier | `void` | ✓ | ✓ | – | – | – | – | – | – | – |
 | `attachFinalizer(System.Finalizer finalizer)` | `void` | – | – | ✓ | – | – | – | – | – | – |
 | `changeOwnPassword(String oldPassword, String newPassword)` | `void` | – | ✓ | ✓ | – | – | – | – | – | – |
 | [`currentPageReference()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#currentpagereference) | `System.PageReference` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`currentTimeMillis()`](#currenttimemillis) | `Long` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`debug(LoggingLevel logLevel, Object msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#debugloglevel-msg) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`debug(Object msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#debugmsg) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`enqueueJob(Object queueable, Integer delay)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#enqueuejobqueueable-delay) | `Id` | ✓ | ✓ | – | – | – | – | – | – | – |
-| [`enqueueJob(Object queueable, Object asyncoptions)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#enqueuejobqueueable-asyncoptions) | `Id` | ✓ | ✓ | – | – | – | – | – | – | – |
+| [`enqueueJob(Object queueable, Integer delay)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#enqueuejobqueueable-delay)<br>new in [Spring '23](../changes/spring-23.md) | `Id` | ✓ | ✓ | – | – | – | – | – | – | – |
+| [`enqueueJob(Object queueable, Object asyncoptions)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#enqueuejobqueueable-asyncoptions)<br>new in [Summer '23](../changes/summer-23.md) | `Id` | ✓ | ✓ | – | – | – | – | – | – | – |
 | [`enqueueJob(Object queueableObj)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#enqueuejobqueueableobj) | `ID` | ✓ | ✓ | – | – | – | – | – | – | – |
 | `enqueueJob(System.Queueable queueable, Integer delay)` | `Id` | – | – | ✓ | – | – | – | – | – | – |
 | `enqueueJob(System.Queueable queueable, System.AsyncOptions asyncoptions)` | `Id` | – | – | ✓ | – | – | – | – | – | – |
@@ -45,16 +45,16 @@ TIA 63.1.0 offers **12 of 51** methods of this class. [Apex Reference Guide](htt
 | [`isScheduled()`](#isscheduled) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`movePassword(ID targetUserId, ID sourceUserId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#movepasswordtargetuseridsourceuserid) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`now()`](#now) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [`pauseJobById(String cronTriggerId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#pausejobbyidcrontriggerid) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`pauseJobByName(String jobName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#pausejobbynamejobname) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`pauseJobById(String cronTriggerId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#pausejobbyidcrontriggerid)<br>new in [Spring '25](../changes/spring-25.md) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`pauseJobByName(String jobName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#pausejobbynamejobname)<br>new in [Spring '25](../changes/spring-25.md) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`process(List<Id> workItemIds, String action, String comments, String nextApprover)`](#processlistid-workitemids-string-action-string-comments-string-nextapprover) | `List<Id>` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`purgeOldAsyncJobs(Date dt, Integer numOfJobs)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#purgeoldasyncjobsdt-numofjobs) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`purgeOldAsyncJobs(Date dt, Integer numOfJobs)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#purgeoldasyncjobsdt-numofjobs)<br>new in [Spring '26](../changes/spring-26.md) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`purgeOldAsyncJobs(Date dt)`](#purgeoldasyncjobsdate-dt) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`requestVersion()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#requestversion) | `System.Version` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`resetPassword(ID userId, Boolean sendUserEmail)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#resetpassworduserid-senduseremail) | `System.ResetPasswordResult` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`resetPasswordWithEmailTemplate(Id userId, Boolean sendUserEmail, String emailTemplateName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#resetpasswordwithemailtemplateuserid-senduseremail-emailtemplatename) | `System.ResetPasswordResult` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`resumeJobById(String cronTriggerId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#resumejobbyidcrontriggerid) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
-| [`resumeJobByName(String jobName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#resumejobbynamejobname) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`resumeJobById(String cronTriggerId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#resumejobbyidcrontriggerid)<br>new in [Spring '25](../changes/spring-25.md) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`resumeJobByName(String jobName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#resumejobbynamejobname)<br>new in [Spring '25](../changes/spring-25.md) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | `runAs(Package.Version version)` | `void` | – | – | ✓ | – | – | – | – | – | – |
 | `runAs(SObject user, Object block)` | `void` | – | ✓ | ✓ | – | – | – | – | – | – |
 | [`runAs(System.Version version)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#runasversion) | `void` | ✓ | ✓ | – | – | – | – | – | – | – |

@@ -15,7 +15,7 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`stripInaccessible(System.AccessType accessCheckType, List<SObject> sourceRecords, Boolean enforceRootObjectCRUD, Id permissionSetId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-security.html#stripinaccessibleaccesschecktype-sourcerecords-enforcerootobjectcrud-permissionsetiddeveloper-preview) | `System.SObjectAccessDecision` | ✓ | ✓ | ✓ |
+| [`stripInaccessible(System.AccessType accessCheckType, List<SObject> sourceRecords, Boolean enforceRootObjectCRUD, Id permissionSetId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-security.html#stripinaccessibleaccesschecktype-sourcerecords-enforcerootobjectcrud-permissionsetiddeveloper-preview)<br>new in [Winter '24](../changes/winter-24.md) (Developer Preview) | `System.SObjectAccessDecision` | ✓ | ✓ | ✓ |
 | [`stripInaccessible(System.AccessType accessCheckType, List<SObject> sourceRecords, Boolean enforceRootObjectCRUD)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-security.html#stripinaccessibleaccesschecktype-sourcerecords-enforcerootobjectcrud) | `System.SObjectAccessDecision` | ✓ | ✓ | ✓ |
 | [`stripInaccessible(System.AccessType accessCheckType, List<SObject> sourceRecords)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-security.html#stripinaccessibleaccesschecktype-sourcerecords) | `System.SObjectAccessDecision` | ✓ | ✓ | ✓ |
 

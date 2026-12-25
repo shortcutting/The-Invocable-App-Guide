@@ -15,9 +15,9 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`decreaseRedemption(ConnectApi.CouponCodeRedemptionInput couponCodeRedemption)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercepromotions-static-methods.html#decreaseredemptioncouponcoderedemption) | `ConnectApi.CouponCodeRedemptionCollection` | ✓ | ✓ | – |
-| [`evaluate(ConnectApi.PromotionEvaluateInput salesTransaction)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercepromotions-static-methods.html#evaluatesalestransaction) | `ConnectApi.PromotionEvaluation` | ✓ | ✓ | – |
-| [`increaseRedemption(ConnectApi.CouponCodeRedemptionInput couponCodeRedemption)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercepromotions-static-methods.html#increaseredemptioncouponcoderedemption) | `ConnectApi.CouponCodeRedemptionCollection` | ✓ | ✓ | – |
+| [`decreaseRedemption(ConnectApi.CouponCodeRedemptionInput couponCodeRedemption)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercepromotions-static-methods.html#decreaseredemptioncouponcoderedemption)<br>new in [Summer '23](../changes/summer-23.md) | `ConnectApi.CouponCodeRedemptionCollection` | ✓ | ✓ | – |
+| [`evaluate(ConnectApi.PromotionEvaluateInput salesTransaction)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercepromotions-static-methods.html#evaluatesalestransaction)<br>new in [Spring '23](../changes/spring-23.md) | `ConnectApi.PromotionEvaluation` | ✓ | ✓ | – |
+| [`increaseRedemption(ConnectApi.CouponCodeRedemptionInput couponCodeRedemption)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-connectapi-commercepromotions-static-methods.html#increaseredemptioncouponcoderedemption)<br>new in [Summer '23](../changes/summer-23.md) | `ConnectApi.CouponCodeRedemptionCollection` | ✓ | ✓ | – |
 
 ## Constructors
 

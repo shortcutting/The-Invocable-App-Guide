@@ -17,7 +17,7 @@ TIA 63.1.0 offers **10 of 24** methods of this class. [Apex Reference Guide](htt
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`contains(Set<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-session.html#containssetofkeys) | `Map<String, Boolean>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`contains(String key)`](#containsstring-key) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
-| [`get(Set<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-session.html#getkeys) | `Map<String, Object>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
+| [`get(Set<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-session.html#getkeys)<br>new in [Spring '22](../changes/spring-22.md) | `Map<String, Object>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`get(String key)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-session.html#getkey) | `Object` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`get(System.Type cacheBuilder, String key)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-session.html#getcachebuilder-key) | `Object` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getAvgGetSize()`](#getavggetsize) | `Long` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |

@@ -15,10 +15,10 @@ TIA 63.1.0 has no methods of this class. [Apex Reference Guide](https://develope
 
 | Method | Returns | Guide | jorje | Tooling |
 | --- | --- | :-: | :-: | :-: |
-| [`build()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult-builder.html#build) | `Messaging.ActionResult` | ✓ | ✓ | – |
-| [`withErrorCode(Messaging.ActionError errorCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult-builder.html#witherrorcodeerrorcode) | `Messaging.ActionResult.Builder` | ✓ | ✓ | – |
-| [`withMessage(String message)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult-builder.html#withmessagemessage) | `Messaging.ActionResult.Builder` | ✓ | ✓ | – |
-| [`withSuccess(Boolean success)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult-builder.html#withsuccesssuccess) | `Messaging.ActionResult.Builder` | ✓ | ✓ | – |
+| [`build()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult-builder.html#build)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionResult` | ✓ | ✓ | – |
+| [`withErrorCode(Messaging.ActionError errorCode)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult-builder.html#witherrorcodeerrorcode)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionResult.Builder` | ✓ | ✓ | – |
+| [`withMessage(String message)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult-builder.html#withmessagemessage)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionResult.Builder` | ✓ | ✓ | – |
+| [`withSuccess(Boolean success)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-messaging-actionresult-builder.html#withsuccesssuccess)<br>new in [Winter '26](../changes/winter-26.md) | `Messaging.ActionResult.Builder` | ✓ | ✓ | – |
 
 ## Constructors
 
