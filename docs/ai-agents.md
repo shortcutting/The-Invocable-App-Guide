@@ -81,6 +81,16 @@ split_text:
 
 We tested the agent and this action with TIA <!--n:version-->63.1.0<!--/n--> in a scratch org with Agentforce.
 
+### Check the answers of your agent
+
+An agent can answer without calling an action, even if the instructions say "Always use an action". Such an answer looks like any other. This happened to us with instructions that ended with a rule for errors, such as "If an action returns an error message, correct the input". The agent then behaved as if it had already called an action. These changes helped:
+
+- Start the instructions with "Call an action first, for every question."
+- Name the outputs that belong in the answer, for example `dueDateText`.
+- Write what to do after an error in the description of the output, not in the instructions.
+
+Ask questions for which you have calculated the answer in another way. If an answer is wrong, look at the trace of the session. It shows which actions the agent called, and with which inputs. For `sf agent preview`, the traces are in the folder `.sfdx/agents` of your project.
+
 ### Example: business hours for an MCP client
 
 This example offers the same four recipes as tools to an MCP client.

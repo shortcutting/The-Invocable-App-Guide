@@ -30,7 +30,7 @@ subagent business_hours:
 
     reasoning:
         instructions: ->
-            | Answer the question with the result of an action.
+            | Call an action first, for every question. Do not answer before you have its result.
               Use the business hours that the question names, otherwise Default.
               Pass dates and times to the actions in ISO 8601 with the offset, for example 2026-12-24T16:00:00+01:00.
               If the user names no time zone, the times are in Europe/Berlin.

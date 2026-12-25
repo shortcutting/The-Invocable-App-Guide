@@ -170,9 +170,10 @@ actions:
 
 - Prefer a flow: its inputs have understandable names, and it can look up IDs and check values.
 - Return dates and durations as finished text, such as `Tuesday, December 22, 2026, 12:50 PM` and `31 h 35 min`, and tell the agent to copy it. Models make mistakes when they rewrite `2026-12-22T11:50:00Z` or 31.58 hours.
-- Tell the agent in the instructions to use the action instead of calculating, and in which format and time zone to pass dates: `2026-12-24T16:00:00+01:00`.
+- Start the instructions with "Call an action first, for every question." Without it, an agent can calculate the answer itself, although the instructions say "Always use an action". Name the outputs to copy, and in which format and time zone to pass dates: `2026-12-24T16:00:00+01:00`.
+- Write what to do after an error in the description of the output, not in the instructions. As the last instruction, it can make the agent behave as if it had already called the action.
 - A complete, tested agent is in the folder [`aiAuthoringBundles/TIA_Business_Hours`](https://github.com/shortcutting/The-Invocable-App-Guide/tree/main/force-app/main/default/aiAuthoringBundles/TIA_Business_Hours).
-- Test it with real actions: `sf agent preview start --authoring-bundle <name> --use-live-actions --target-org <alias> --json`, then `sf agent preview send --authoring-bundle <name> --session-id <id> --utterance "<question>" --target-org <alias> --json`. Compare the answers with results that you calculated in another way.
+- Test it with real actions: `sf agent preview start --authoring-bundle <name> --use-live-actions --target-org <alias> --json`, then `sf agent preview send --authoring-bundle <name> --session-id <id> --utterance "<question>" --target-org <alias> --json`. Compare the answers with results that you calculated in another way, and check in `.sfdx/agents/<name>/sessions/*/traces` that the agent called the action.
 
 ## Offer a flow as a tool for other AI clients (MCP)
 
