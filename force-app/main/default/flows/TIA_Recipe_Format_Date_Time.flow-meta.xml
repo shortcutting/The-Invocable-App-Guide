@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Format</name>
+        <label>Format date and time</label>
+        <locationX>176</locationX>
+        <locationY>134</locationY>
+        <actionName>I1__SystemDatetimeFormat0b28e</actionName>
+        <actionType>apex</actionType>
+        <connector>
+            <targetReference>Set_outputs</targetReference>
+        </connector>
+        <flowTransactionModel>Automatic</flowTransactionModel>
+        <inputParameters>
+            <name>variableToApplyMethodOnIV</name>
+            <value>
+                <elementReference>dateTime</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>dateFormatStringIV</name>
+            <value>
+                <elementReference>pattern</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>timezoneIV</name>
+            <value>
+                <elementReference>timeZone</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>I1__SystemDatetimeFormat0b28e</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+        <versionSegment>1</versionSegment>
+    </actionCalls>
+    <apiVersion>63.0</apiVersion>
+    <assignments>
+        <name>Set_outputs</name>
+        <label>Set outputs</label>
+        <locationX>176</locationX>
+        <locationY>242</locationY>
+        <assignmentItems>
+            <assignToReference>formatted</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Format.result</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description
+    >Formats a date and time with a pattern in a time zone.</description>
+    <environments>Default</environments>
+    <interviewLabel
+    >TIA Recipe: Format Date and Time {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>TIA Recipe: Format Date and Time</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Format</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>dateTime</name>
+        <description>Date and time to format</description>
+        <dataType>DateTime</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>pattern</name>
+        <description>Pattern of the result</description>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <stringValue>dd.MM.yyyy HH:mm</stringValue>
+        </value>
+    </variables>
+    <variables>
+        <name>timeZone</name>
+        <description>Time zone of the result</description>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <stringValue>Europe/Berlin</stringValue>
+        </value>
+    </variables>
+    <variables>
+        <name>formatted</name>
+        <description>Date and time as text</description>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+</Flow>

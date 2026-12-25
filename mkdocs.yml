@@ -1,234 +1,172 @@
-### [Configuration](https://www.mkdocs.org/user-guide/configuration/#configuration) ###
+# Configuration of the documentation. The site is built with Zensical (https://zensical.org),
+# which reads the configuration of Material for MkDocs.
+#
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+#   node scripts/docs/build-pages.mjs     # only after changes in the folder data
+#   .venv/bin/zensical serve
 
-### [Project information](https://www.mkdocs.org/user-guide/configuration/#project-information) ###
 site_name: "TIA: The Invocable App"
 site_url: https://www.theinvocable.app/
-repo_url: https://github.com/shortcutting/The-Invocable-App-Guide
-repo_name: shortcutting/The-Invocable-App-Guide
-edit_uri: edit/main/docs/
-# edit_uri_template: "blob/main/docs/{path}"
-site_description:
-  "TIA is a Salesforce App that extends Flow with 600+ powerful, reusable
-  invocable actions for admins, developers, architects and consultants."
+site_description: >-
+    TIA is a managed package for Salesforce that makes standard Apex methods available
+    in Flow, REST and Lightning web components.
 site_author: Benjamin Lörincz
-copyright:
-  Copyright &copy; 2023 - 2026 Benjamin Lörincz
-  # <a href="#__consent">Change cookie settings</a> # TODO no tracking needed, Google Analytics in the future?
-remote_branch: gh-pages
-remote_name: origin
+copyright: Copyright &copy; 2023 - 2026 Benjamin Lörincz
+repo_url: https://github.com/shortcutting/The-Invocable-App-Guide
+repo_name: GitHub
+edit_uri: edit/main/docs/
 
-### [Documentation layout](https://www.mkdocs.org/user-guide/configuration/#documentation-layout) ###
-# TODO
 nav:
-  - Home: "index.md" # TODO
-  - "Getting Started": "getting-started.md" # TODO
-  - "Advanced Usage": "advanced-usage.md" # TODO
-  - "TIA Reference Guide": "tia-reference-guide.md" # TODO
-  - "Issues": "https://github.com/shortcutting/The-Invocable-App-Guide/issues"
-  - "Milestones": "https://github.com/shortcutting/The-Invocable-App-Guide/milestones"
-  # - "Discussions": "https://github.com/shortcutting/The-Invocable-App-Guide/discussions"
-  - "Roadmap": "https://github.com/orgs/shortcutting/projects/6"
-  - "TIA on AppExchange": "https://appexchange.salesforce.com/appxListingDetail?listingId=fbb2c87d-242b-4766-9d64-b5ac376cea1c"
-  # - "Imprint": "../LEGALNOTICE.md"
-# exclude_docs: |
-#   api-config.json    # A file with this name anywhere.
-#   /requirements.txt  # Top-level "docs/requirements.txt".
-#   *.py               # Any file with this extension anywhere.
-#   !/foo/example.py   # But keep this particular file.
-# draft_docs: |
-#   drafts/               # A "drafts" directory anywhere.
-#   _unpublished.md       # A md file ending in _unpublished.md
-#   !/foo_unpublished.md  # But keep this particular file.
-# not_in_nav: |
-#   /private.md
+    - Home: index.md
+    - Guide:
+          - Getting started: getting-started.md
+          - Do I need TIA?: when-to-use.md
+          - Flow: flow.md
+          - REST: rest.md
+          - Lightning web components: lwc.md
+          - AI agents: ai-agents.md
+          - Access and security: security.md
+    - Recipes: recipes.md
+    - Method finder: finder.md
+    - Reference:
+          - TIA reference: tia-reference-guide.md
+          - Apex index: apex/index.md
+    - Project:
+          - Issues: https://github.com/shortcutting/The-Invocable-App-Guide/issues
+          - Milestones: https://github.com/shortcutting/The-Invocable-App-Guide/milestones
+          - Roadmap: https://github.com/orgs/shortcutting/projects/6
+          - TIA on AppExchange: https://appexchange.salesforce.com/appxListingDetail?listingId=fbb2c87d-242b-4766-9d64-b5ac376cea1c
+          - Imprint: imprint.md
+
+# The pages of the Apex classes are linked from the index. In the navigation they would make each page several times larger.
+not_in_nav: |
+    /apex/*/
+
 validation:
-  omitted_files: warn
-  absolute_links: warn # Or "relative_to_docs" - new in MkDocs 1.6
-  unrecognized_links: warn
-  anchors: warn # New in MkDocs 1.6
+    omitted_files: warn
+    absolute_links: warn
+    unrecognized_links: warn
+    anchors: warn
 
-### [Build directories](https://www.mkdocs.org/user-guide/configuration/#build-directories) ###
-### [Choosing your Theme](https://www.mkdocs.org/user-guide/choosing-your-theme/) ###
 theme:
-  name: material
-  # locale: en
-  # custom_dir: my_theme_customizations/
-  # static_templates:
-  #   - sitemap.html
-  # include_sidebar: false
-  language: en
-  logo: assets/Logo-TIA-small.jpg # TODO update logo?
-  favicon: assets/Logo-Shortcutting.jpg # TODO update favicon?
-  icon:
-    repo: fontawesome/brands/git-alt
-  font:
-    false # GDPR (DSGVO) compliant: no Google Fonts
-    # text: Roboto
-  direction: ltr
-  palette:
-    - media: "(prefers-color-scheme)"
-      toggle:
-        icon: material/link
-        name: Switch to light mode
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: indigo
-      accent: indigo
-      toggle:
-        icon: material/toggle-switch
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: black
-      accent: indigo
-      toggle:
-        icon: material/toggle-switch-off
-        name: Switch to system preference
-  features:
-    # - announce.dismiss
-    - content.action.edit
-    - content.action.view
-    - content.code.annotate
-    - content.code.copy
-    # - content.code.select
-    # - content.footnote.tooltips
-    # - content.tabs.link
-    - content.tooltips
-    # - header.autohide
-    # - navigation.expand
-    - navigation.footer
-    - navigation.indexes
-    - navigation.instant
-    - navigation.instant.prefetch
-    - navigation.instant.progress
-    - navigation.path
-    # - navigation.prune # TODO check again if we hit certain amount of pages
-    - navigation.sections
-    - navigation.tabs
-    - navigation.tabs.sticky
-    - navigation.top
-    - navigation.tracking
-    - search.highlight
-    - search.share
-    - search.suggest
-    - toc.follow
-    # - toc.integrate
-docs_dir: docs
-site_dir: site
-# extra_css:
-#   - css/extra.css
-#   - css/second_extra.css
-# extra_javascript:
-#   - some_plain_javascript.js       # <script src="some_plain_javascript.js"></script>
-#         # New behavior in MkDocs 1.5:
-#   - implicitly_as_module.mjs       # <script src="implicitly_as_module.mjs" type="module"></script>
-#         # Config keys only supported since MkDocs 1.5:
-#   - path: explicitly_as_module.mjs # <script src="explicitly_as_module.mjs" type="module"></script>
-#     type: module
-#   - path: deferred_plain.js        # <script src="deferred_plain.js" defer></script>
-#     defer: true
-#   - path: scripts/async_module.mjs # <script src="scripts/async_module.mjs" type="module" async></script>
-#     type: module
-#     async: true
-# extra_templates:
+    name: material
+    custom_dir: overrides
+    language: en
+    logo: assets/logo.svg
+    favicon: assets/favicon.svg
+    icon:
+        repo: fontawesome/brands/github
+    font: false # GDPR (DSGVO): no request to Google Fonts
+    palette:
+        - media: "(prefers-color-scheme)"
+          primary: custom
+          accent: custom
+          toggle:
+              icon: material/brightness-auto
+              name: Switch to light mode
+        - media: "(prefers-color-scheme: light)"
+          scheme: default
+          primary: custom
+          accent: custom
+          toggle:
+              icon: material/weather-sunny
+              name: Switch to dark mode
+        - media: "(prefers-color-scheme: dark)"
+          scheme: slate
+          primary: custom
+          accent: custom
+          toggle:
+              icon: material/weather-night
+              name: Switch to system preference
+    features:
+        - content.action.edit
+        - content.action.view
+        - content.code.annotate
+        - content.code.copy
+        - content.tabs.link
+        - content.tooltips
+        - navigation.footer
+        - navigation.indexes
+        - navigation.instant
+        - navigation.instant.progress
+        - navigation.path
+        - navigation.sections
+        - navigation.tabs
+        - navigation.tabs.sticky
+        - navigation.top
+        - navigation.tracking
+        - search.highlight
+        - search.share
+        - search.suggest
+        - toc.follow
+
+extra_css:
+    - assets/stylesheets/extra.css
+extra_javascript:
+    - path: assets/javascripts/finder.js
+      type: module
+
 extra:
-  # alternate: # TODO Provide documentation in German as well in the future
-  #  - name: English
-  #    link: /en/
-  #    lang: en
-  #  - name: Deutsch
-  #    link: /de/
-  #    lang: de
-  # consent: # TODO no tracking needed, Google Analytics in the future?
-  #   title: Cookie consent
-  #   description: >-
-  #     We use cookies to recognize your repeated visits and preferences, as well
-  #     as to measure the effectiveness of our documentation and whether users
-  #     find what they're searching for. With your consent, you're helping us to
-  #     make our documentation better.
-  generator: true
-  social:
-    - icon: fontawesome/brands/salesforce
-      link: https://appexchange.salesforce.com/appxListingDetail?listingId=fbb2c87d-242b-4766-9d64-b5ac376cea1c
-    - icon: fontawesome/brands/github
-      link: https://github.com/shortcutting/The-Invocable-App-Guide
-    - icon: fontawesome/brands/github
-      link: https://github.com/benjaminloerincz
-    - icon: fontawesome/brands/x-twitter
-      link: https://x.com/bloerincz
-    - icon: fontawesome/brands/linkedin
-      link: https://www.linkedin.com/company/shortcutting/
-    - icon: simple/xing
-      link: https://www.xing.com/profile/Benjamin_Loerincz
+    generator: true
+    social:
+        - icon: fontawesome/brands/salesforce
+          link: https://appexchange.salesforce.com/appxListingDetail?listingId=fbb2c87d-242b-4766-9d64-b5ac376cea1c
+        - icon: fontawesome/brands/github
+          link: https://github.com/shortcutting/The-Invocable-App-Guide
+        - icon: fontawesome/brands/x-twitter
+          link: https://x.com/bloerincz
+        - icon: fontawesome/brands/linkedin
+          link: https://www.linkedin.com/company/shortcutting/
+        - icon: simple/xing
+          link: https://www.xing.com/profile/Benjamin_Loerincz
 
-### [Preview controls, Live Reloading, watch](https://www.mkdocs.org/user-guide/configuration/#watch) ###
-# watch:
-#   - directory_a
-#   - directory_b
-use_directory_urls: true
-strict: false
-dev_addr: 127.0.0.1:8000
-
-### [Formatting options](https://www.mkdocs.org/user-guide/configuration/#formatting-options) ###
 plugins:
-  # - optimize # TODO throws error?
-  - privacy
-  - social
-  - search:
-      separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
-      # min_search_length: 2 # deprecated?
-      lang: en
-      # prebuild_index: true # deprecated?
-      # indexing: full # deprecated?
-      # index_hyphenated: true # finds "Invocable" if we search for "Invocable-App" # deprecated?
+    - privacy:
+          # the theme names more scripts, but no page uses them
+          assets_include:
+              - unpkg.com/mermaid*
+    - social
+    - search:
+          # splits names such as String.stripHtmlTags at dots, brackets and capital letters
+          separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
+          lang: en
 
-# Extensions
 markdown_extensions:
-  - abbr
-  - admonition
-  - attr_list
-  - def_list
-  - footnotes
-  - md_in_html
-  - tables
-  - toc:
-      permalink: true
-  - pymdownx.arithmatex:
-      generic: true
-  - pymdownx.betterem:
-      smart_enable: all
-  - pymdownx.caret
-  - pymdownx.details
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
-  - pymdownx.highlight:
-      anchor_linenums: true
-      line_spans: __span
-      pygments_lang_class: true
-  - pymdownx.inlinehilite
-  - pymdownx.keys
-  - pymdownx.magiclink:
-      normalize_issue_symbols: true
-      repo_url_shorthand: true
-      user: shortcutting
-      repo: The-Invocable-App-Guide
-  - pymdownx.mark
-  - pymdownx.smartsymbols
-  - pymdownx.snippets:
-      # auto_append: # TODO
-      #   - includes/mkdocs.md # TODO
-  - pymdownx.superfences:
-      custom_fences:
-        - name: mermaid
-          class: mermaid
-          format: !!python/name:pymdownx.superfences.fence_code_format
-  - pymdownx.tabbed:
-      alternate_style: true
-      combine_header_slug: true
-      slugify: !!python/object/apply:pymdownx.slugs.slugify
-        kwds:
-          case: lower
-  - pymdownx.tasklist:
-      custom_checkbox: true
-  - pymdownx.tilde
+    - abbr
+    - admonition
+    - attr_list
+    - def_list
+    - footnotes
+    - md_in_html
+    - tables
+    - toc:
+          permalink: true
+    - pymdownx.betterem:
+          smart_enable: all
+    - pymdownx.caret
+    - pymdownx.details
+    - pymdownx.emoji:
+          emoji_index: !!python/name:material.extensions.emoji.twemoji
+          emoji_generator: !!python/name:material.extensions.emoji.to_svg
+    - pymdownx.highlight:
+          anchor_linenums: true
+          line_spans: __span
+          pygments_lang_class: true
+    - pymdownx.inlinehilite
+    - pymdownx.keys
+    - pymdownx.mark
+    - pymdownx.snippets
+    - pymdownx.superfences:
+          custom_fences:
+              - name: mermaid
+                class: mermaid
+                format: !!python/name:pymdownx.superfences.fence_code_format
+    - pymdownx.tabbed:
+          alternate_style: true
+          combine_header_slug: true
+          slugify: !!python/object/apply:pymdownx.slugs.slugify
+              kwds:
+                  case: lower
+    - pymdownx.tasklist:
+          custom_checkbox: true
+    - pymdownx.tilde

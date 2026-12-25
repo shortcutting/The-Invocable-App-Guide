@@ -1,0 +1,154 @@
+# TIA in flow metadata
+
+## Action
+
+```xml
+<actionCalls>
+    <name>Split_text</name>
+    <label>Split text</label>
+    <locationX>176</locationX>
+    <locationY>134</locationY>
+    <actionName>I1__SystemStringSplitbfba4</actionName>
+    <actionType>apex</actionType>
+    <connector>
+        <targetReference>Next_element</targetReference>
+    </connector>
+    <faultConnector>
+        <targetReference>Handle_error</targetReference>
+    </faultConnector>
+    <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+    <inputParameters>
+        <name>variableToApplyMethodOnIV</name>
+        <value>
+            <elementReference>text</elementReference>
+        </value>
+    </inputParameters>
+    <inputParameters>
+        <name>regExpIV</name>
+        <value>
+            <stringValue>\s*[;,]\s*</stringValue>
+        </value>
+    </inputParameters>
+    <nameSegment>I1__SystemStringSplitbfba4</nameSegment>
+    <storeOutputAutomatically>true</storeOutputAutomatically>
+    <versionSegment>1</versionSegment>
+</actionCalls>
+```
+
+- `actionName` and `nameSegment` are the value of `flowAction` in the list, with two underscores after `I1`.
+- The names of the inputs end with `IV`. The names of the outputs do not.
+- Other elements read the result with `Split_text.result`. No extra variable is necessary.
+- Values: `stringValue`, `numberValue`, `booleanValue`, `dateValue`, `dateTimeValue` or `elementReference`. An input for a List needs an `elementReference` to a collection.
+- Set every input. For an empty text, write `<stringValue></stringValue>`. `$GlobalConstant.EmptyString` does not deploy here, and without the input the action fails with `Argument cannot be null`.
+- Elements of the same kind must stand together in the file, for example all `actionCalls`, then all `assignments`.
+- `CurrentTransaction` is the usual value for `flowTransactionModel` in record-triggered flows, `Automatic` in screen flows.
+- Use the API version of the project for `apiVersion`.
+- Set `CanvasMode` to `AUTO_LAYOUT_CANVAS` as in the example in `assets/`. Flow Builder then arranges the elements, and all locations can be 0. If a fault path leads back to an element of the main path, add `<isGoTo>true</isGoTo>` to its connector.
+
+## Data types
+
+| Apex                           | Flow                                                          |
+| ------------------------------ | ------------------------------------------------------------- |
+| String, Id                     | String                                                        |
+| Integer, Long, Double, Decimal | Number                                                        |
+| Boolean, Date                  | Boolean, Date                                                 |
+| Datetime                       | DateTime                                                      |
+| Time                           | Time. Works although the label of some actions says otherwise |
+| SObject                        | Record, see below                                             |
+| List                           | Collection                                                    |
+| Blob                           | Not available, `flowAction` is `null`                         |
+
+## Records as input or output
+
+Methods with `SObject` need the object in the action, `T__` plus the name of the input or `U__` plus the name of the output:
+
+```xml
+<dataTypeMappings>
+    <typeName>U__result</typeName>
+    <typeValue>Account</typeValue>
+</dataTypeMappings>
+```
+
+## Save the result in the record that started the flow
+
+One element for all fields that change:
+
+```xml
+<recordUpdates>
+    <name>Save_phone</name>
+    <label>Save phone</label>
+    <locationX>0</locationX>
+    <locationY>0</locationY>
+    <faultConnector>
+        <targetReference>Handle_error</targetReference>
+    </faultConnector>
+    <inputAssignments>
+        <field>Phone</field>
+        <value>
+            <elementReference>Clean_phone.result</elementReference>
+        </value>
+    </inputAssignments>
+    <inputReference>$Record</inputReference>
+</recordUpdates>
+```
+
+## Errors
+
+| What happens                                                                | With a fault path                                                   | Without a fault path                                                                     |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| A value is wrong, or an input other than `variableToApplyMethodOn` is empty | **All** records of the batch take it, and none of them has a result | **No** record of the batch is saved                                                      |
+| `variableToApplyMethodOn` is empty                                          | Only this record takes it                                           | This record is not saved. The others are only saved if the import allows partial success |
+| Update Records fails, for example because of a validation rule              | Only this record takes it                                           | Same as above                                                                            |
+
+`$Flow.FaultMessage` contains the message.
+
+So filter bad values before the action, for example with a decision and `REGEX({!text}, "-?[0-9]+")`, and add a fault path to the action and to the element that saves.
+
+## Frequent tasks
+
+| Task                         | Method                                              | Notes                                                                                                                                                                                    |
+| ---------------------------- | --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Split text                   | `System.String.split(String regExp)`                | Regular expression: `[\|]` for a pipe, `\R` for line breaks. Empty parts at the end are left out                                                                                         |
+| Extract a value              | `System.String.replaceAll`                          | `regExp` describes the whole text: `(?s).*?Order\s+(?:No\.\s*)?([A-Z0-9-]+).*`, `replacement` is `$1`. Without a match, the text comes back unchanged: compare the result with the input |
+| Keep only certain characters | `System.String.replaceAll`                          | `[^0-9+]`, and `replacement` is `<stringValue></stringValue>`                                                                                                                            |
+| Add working hours            | `System.BusinessHours.add`                          | Milliseconds: `{!hours} * 3600000`. Get the ID with Get Records on `BusinessHours`                                                                                                       |
+| Measure working hours        | `System.BusinessHours.diff`                         | Result in milliseconds                                                                                                                                                                   |
+| Format date and time         | `System.Datetime.format` with pattern and time zone | `dd.MM.yyyy HH:mm` and `Europe/Berlin`, or `EEEE, MMMM d, h:mm a` and `America/New_York`. A wrong name such as `America/New York` causes no error, the result is then in GMT             |
+| Similar names                | `System.String.getLevenshteinDistance`              | Similarity: `1 - distance / MAX(LEN(a), LEN(b), 1)`. Compare in lower case                                                                                                               |
+| Record locked                | `System.Approval.isLocked(Id id)`                   | Needs the setting "Enable record locking and unlocking in Apex" in Process Automation Settings                                                                                           |
+
+Do not double backslashes in flow metadata. Escape `&` as `&amp;` and `<` as `&lt;`.
+
+## Deploy and test
+
+```bash
+sf project deploy start --source-dir force-app/main/default/flows --target-org <alias>
+
+# run a single action. The names end with IV
+sf api request rest /services/data/v63.0/actions/custom/apex/I1__SystemStringSplitbfba4 --method POST \
+    --body '{"inputs":[{"variableToApplyMethodOnIV":"a,b","regExpIV":","}]}' --target-org <alias>
+
+# run an autolaunched flow, one entry per interview
+sf api request rest /services/data/v63.0/actions/custom/flow/My_Flow --method POST \
+    --body '{"inputs":[{"text":"red, green"},{"text":""}]}' --target-org <alias>
+```
+
+Test a record-triggered flow with 200 records, one of them with a bad value. This example leaves no records behind:
+
+```apex
+List<Case> cases = new List<Case>();
+for (Integer i = 0; i < 200; i++) {
+    cases.add(new Case(Subject = i == 0 ? null : 'Test ' + i));
+}
+Savepoint beforeTest = Database.setSavepoint();
+insert cases;
+System.debug('CPU time: ' + Limits.getCpuTime() + ' ms');
+System.debug([SELECT Subject, ActivityDate, Description FROM Task WHERE WhatId IN :cases LIMIT 5]);
+Database.rollback(beforeTest);
+```
+
+```bash
+sf apex run --file test.apex --target-org <alias> | grep USER_DEBUG
+```
+
+`assets/TIA_Recipe_Case_Follow_Up.flow-meta.xml` is a complete, tested, record-triggered flow with Get Records, action, fault path and Create Records. The example above tests it.

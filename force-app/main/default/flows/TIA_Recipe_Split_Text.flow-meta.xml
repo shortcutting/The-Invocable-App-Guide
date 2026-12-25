@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Split_text</name>
+        <label>Split text</label>
+        <locationX>176</locationX>
+        <locationY>134</locationY>
+        <actionName>I1__SystemStringSplitbfba4</actionName>
+        <actionType>apex</actionType>
+        <connector>
+            <targetReference>Set_outputs</targetReference>
+        </connector>
+        <flowTransactionModel>Automatic</flowTransactionModel>
+        <inputParameters>
+            <name>variableToApplyMethodOnIV</name>
+            <value>
+                <elementReference>text</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>regExpIV</name>
+            <value>
+                <stringValue>\s*[;,]\s*</stringValue>
+            </value>
+        </inputParameters>
+        <nameSegment>I1__SystemStringSplitbfba4</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+        <versionSegment>1</versionSegment>
+    </actionCalls>
+    <apiVersion>63.0</apiVersion>
+    <assignments>
+        <name>Set_outputs</name>
+        <label>Set outputs</label>
+        <locationX>176</locationX>
+        <locationY>242</locationY>
+        <assignmentItems>
+            <assignToReference>parts</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Split_text.result</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description
+    >Splits text at commas and semicolons and removes the spaces around them.</description>
+    <environments>Default</environments>
+    <interviewLabel
+    >TIA Recipe: Split Text {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>TIA Recipe: Split Text</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Split_text</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>text</name>
+        <description
+        >Text with separators, for example: red, green; blue</description>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>parts</name>
+        <description>The parts of the text</description>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+</Flow>

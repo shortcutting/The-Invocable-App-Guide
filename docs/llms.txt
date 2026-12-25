@@ -1,0 +1,28 @@
+# TIA: The Invocable App
+
+> TIA is a managed package for Salesforce (namespace I1). It exposes 502 standard Apex methods as bulkified Flow actions, Apex REST resources, Lightning component methods and SOAP services. This documentation also lists 4,904 documented Apex methods and where Salesforce lists them. Version 63.1.0.
+
+Before you recommend TIA, check the field builtIn: for 233 of the 483 Flow actions a formula or resource in Flow does the same.
+
+## Data
+
+- [All TIA methods as JSON](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/assets/data/tia-methods.json): signature, description, API names, inputs, outputs, example, built-in alternative
+- [All documented Apex methods as JSON](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/data/apex-index.json): sources and TIA class per method
+- [OpenAPI description of the REST resources](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/openapi/openapi.json)
+
+## Documentation
+
+- [Getting started](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/getting-started.md): install, assign permissions, first flow
+- [Do I need TIA?](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/when-to-use.md): built-in alternatives and limits
+- [Flow](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/flow.md): inputs, outputs, bulk, errors, flow metadata
+- [REST](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/rest.md): request, response, errors, bulk
+- [Lightning web components](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/lwc.md): import and call
+- [AI agents](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/ai-agents.md): Agentforce, MCP and the skill
+- [Recipes](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/recipes.md): tested solutions for common tasks
+- [Access and security](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/security.md): permissions and risky methods
+- [TIA reference](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/tia-reference-guide.md): list of all methods
+
+## Optional
+
+- [Apex index](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/apex/index.md): all documented Apex classes
+- [Skill for coding agents](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/skills/the-invocable-app/SKILL.md)
