@@ -131,7 +131,50 @@ These solutions were tested in a scratch org.
 
 Do not double backslashes in flow metadata. Escape `&` as `&amp;` and `<` as `&lt;`.
 
-## Offer a flow as a tool for AI agents
+## Use a flow or an action in Agentforce
+
+In an Agent Script, `target` is `flow://` plus the API name of an autolaunched flow, or `apex://` plus the API name of the TIA action:
+
+```yaml
+actions:
+    measure_business_hours:
+        description: "Measures the working time between two dates. Closed hours, weekends and holidays do not count."
+        target: "flow://TIA_Recipe_Working_Time"
+        inputs:
+            start: datetime
+                description: "Start"
+                is_required: True
+            end: datetime
+                description: "End"
+                is_required: True
+            businessHoursName: string
+                description: "Name of the business hours in Setup"
+                is_required: True
+        outputs:
+            workingTime: string
+                description: "Working time between start and end in hours and minutes"
+    split_text:
+        description: "Splits a text into a list."
+        target: "apex://I1__SystemStringSplitbfba4"
+        inputs:
+            variableToApplyMethodOnIV: string
+                description: "Text to split"
+                is_required: True
+            regExpIV: string
+                description: "Regular expression of the separator, for example \\s*[;,]\\s*"
+                is_required: True
+        outputs:
+            result: list[string]
+                description: "The parts of the text"
+```
+
+- Prefer a flow: its inputs have understandable names, and it can look up IDs and check values.
+- Return dates and durations as finished text, such as `Tuesday, December 22, 2026, 12:50 PM` and `31 h 35 min`, and tell the agent to copy it. Models make mistakes when they rewrite `2026-12-22T11:50:00Z` or 31.58 hours.
+- Tell the agent in the instructions to use the action instead of calculating, and in which format and time zone to pass dates: `2026-12-24T16:00:00+01:00`.
+- A complete, tested agent is in the folder [`aiAuthoringBundles/TIA_Business_Hours`](https://github.com/shortcutting/The-Invocable-App-Guide/tree/main/force-app/main/default/aiAuthoringBundles/TIA_Business_Hours).
+- Test it with real actions: `sf agent preview start --authoring-bundle <name> --use-live-actions --target-org <alias> --json`, then `sf agent preview send --authoring-bundle <name> --session-id <id> --utterance "<question>" --target-org <alias> --json`. Compare the answers with results that you calculated in another way.
+
+## Offer a flow as a tool for other AI clients (MCP)
 
 An autolaunched flow can become a tool of a [Salesforce Hosted MCP Server](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/custom-servers.html). `assets/TIABusinessHours.mcpServerDefinition-meta.xml` is a complete, tested example with four tools. It needs the flows [TIA_Recipe_Due_Date and others](https://github.com/shortcutting/The-Invocable-App-Guide/tree/main/force-app/main/default/flows).
 

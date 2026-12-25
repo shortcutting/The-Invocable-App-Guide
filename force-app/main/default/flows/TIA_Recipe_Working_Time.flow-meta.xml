@@ -46,6 +46,13 @@
                 <elementReference>hours</elementReference>
             </value>
         </assignmentItems>
+        <assignmentItems>
+            <assignToReference>workingTime</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>hoursAndMinutes</elementReference>
+            </value>
+        </assignmentItems>
     </assignments>
     <description
     >Calculates the working hours between two dates. Closed hours and holidays do not count.</description>
@@ -55,6 +62,19 @@
         <dataType>Number</dataType>
         <expression>{!Measure_working_time.result} / 3600000</expression>
         <scale>2</scale>
+    </formulas>
+    <formulas>
+        <name>hoursAndMinutes</name>
+        <dataType>String</dataType>
+        <expression
+        >TEXT(FLOOR({!minutes} / 60)) &amp; &quot; h &quot; &amp; TEXT(MOD({!minutes}, 60)) &amp; &quot; min&quot;</expression>
+    </formulas>
+    <formulas>
+        <name>minutes</name>
+        <dataType>Number</dataType>
+        <expression
+        >ROUND({!Measure_working_time.result} / 60000, 0)</expression>
+        <scale>0</scale>
     </formulas>
     <interviewLabel
     >TIA Recipe: Working Time Between Two Dates {!$Flow.CurrentDateTime}</interviewLabel>
@@ -144,11 +164,21 @@
     </variables>
     <variables>
         <name>workingHours</name>
-        <description>Working hours between start and end</description>
+        <description
+        >Working hours between start and end as a decimal number, for example 11.5</description>
         <dataType>Number</dataType>
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>true</isOutput>
         <scale>2</scale>
+    </variables>
+    <variables>
+        <name>workingTime</name>
+        <description
+        >The same time as text, for example 11 h 30 min</description>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
     </variables>
 </Flow>

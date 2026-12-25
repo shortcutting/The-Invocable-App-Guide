@@ -63,6 +63,8 @@ Adds working hours to a date and time. Closed hours and holidays do not count. I
 | Example                | Wednesday, December 23, 3 PM + 8 hours → Thursday, December 24, 3 PM                                                                                    |
 | Flow                   | [TIA_Recipe_Due_Date](https://github.com/shortcutting/The-Invocable-App-Guide/blob/main/force-app/main/default/flows/TIA_Recipe_Due_Date.flow-meta.xml) |
 
+The flow also returns the due date as text in the time zone of the business hours: `Thursday, December 24, 2026, 3:00 PM`. A second action, [`System.Datetime.format`](#format-date-and-time), writes it. This is useful for emails and [AI agents](ai-agents.md#put-the-action-into-a-flow).
+
 In the examples of this and the next two recipes, the business hours are Monday to Friday from 9 AM to 5 PM in the time zone Europe/Berlin, and December 25 is a holiday. In a flow for cases, you can use the business hours of the case instead of looking them up.
 
 ## Working time between two dates
@@ -78,6 +80,8 @@ Calculates the working hours between two dates, for example the response time of
 | Example         | Wednesday, December 23, 3 PM to Monday, December 28, 10:30 AM → 11.5 hours                                                                                      |
 | Flow            | [TIA_Recipe_Working_Time](https://github.com/shortcutting/The-Invocable-App-Guide/blob/main/force-app/main/default/flows/TIA_Recipe_Working_Time.flow-meta.xml) |
 
+The flow also returns the time as text: `11 h 30 min`.
+
 ## Are we open?
 
 Checks if a date and time is within the business hours and when the team is available again.
@@ -89,6 +93,8 @@ Checks if a date and time is within the business hours and when the team is avai
 | Inputs  | `businessHoursId` = ID of the business hours, `targetDate` = `{!$Flow.CurrentDateTime}`                                                                                                                                                                   |
 | Example | Friday, December 25, 11 AM → closed, open again on Monday, December 28, 9 AM                                                                                                                                                                              |
 | Flow    | [TIA_Recipe_Open_Now](https://github.com/shortcutting/The-Invocable-App-Guide/blob/main/force-app/main/default/flows/TIA_Recipe_Open_Now.flow-meta.xml)                                                                                                   |
+
+The flow also returns the next opening as text: `Monday, December 28, 2026, 9:00 AM`.
 
 There is also a [Lightning web component](lwc.md#complete-example) for this task.
 

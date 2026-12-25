@@ -44,7 +44,7 @@ The community site [UnofficialSF](https://unofficialsf.com/flow-actions/) and th
 
 - You need several Apex methods in flows and do not want to write, test and deploy Apex.
 - A flow, an integration and a component must calculate in the same way, for example with the same business hours.
-- An AI agent needs [exact tools](ai-agents.md).
+- An AI agent has to calculate with your [business hours, holidays or time zones](ai-agents.md).
 
 These are frequent tasks without a built-in alternative:
 

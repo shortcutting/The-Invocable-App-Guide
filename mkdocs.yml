@@ -11,7 +11,9 @@ site_description: >-
     TIA is a managed package for Salesforce that makes standard Apex methods available
     in Flow, REST and Lightning web components.
 site_author: Benjamin Lörincz
-copyright: Copyright &copy; 2023 - 2026 Benjamin Lörincz
+copyright: >-
+    Copyright &copy; 2023 - 2026 Benjamin Lörincz.
+    Salesforce, Agentforce, and others are trademarks of salesforce.com, inc., and are used here with permission.
 repo_url: https://github.com/shortcutting/The-Invocable-App-Guide
 repo_name: GitHub
 edit_uri: edit/main/docs/

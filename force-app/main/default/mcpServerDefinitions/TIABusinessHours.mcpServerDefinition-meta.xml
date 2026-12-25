@@ -10,7 +10,7 @@
             <operation>TIA_Recipe_Due_Date</operation>
         </apiDefinition>
         <descriptionOverride
-        >Adds working hours to a date and time and returns the due date. Closed hours, weekends and holidays do not count. Use it for questions such as "When is the reply due if we have 8 working hours?"</descriptionOverride>
+        >Adds working hours to a date and time and returns the due date. Closed hours, weekends and holidays do not count. Use it for questions such as "When is the reply due if we have 8 working hours?" Pass dates in GMT, for example 2026-12-24T15:00:00Z. Copy dueDateText into the answer.</descriptionOverride>
         <destructive>false</destructive>
         <idempotent>true</idempotent>
         <openWorld>false</openWorld>
@@ -26,7 +26,7 @@
             <operation>TIA_Recipe_Working_Time</operation>
         </apiDefinition>
         <descriptionOverride
-        >Measures the working hours between two dates. Closed hours, weekends and holidays do not count. Use it for response and resolution times.</descriptionOverride>
+        >Measures the working hours between two dates. Closed hours, weekends and holidays do not count. Use it for response and resolution times. Pass dates in GMT, for example 2026-12-24T15:00:00Z. Copy workingTime into the answer.</descriptionOverride>
         <destructive>false</destructive>
         <idempotent>true</idempotent>
         <openWorld>false</openWorld>
@@ -42,7 +42,7 @@
             <operation>TIA_Recipe_Open_Now</operation>
         </apiDefinition>
         <descriptionOverride
-        >Checks if a date and time is within the business hours and returns when the team is available again.</descriptionOverride>
+        >Checks if a date and time is within the business hours and returns when the team is available again. Pass dates in GMT, for example 2026-12-24T15:00:00Z. Copy opensAtText into the answer.</descriptionOverride>
         <destructive>false</destructive>
         <idempotent>true</idempotent>
         <openWorld>false</openWorld>
@@ -58,7 +58,7 @@
             <operation>TIA_Recipe_Format_Date_Time</operation>
         </apiDefinition>
         <descriptionOverride
-        >Writes a date and time in the time zone of the customer. Time zones look like Europe/Berlin or America/New_York, patterns like dd.MM.yyyy HH:mm.</descriptionOverride>
+        >Writes a date and time in the time zone of the customer. Time zones look like Europe/Berlin or America/New_York, patterns like dd.MM.yyyy HH:mm. Pass dates in GMT, for example 2026-12-24T15:00:00Z.</descriptionOverride>
         <destructive>false</destructive>
         <idempotent>true</idempotent>
         <openWorld>false</openWorld>

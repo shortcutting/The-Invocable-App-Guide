@@ -1,6 +1,6 @@
 ---
 title: TIA and AI agents
-description: Use Apex methods as actions in Agentforce and as MCP tools, and build flows with TIA with the help of coding agents
+description: Use Apex methods as actions in Agentforce and as MCP tools, with two tested examples, and build flows with TIA with the help of coding agents
 ---
 
 # TIA and AI agents
@@ -9,12 +9,15 @@ There are two kinds of agents that can use TIA: agents that work **in** your org
 
 ## Agents in your org
 
-Language models are not reliable at exact work: working days between two dates, time zones, rounding, comparing or splitting long text. An action always returns the same result for the same input.
+An agent needs an action for exact work, for two reasons:
+
+- **It does not know your setup.** Business hours and holidays are records in your org. With an action, the agent uses the same ones as your flows, and nobody has to copy them into its instructions.
+- **It calculates badly in its head.** A due date that skips nights, a weekend and a holiday takes many exact steps. If a language model writes only the result, as people expect in a chat, the result is often wrong, although it looks right: the correct format with a wrong time. An action returns the same result every time.
 
 You can add the actions of TIA to an agent in two ways:
 
-- **Agentforce**: an agent action can call an [invocable Apex method](https://developer.salesforce.com/docs/ai/agentforce/guide/agent-invocablemethod.html) or an autolaunched flow.
-- **MCP**: with [Salesforce Hosted MCP Servers](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/custom-servers.html), an administrator can offer invocable methods and autolaunched flows as tools for other AI clients, such as Claude or Cursor. [An example](#example-business-hours-for-an-mcp-client) is below.
+- **Agentforce**: an agent action can call an [invocable Apex method](https://developer.salesforce.com/docs/ai/agentforce/guide/agent-invocablemethod.html) or an autolaunched flow. See the [example](#example-an-agent-for-business-hours).
+- **MCP**: with [Salesforce Hosted MCP Servers](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/custom-servers.html), an administrator can offer invocable methods and autolaunched flows as tools for other AI clients, such as Claude or Cursor. See the [example](#example-business-hours-for-an-mcp-client).
 
 ### Put the action into a flow
 
@@ -23,19 +26,64 @@ We recommend an autolaunched flow around the TIA action instead of the action it
 - The agent selects tools by name and description. "Due date in business hours" says more than `System.BusinessHours.add(String businessHoursId, Datetime startDate, Long intervalMilliseconds)`.
 - The flow can check the input, look up IDs and return a clear message for errors.
 - The agent only sees the inputs it needs. In [Due date in business hours](recipes.md#due-date-in-business-hours), these are a date and a number of hours.
+- The flow can return a finished text. In our tests, an agent got 31.58 hours from an action and wrote 31 hours and 58 minutes. It also got a due date on a Tuesday and wrote Monday. Since the recipes return texts such as `31 h 35 min` and `Tuesday, December 22, 2026, 12:50 PM`, the agent copies them, and these errors are gone.
 
 Offer only a few tools. According to Salesforce, AI clients [have difficulty selecting the right tool](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/custom-servers.html) if there are more than a few dozen of them.
 
-### Example: business hours for an MCP client
+### Example: an agent for business hours
 
-A language model does not know the business hours and holidays in your org. This example gives an MCP client four tools for them. Each tool is one of the [recipes](recipes.md):
+Four [recipes](recipes.md) answer these questions. The example is an Agentforce agent that uses them as actions:
 
-| Tool                     | Question that it answers                                | Recipe                                                                      |
+| Action                   | Question that it answers                                | Recipe                                                                      |
 | ------------------------ | ------------------------------------------------------- | --------------------------------------------------------------------------- |
 | `add_business_hours`     | When is the reply due if we have 8 working hours?       | [Due date in business hours](recipes.md#due-date-in-business-hours)         |
 | `measure_business_hours` | How many working hours did we need for the first reply? | [Working time between two dates](recipes.md#working-time-between-two-dates) |
 | `check_opening_hours`    | Is the team available now, and if not, when?            | [Are we open?](recipes.md#are-we-open)                                      |
 | `format_date_time`       | What time is that for the customer in New York?         | [Format date and time](recipes.md#format-date-and-time)                     |
+
+1. [Install TIA](getting-started.md) in a sandbox with Agentforce. Then copy the recipes:
+
+    ```bash
+    git clone https://github.com/shortcutting/The-Invocable-App-Guide.git
+    cd The-Invocable-App-Guide
+    sf project deploy start --target-org my-sandbox --source-dir force-app/main/default/flows
+    ```
+
+2. Open the [Agent Script](https://github.com/shortcutting/The-Invocable-App-Guide/blob/main/force-app/main/default/aiAuthoringBundles/TIA_Business_Hours/TIA_Business_Hours.agent). Replace `Default` with the name of your business hours and `Europe/Berlin` with your time zone.
+3. Talk to the agent. With `--use-live-actions`, it runs the flows in your org:
+
+    ```bash
+    sf agent preview --authoring-bundle TIA_Business_Hours --use-live-actions --target-org my-sandbox
+    ```
+
+4. Publish and activate it:
+
+    ```bash
+    sf agent publish authoring-bundle --api-name TIA_Business_Hours --target-org my-sandbox
+    sf agent activate --api-name TIA_Business_Hours --target-org my-sandbox
+    ```
+
+To use an action of TIA without a flow, set `target` to `apex://` plus the name of the class with the namespace. The names of the inputs end with `IV`, as in Flow:
+
+```yaml
+split_text:
+    description: "Splits a text into a list."
+    target: "apex://I1__SystemStringSplitbfba4"
+    inputs:
+        variableToApplyMethodOnIV: string
+            description: "Text to split"
+        regExpIV: string
+            description: "Regular expression of the separator, for example \\s*[;,]\\s*"
+    outputs:
+        result: list[string]
+            description: "The parts of the text"
+```
+
+We tested the agent and this action with TIA <!--n:version-->63.1.0<!--/n--> in a scratch org with Agentforce.
+
+### Example: business hours for an MCP client
+
+This example offers the same four recipes as tools to an MCP client.
 
 1. [Install TIA](getting-started.md). Then copy the recipes and the [definition of the MCP server](https://github.com/shortcutting/The-Invocable-App-Guide/blob/main/force-app/main/default/mcpServerDefinitions/TIABusinessHours.mcpServerDefinition-meta.xml) to your org:
 
@@ -56,7 +104,7 @@ We tested this with TIA <!--n:version-->63.1.0<!--/n--> in an Enterprise Edition
 !!! note "Good to know"
 
     - The tools need the name of the business hours, for example `Default`. Write it in the instructions of the agent.
-    - Dates in the answers are in GMT. The agent can convert them with `format_date_time`.
+    - The results `dueDateText` and `opensAtText` are in the time zone of the business hours. The results of the type date and time are in GMT.
     - If a value is wrong, the client gets the error message of the Apex method.
     - To change the tools in Setup, deactivate the server first.
 

@@ -1,0 +1,129 @@
+# Example of an agent that uses four recipes as actions.
+# Replace "Default" with the name of your business hours, and Europe/Berlin with your time zone.
+
+system:
+    instructions: "You help the service team with due dates, opening hours, working time and time zones. Never calculate dates or times yourself. Always use an action."
+    messages:
+        welcome: "Hi, I know the business hours. How can I help?"
+        error: "Sorry, something has gone wrong."
+
+config:
+    developer_name: "TIA_Business_Hours"
+    agent_label: "TIA Business Hours"
+    description: "Answers questions about due dates in business hours, opening hours, working time and time zones."
+    agent_type: "AgentforceEmployeeAgent"
+
+language:
+    default_locale: "en_US"
+    additional_locales: ""
+    all_additional_locales: False
+
+start_agent agent_router:
+    description: "Select the subagent for the question"
+    reasoning:
+        actions:
+            go_to_business_hours: @utils.transition to @subagent.business_hours
+
+subagent business_hours:
+    label: "Business Hours"
+    description: "Answers questions about due dates in business hours, opening hours, working time and time zones."
+
+    reasoning:
+        instructions: ->
+            | Answer the question with the result of an action.
+              Use the business hours that the question names, otherwise Default.
+              Pass dates and times to the actions in ISO 8601 with the offset, for example 2026-12-24T16:00:00+01:00.
+              If the user names no time zone, the times are in Europe/Berlin.
+              Copy the date or duration in your answer from dueDateText, opensAtText, workingTime or formatted. Do not change it.
+              Use {!@actions.add_business_hours} for due dates, {!@actions.check_opening_hours} for opening hours,
+              {!@actions.measure_business_hours} for the working time between two dates
+              and {!@actions.format_date_time} to write a time in another time zone.
+        actions:
+            add_business_hours: @actions.add_business_hours
+                with start = ...
+                with hours = ...
+                with businessHoursName = ...
+            check_opening_hours: @actions.check_opening_hours
+                with moment = ...
+                with businessHoursName = ...
+            measure_business_hours: @actions.measure_business_hours
+                with start = ...
+                with end = ...
+                with businessHoursName = ...
+            format_date_time: @actions.format_date_time
+                with dateTime = ...
+                with pattern = ...
+                with timeZone = ...
+
+    actions:
+        add_business_hours:
+            label: "Add Business Hours"
+            description: "Adds working hours to a date and time and returns the due date. Closed hours, weekends and holidays do not count."
+            target: "flow://TIA_Recipe_Due_Date"
+            inputs:
+                start: datetime
+                    description: "Start, for example the creation of a case"
+                    is_required: True
+                hours: number
+                    description: "Working hours to add"
+                    is_required: True
+                businessHoursName: string
+                    description: "Name of the business hours in Setup"
+                    is_required: True
+            outputs:
+                dueDateText: string
+                    description: "Due date in the time zone of the business hours. Use it in the answer"
+                dueDate: datetime
+                    description: "Due date in GMT. Use it only as input of another action"
+        check_opening_hours:
+            label: "Check Opening Hours"
+            description: "Checks if a date and time is within the business hours and returns when the team is available again."
+            target: "flow://TIA_Recipe_Open_Now"
+            inputs:
+                moment: datetime
+                    description: "Date and time to check"
+                    is_required: True
+                businessHoursName: string
+                    description: "Name of the business hours in Setup"
+                    is_required: True
+            outputs:
+                isOpen: boolean
+                    description: "Whether the business hours are open"
+                opensAtText: string
+                    description: "When the team is available again, in the time zone of the business hours. Use it in the answer"
+                opensAt: datetime
+                    description: "When the team is available again in GMT. Use it only as input of another action"
+        measure_business_hours:
+            label: "Measure Business Hours"
+            description: "Measures the working time between two dates. Closed hours, weekends and holidays do not count."
+            target: "flow://TIA_Recipe_Working_Time"
+            inputs:
+                start: datetime
+                    description: "Start"
+                    is_required: True
+                end: datetime
+                    description: "End"
+                    is_required: True
+                businessHoursName: string
+                    description: "Name of the business hours in Setup"
+                    is_required: True
+            outputs:
+                workingTime: string
+                    description: "Working time between start and end in hours and minutes. Use it in the answer"
+        format_date_time:
+            label: "Format Date and Time"
+            description: "Writes a date and time in the time zone of the customer."
+            target: "flow://TIA_Recipe_Format_Date_Time"
+            inputs:
+                dateTime: datetime
+                    description: "Date and time to format"
+                    is_required: True
+                pattern: string
+                    description: "Pattern of the result, for example EEEE, MMMM d, h:mm a"
+                    is_required: True
+                timeZone: string
+                    description: "Time zone of the result, for example America/New_York"
+                    is_required: True
+            outputs:
+                formatted: string
+                    description: "Date and time as text. Use it in the answer"
