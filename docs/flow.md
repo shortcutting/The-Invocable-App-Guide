@@ -55,7 +55,7 @@ Fill every input, also those that Flow Builder does not mark as required. Most m
 | List                           | Collection    |
 | Blob                           | Not available |
 
-Flow has no data type for binary data. <!--n:notflow-->19<!--/n--> methods of TIA therefore do not work in Flow, among them the encryption methods of `System.Crypto` and the Base64 methods of `System.EncodingUtil`. Their label says so.
+Flow has no data type for binary data. <!--n:notflow-->19<!--/n--> methods of TIA therefore do not work in Flow, among them the encryption methods of `System.Crypto` and the Base64 methods of `System.EncodingUtil`. Their label says so. Integrations can call them with [SOAP](soap.md).
 
 The label of eleven methods with the data type Time says the same. That is out of date: these methods work, because Flow supports [Time since Summer '25](https://help.salesforce.com/s/articleView?language=en_US&id=release-notes.rn_automate_flow_builder_manage_time_specific_data_easily_with_the_time_data_type.htm&release=256&type=5).
 
@@ -66,6 +66,8 @@ The actions work in screen flows, autolaunched flows, scheduled flows and record
 ## Many records at once
 
 If a record-triggered flow runs for 200 records, Flow calls the action once with 200 inputs. You do not have to do anything for that. In our test with 200 accounts, one text method needed less than half a second of CPU time for the whole flow.
+
+There is one exception: `System.Database.query` and `System.Database.countQuery` run one query for each record, so they fail if more than 100 records are saved at once. Use **Get Records** in record-triggered flows. The [other limits](limits.md) of a transaction do not depend on the number of records.
 
 To process a collection, a loop that calls the action once per item is slow and can exceed the limits of Salesforce. Use a method that takes a collection, or a formula in the loop.
 

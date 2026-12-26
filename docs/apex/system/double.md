@@ -13,7 +13,7 @@ TIA 63.1.0 offers **5 of 10** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | `addError(Exception param1, Boolean param2)` | `void` | – | ✓ | – | – | – | – | – | – | – |
 | `addError(Exception param1)` | `void` | – | ✓ | – | – | – | – | – | – | – |
@@ -28,7 +28,7 @@ TIA 63.1.0 offers **5 of 10** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `format()`
 
@@ -39,6 +39,7 @@ Number as text in the format of the user's locale.
 | **Flow** | `I1__SystemDoubleFormat7732c` in the category *I1 System Double* |
 | **REST** | `POST /services/apexrest/I1/System/DoubleFormat7732c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDoubleFormat7732c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDoubleFormat7732c` |
 | **Inputs** | `variableToApplyMethodOn` Double |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Double |
 | **Example** | `[{"variableToApplyMethodOn":1234567.891}]`<br>→ `"1,234,567.891"` |
@@ -53,6 +54,7 @@ Whole number, the decimal places are cut off.
 | **Flow** | `I1__SystemDoubleIntValueede05` in the category *I1 System Double* |
 | **REST** | `POST /services/apexrest/I1/System/DoubleIntValueede05/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDoubleIntValueede05.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDoubleIntValueede05` |
 | **Inputs** | `variableToApplyMethodOn` Double |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Double |
 | **Example** | `[{"variableToApplyMethodOn":7.95}]`<br>→ `7` |
@@ -67,6 +69,7 @@ Whole number of type Long, the decimal places are cut off.
 | **Flow** | `I1__SystemDoubleLongValue84090` in the category *I1 System Double* |
 | **REST** | `POST /services/apexrest/I1/System/DoubleLongValue84090/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDoubleLongValue84090.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDoubleLongValue84090` |
 | **Inputs** | `variableToApplyMethodOn` Double |
 | **Outputs** | `result` Long<br>`variableMethodAppliedOn` Double |
 | **Example** | `[{"variableToApplyMethodOn":7.95}]`<br>→ `7` |
@@ -81,6 +84,7 @@ Rounds to the nearest whole number.
 | **Flow** | `I1__SystemDoubleRound241f1` in the category *I1 System Double* |
 | **REST** | `POST /services/apexrest/I1/System/DoubleRound241f1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDoubleRound241f1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDoubleRound241f1` |
 | **Inputs** | `variableToApplyMethodOn` Double |
 | **Outputs** | `result` Long<br>`variableMethodAppliedOn` Double |
 | **Example** | `[{"variableToApplyMethodOn":2.5}]`<br>→ `3` |
@@ -95,6 +99,7 @@ Converts text to a number.
 | **Flow** | `I1__SystemDoubleValueOfb0682` in the category *I1 System Double* |
 | **REST** | `POST /services/apexrest/I1/System/DoubleValueOfb0682/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDoubleValueOfb0682.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDoubleValueOfb0682` |
 | **Inputs** | `stringToDouble` String |
 | **Outputs** | `result` Double |
 | **Example** | `[{"stringToDouble":"7.25"}]`<br>→ `7.25` |

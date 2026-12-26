@@ -13,7 +13,7 @@ TIA 63.1.0 offers **6 of 6** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`base64Decode(String inputString)`](#base64decodestring-inputstring) | `Blob` | ✓ | ✓ | ✓ | – | – | – | – | ✓ | – |
 | [`base64Encode(Blob inputBlob)`](#base64encodeblob-inputblob) | `String` | ✓ | ✓ | ✓ | – | – | – | – | ✓ | – |
@@ -30,7 +30,7 @@ TIA 63.1.0 offers **6 of 6** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `inputStringIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `inputStringIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `base64Decode(String inputString)`
 
@@ -41,6 +41,7 @@ Converts Base64 text to binary data.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemEncodingUtilBase64Decode07605` |
 | **Inputs** | `inputString` String |
 | **Outputs** | `result` Blob |
 
@@ -53,6 +54,7 @@ Converts binary data to Base64 text.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemEncodingUtilBase64Encode185f3` |
 | **Inputs** | `inputBlob` Blob |
 | **Outputs** | `result` String |
 
@@ -65,6 +67,7 @@ Converts hexadecimal text to binary data.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemEncodingUtilConvertFromHex3411b` |
 | **Inputs** | `inputString` String |
 | **Outputs** | `result` Blob |
 
@@ -77,6 +80,7 @@ Converts binary data to hexadecimal text.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemEncodingUtilConvertToHex4fe61` |
 | **Inputs** | `inputBlob` Blob |
 | **Outputs** | `result` String |
 
@@ -89,6 +93,7 @@ Converts text from a URL to normal text, for example %20 to a space.
 | **Flow** | `I1__SystemEncodingUtilUrlDecodecb305` in the category *I1 System EncodingUtil* |
 | **REST** | `POST /services/apexrest/I1/System/EncodingUtilUrlDecodecb305/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemEncodingUtilUrlDecodecb305.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemEncodingUtilUrlDecodecb305` |
 | **Inputs** | `inputString` String<br>`encodingScheme` String |
 | **Outputs** | `result` String |
 | **Example** | `[{"inputString":"Smith+%26+Sons","encodingScheme":"UTF-8"}]`<br>→ `"Smith & Sons"` |
@@ -102,6 +107,7 @@ Makes text safe for a URL, for example a space becomes a plus sign.
 | **Flow** | `I1__SystemEncodingUtilUrlEncode7ecb6` in the category *I1 System EncodingUtil* |
 | **REST** | `POST /services/apexrest/I1/System/EncodingUtilUrlEncode7ecb6/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemEncodingUtilUrlEncode7ecb6.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemEncodingUtilUrlEncode7ecb6` |
 | **Inputs** | `inputString` String<br>`encodingScheme` String |
 | **Outputs** | `result` String |
 | **Example** | `[{"inputString":"Smith & Sons","encodingScheme":"UTF-8"}]`<br>→ `"Smith+%26+Sons"` |

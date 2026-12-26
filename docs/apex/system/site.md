@@ -13,7 +13,7 @@ TIA 63.1.0 offers **31 of 45** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`changePassword(String newPassword, String verifyNewPassword, String oldPassword)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-sites.html#changepasswordnewpassword-verifynewpassword-oldpassword) | `System.PageReference` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | `changePassword(String newPassword, String verifyNewPassword)` | `System.PageReference` | – | ✓ | ✓ | – | – | – | – | – | – |
@@ -69,7 +69,7 @@ TIA 63.1.0 offers **31 of 45** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `userIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `userIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `createExternalUser(SObject user, String accountId, String password, Boolean sendEmailConfirmation)`
 
@@ -80,6 +80,7 @@ Creates an external user for an account and links it to a contact.
 | **Flow** | `I1__SystemSiteCreateExternalUser08b4d` in the category *I1 System Site* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteCreateExternalUser08b4d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteCreateExternalUser08b4d` |
 | **Inputs** | `user` SObject<br>`accountId` String<br>`password` String<br>`sendEmailConfirmation` Boolean |
 | **Outputs** | `result` Id |
 
@@ -92,6 +93,7 @@ Creates an external user for an account and links it to a contact.
 | **Flow** | `I1__SystemSiteCreateExternalUserf592b` in the category *I1 System Site* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteCreateExternalUserf592b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteCreateExternalUserf592b` |
 | **Inputs** | `user` SObject<br>`accountId` String<br>`password` String |
 | **Outputs** | `result` Id |
 
@@ -104,6 +106,7 @@ Creates an external user for an account and links it to a contact.
 | **Flow** | `I1__SystemSiteCreateExternalUsera1aa3` in the category *I1 System Site* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteCreateExternalUsera1aa3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteCreateExternalUsera1aa3` |
 | **Inputs** | `user` SObject<br>`accountId` String |
 | **Outputs** | `result` Id |
 
@@ -116,6 +119,7 @@ Creates a person account and a portal user.
 | **Flow** | `I1__SystemSiteCreatePersonAca5b08` in the category *I1 System Site* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteCreatePersonAca5b08.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteCreatePersonAca5b08` |
 | **Inputs** | `user` SObject<br>`ownerId` String<br>`password` String |
 | **Outputs** | `result` Id |
 
@@ -128,6 +132,7 @@ Creates a person account and a portal user.
 | **Flow** | `I1__SystemSiteCreatePersonAc9a1ea` in the category *I1 System Site* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteCreatePersonAc9a1ea.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteCreatePersonAc9a1ea` |
 | **Inputs** | `user` SObject<br>`ownerId` String<br>`recordTypeId` String<br>`password` String |
 | **Outputs** | `result` Id |
 
@@ -140,6 +145,7 @@ Creates a portal user for an account.
 | **Flow** | `I1__SystemSiteCreatePortalUserd1df2` in the category *I1 System Site* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteCreatePortalUserd1df2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteCreatePortalUserd1df2` |
 | **Inputs** | `user` SObject<br>`accountId` String<br>`password` String<br>`sendEmailConfirmation` Boolean |
 | **Outputs** | `result` Id |
 
@@ -152,6 +158,7 @@ Sends an email to a user to reset the password.
 | **Flow** | `I1__SystemSiteForgotPassword3a859` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteForgotPassword3a859/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteForgotPassword3a859.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteForgotPassword3a859` |
 | **Inputs** | `username` String<br>`emailTemplateName` String |
 | **Outputs** | `result` Boolean |
 
@@ -164,6 +171,7 @@ Sends an email to a user to reset the password.
 | **Flow** | `I1__SystemSiteForgotPassword9d89a` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteForgotPassword9d89a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteForgotPassword9d89a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteForgotPassword9d89a` |
 | **Inputs** | `username` String |
 | **Outputs** | `result` Boolean |
 
@@ -176,6 +184,7 @@ Email address of the administrator of the site.
 | **Flow** | `I1__SystemSiteGetAdminEmailf22eb` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetAdminEmailf22eb/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetAdminEmailf22eb.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetAdminEmailf22eb` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -188,6 +197,7 @@ User ID of the administrator of the site.
 | **Flow** | `I1__SystemSiteGetAdminIda2687` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetAdminIda2687/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetAdminIda2687.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetAdminIda2687` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Id |
 
@@ -200,6 +210,7 @@ Tracking code of the site for web analytics.
 | **Flow** | `I1__SystemSiteGetAnalyticsTrackingCodefc12e` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetAnalyticsTrackingCodefc12e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetAnalyticsTrackingCodefc12e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetAnalyticsTrackingCodefc12e` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -212,6 +223,7 @@ URL of the site with its custom domain.
 | **Flow** | `I1__SystemSiteGetBaseCustomUrl5995c` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetBaseCustomUrl5995c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetBaseCustomUrl5995c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetBaseCustomUrl5995c` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -224,6 +236,7 @@ URL of the site as used in the current request.
 | **Flow** | `I1__SystemSiteGetBaseRequestUrle4607` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetBaseRequestUrle4607/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetBaseRequestUrle4607.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetBaseRequestUrle4607` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -236,6 +249,7 @@ URL of the site with HTTPS.
 | **Flow** | `I1__SystemSiteGetBaseSecureUrlc6863` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetBaseSecureUrlc6863/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetBaseSecureUrlc6863.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetBaseSecureUrlc6863` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -248,6 +262,7 @@ URL of the site.
 | **Flow** | `I1__SystemSiteGetBaseUrl4650d` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetBaseUrl4650d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetBaseUrl4650d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetBaseUrl4650d` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -260,6 +275,7 @@ Salesforce Sites domain of the site.
 | **Flow** | `I1__SystemSiteGetDomain32250` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetDomain32250/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetDomain32250.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetDomain32250` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -272,6 +288,7 @@ Description of the error on the current page of the site.
 | **Flow** | `I1__SystemSiteGetErrorDescriptioncad9a` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetErrorDescriptioncad9a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetErrorDescriptioncad9a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetErrorDescriptioncad9a` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -284,6 +301,7 @@ Message of the error on the current page of the site.
 | **Flow** | `I1__SystemSiteGetErrorMessageace83` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetErrorMessageace83/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetErrorMessageace83.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetErrorMessageace83` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -296,6 +314,7 @@ Experience ID (expid) from the cookie of the visitor.
 | **Flow** | `I1__SystemSiteGetExperienceIdf7d37` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetExperienceIdf7d37/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetExperienceIdf7d37.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetExperienceIdf7d37` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -308,6 +327,7 @@ Label of the site.
 | **Flow** | `I1__SystemSiteGetMasterLabelc91ce` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetMasterLabelc91ce/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetMasterLabelc91ce.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetMasterLabelc91ce` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -320,6 +340,7 @@ API name of the site.
 | **Flow** | `I1__SystemSiteGetNameb4917` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetNameb4917/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetNameb4917.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetNameb4917` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -332,6 +353,7 @@ URL that the visitor requested when the error page appears.
 | **Flow** | `I1__SystemSiteGetOriginalUrl3c6c8` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetOriginalUrl3c6c8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetOriginalUrl3c6c8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetOriginalUrl3c6c8` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -344,6 +366,7 @@ Password rules of the site as text.
 | **Flow** | `I1__SystemSiteGetPasswordPolb3c2b` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetPasswordPolb3c2b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetPasswordPolb3c2b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetPasswordPolb3c2b` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -356,6 +379,7 @@ Path of the site in the URL.
 | **Flow** | `I1__SystemSiteGetPathPrefix2ce75` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetPathPrefix2ce75/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetPathPrefix2ce75.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetPathPrefix2ce75` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -368,6 +392,7 @@ ID of the site.
 | **Flow** | `I1__SystemSiteGetSiteId4d65e` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetSiteId4d65e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetSiteId4d65e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetSiteId4d65e` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -380,6 +405,7 @@ API value of the type of the site.
 | **Flow** | `I1__SystemSiteGetSiteTypedefda` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetSiteTypedefda/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetSiteTypedefda.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetSiteTypedefda` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -392,6 +418,7 @@ Label of the type of the site.
 | **Flow** | `I1__SystemSiteGetSiteTypeLabel90894` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteGetSiteTypeLabel90894/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteGetSiteTypeLabel90894.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteGetSiteTypeLabel90894` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -404,6 +431,7 @@ Whether users can log in to the site.
 | **Flow** | `I1__SystemSiteIsLoginEnabled469ec` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteIsLoginEnabled469ec/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteIsLoginEnabled469ec.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteIsLoginEnabled469ec` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 
@@ -416,6 +444,7 @@ Whether the password of the current user is expired.
 | **Flow** | `I1__SystemSiteIsPasswordExpiredf406c` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteIsPasswordExpiredf406c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteIsPasswordExpiredf406c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteIsPasswordExpiredf406c` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 
@@ -428,6 +457,7 @@ Whether visitors can register on the site.
 | **Flow** | `I1__SystemSiteIsRegistrationEnabled0ef78` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteIsRegistrationEnabled0ef78/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteIsRegistrationEnabled0ef78.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteIsRegistrationEnabled0ef78` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 
@@ -440,6 +470,7 @@ Whether a username is valid.
 | **Flow** | `I1__SystemSiteIsValidUsername53648` in the category *I1 System Site* |
 | **REST** | `POST /services/apexrest/I1/System/SiteIsValidUsername53648/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSiteIsValidUsername53648.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSiteIsValidUsername53648` |
 | **Inputs** | `username` String |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"username":"jane.doe@example.com"}]`<br>→ `true` |

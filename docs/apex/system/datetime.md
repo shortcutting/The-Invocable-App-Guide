@@ -13,7 +13,7 @@ TIA 63.1.0 offers **44 of 49** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`addDays(Integer additionalDays)`](#adddaysinteger-additionaldays) | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `addError(Exception param1, Boolean param2)` | `void` | – | ✓ | – | – | – | – | – | – | – |
@@ -67,7 +67,7 @@ TIA 63.1.0 offers **44 of 49** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `addDays(Integer additionalDays)`
 
@@ -78,6 +78,7 @@ Adds days to a date and time.
 | **Flow** | `I1__SystemDatetimeAddDaysb3d12` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeAddDaysb3d12/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeAddDaysb3d12.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeAddDaysb3d12` |
 | **Inputs** | `variableToApplyMethodOn` Datetime<br>`additionalDays` Integer |
 | **Outputs** | `result` Datetime<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z","additionalDays":10}]`<br>→ `"2027-01-04T14:30:00.000Z"` |
@@ -92,6 +93,7 @@ Adds hours to a date and time.
 | **Flow** | `I1__SystemDatetimeAddHours75946` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeAddHours75946/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeAddHours75946.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeAddHours75946` |
 | **Inputs** | `variableToApplyMethodOn` Datetime<br>`additionalHours` Integer |
 | **Outputs** | `result` Datetime<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z","additionalHours":12}]`<br>→ `"2026-12-26T02:30:00.000Z"` |
@@ -106,6 +108,7 @@ Adds minutes to a date and time.
 | **Flow** | `I1__SystemDatetimeAddMinutes5811e` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeAddMinutes5811e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeAddMinutes5811e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeAddMinutes5811e` |
 | **Inputs** | `variableToApplyMethodOn` Datetime<br>`additionalMinutes` Integer |
 | **Outputs** | `result` Datetime<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z","additionalMinutes":45}]`<br>→ `"2026-12-25T15:15:00.000Z"` |
@@ -120,6 +123,7 @@ Adds months to a date and time.
 | **Flow** | `I1__SystemDatetimeAddMonthse77dc` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeAddMonthse77dc/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeAddMonthse77dc.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeAddMonthse77dc` |
 | **Inputs** | `variableToApplyMethodOn` Datetime<br>`additionalMonths` Integer |
 | **Outputs** | `result` Datetime<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z","additionalMonths":2}]`<br>→ `"2027-02-25T14:30:00.000Z"` |
@@ -134,6 +138,7 @@ Adds seconds to a date and time.
 | **Flow** | `I1__SystemDatetimeAddSeconds28df4` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeAddSeconds28df4/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeAddSeconds28df4.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeAddSeconds28df4` |
 | **Inputs** | `variableToApplyMethodOn` Datetime<br>`additionalSeconds` Integer |
 | **Outputs** | `result` Datetime<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z","additionalSeconds":90}]`<br>→ `"2026-12-25T14:31:30.000Z"` |
@@ -148,6 +153,7 @@ Adds years to a date and time.
 | **Flow** | `I1__SystemDatetimeAddYearsf94d1` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeAddYearsf94d1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeAddYearsf94d1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeAddYearsf94d1` |
 | **Inputs** | `variableToApplyMethodOn` Datetime<br>`additionalYears` Integer |
 | **Outputs** | `result` Datetime<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z","additionalYears":1}]`<br>→ `"2027-12-25T14:30:00.000Z"` |
@@ -162,6 +168,7 @@ Date part in the time zone of the user.
 | **Flow** | `I1__SystemDatetimeDate4574b` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeDate4574b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeDate4574b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeDate4574b` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Date<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z"}]`<br>→ `"2026-12-24"` |
@@ -176,6 +183,7 @@ Date part in GMT.
 | **Flow** | `I1__SystemDatetimeDateGMT2ebcb` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeDateGMT2ebcb/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeDateGMT2ebcb.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeDateGMT2ebcb` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Date<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z"}]`<br>→ `"2026-12-25"` |
@@ -190,6 +198,7 @@ Day of the month in the time zone of the user.
 | **Flow** | `I1__SystemDatetimeDay410ff` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeDay410ff/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeDay410ff.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeDay410ff` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z"}]`<br>→ `24` |
@@ -204,6 +213,7 @@ Day of the month in GMT.
 | **Flow** | `I1__SystemDatetimeDayGmt84fec` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeDayGmt84fec/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeDayGmt84fec.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeDayGmt84fec` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z"}]`<br>→ `25` |
@@ -218,6 +228,7 @@ Day of the year in the time zone of the user.
 | **Flow** | `I1__SystemDatetimeDayOfYear7ed7e` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeDayOfYear7ed7e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeDayOfYear7ed7e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeDayOfYear7ed7e` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z"}]`<br>→ `358` |
@@ -232,6 +243,7 @@ Day of the year in GMT.
 | **Flow** | `I1__SystemDatetimeDayOfYearGmt0af5d` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeDayOfYearGmt0af5d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeDayOfYearGmt0af5d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeDayOfYearGmt0af5d` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z"}]`<br>→ `359` |
@@ -246,6 +258,7 @@ Date and time as text, optionally with a pattern such as dd.MM.yyyy HH:mm and a 
 | **Flow** | `I1__SystemDatetimeFormat6ca13` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeFormat6ca13/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeFormat6ca13.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeFormat6ca13` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z"}]`<br>→ `"12/25/2026, 6:30 AM"` |
@@ -260,6 +273,7 @@ Date and time as text, optionally with a pattern such as dd.MM.yyyy HH:mm and a 
 | **Flow** | `I1__SystemDatetimeFormat0b28e` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeFormat0b28e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeFormat0b28e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeFormat0b28e` |
 | **Inputs** | `variableToApplyMethodOn` Datetime<br>`dateFormatString` String<br>`timezone` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z","dateFormatString":"dd.MM.yyyy HH:mm","timezone":"Europe/Berlin"}]`<br>→ `"25.12.2026 15:30"` |
@@ -273,6 +287,7 @@ Date and time as text, optionally with a pattern such as dd.MM.yyyy HH:mm and a 
 | **Flow** | `I1__SystemDatetimeFormat036b3` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeFormat036b3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeFormat036b3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeFormat036b3` |
 | **Inputs** | `variableToApplyMethodOn` Datetime<br>`dateFormatString` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z","dateFormatString":"EEEE, MMMM d, yyyy"}]`<br>→ `"Friday, December 25, 2026"` |
@@ -286,6 +301,7 @@ Date and time as text with a pattern such as yyyy-MM-dd HH:mm, in GMT.
 | **Flow** | `I1__SystemDatetimeFormatGmt4cd55` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeFormatGmt4cd55/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeFormatGmt4cd55.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeFormatGmt4cd55` |
 | **Inputs** | `variableToApplyMethodOn` Datetime<br>`dateFormatString` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z","dateFormatString":"yyyy-MM-dd'T'HH:mm:ss'Z'"}]`<br>→ `"2026-12-25T14:30:00Z"` |
@@ -299,6 +315,7 @@ Date and time as text in the long format of the user's locale.
 | **Flow** | `I1__SystemDatetimeFormatLong18b50` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeFormatLong18b50/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeFormatLong18b50.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeFormatLong18b50` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z"}]`<br>→ `"12/25/2026, 6:30:00 AM PST"` |
@@ -312,6 +329,7 @@ Milliseconds since January 1, 1970: Unix timestamp.
 | **Flow** | `I1__SystemDatetimeGetTimed450a` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeGetTimed450a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeGetTimed450a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeGetTimed450a` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Long<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:00Z"}]`<br>→ `1798209000000` |
@@ -326,6 +344,7 @@ Hour in the time zone of the user, 0 to 23.
 | **Flow** | `I1__SystemDatetimeHour107d8` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeHour107d8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeHour107d8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeHour107d8` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z"}]`<br>→ `18` |
@@ -339,6 +358,7 @@ Hour in GMT, 0 to 23.
 | **Flow** | `I1__SystemDatetimeHourGmte2da2` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeHourGmte2da2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeHourGmte2da2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeHourGmte2da2` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z"}]`<br>→ `2` |
@@ -353,6 +373,7 @@ Whether two dates and times are on the same day in the time zone of the user.
 | **Flow** | `I1__SystemDatetimeIsSameDay9624d` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeIsSameDay9624d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeIsSameDay9624d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeIsSameDay9624d` |
 | **Inputs** | `variableToApplyMethodOn` Datetime<br>`dateToCompare` Datetime |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z","dateToCompare":"2026-12-25T14:30:00Z"}]`<br>→ `false` |
@@ -367,6 +388,7 @@ Milliseconds of the time.
 | **Flow** | `I1__SystemDatetimeMillisecond2b015` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeMillisecond2b015/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeMillisecond2b015.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeMillisecond2b015` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:15.250Z"}]`<br>→ `250` |
@@ -381,6 +403,7 @@ Milliseconds of the time in GMT.
 | **Flow** | `I1__SystemDatetimeMillisecondGmtb2a8b` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeMillisecondGmtb2a8b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeMillisecondGmtb2a8b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeMillisecondGmtb2a8b` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:15.250Z"}]`<br>→ `250` |
@@ -395,6 +418,7 @@ Minute in the time zone of the user.
 | **Flow** | `I1__SystemDatetimeMinute7dee2` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeMinute7dee2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeMinute7dee2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeMinute7dee2` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:15Z"}]`<br>→ `30` |
@@ -408,6 +432,7 @@ Minute in GMT.
 | **Flow** | `I1__SystemDatetimeMinuteGmt895f2` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeMinuteGmt895f2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeMinuteGmt895f2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeMinuteGmt895f2` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:15Z"}]`<br>→ `30` |
@@ -422,6 +447,7 @@ Month in the time zone of the user, 1 to 12.
 | **Flow** | `I1__SystemDatetimeMonth24afc` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeMonth24afc/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeMonth24afc.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeMonth24afc` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2027-01-01T02:30:00Z"}]`<br>→ `12` |
@@ -436,6 +462,7 @@ Month in GMT, 1 to 12.
 | **Flow** | `I1__SystemDatetimeMonthGmt1565d` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeMonthGmt1565d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeMonthGmt1565d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeMonthGmt1565d` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2027-01-01T02:30:00Z"}]`<br>→ `1` |
@@ -450,6 +477,7 @@ Creates a date and time in the time zone of the user from its parts or from a Un
 | **Flow** | `I1__SystemDatetimeNewInstance27473` in the category *I1 System Datetime*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeNewInstance27473/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeNewInstance27473.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeNewInstance27473` |
 | **Inputs** | `vardate` Date<br>`vartime` Time |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"vardate":"2026-12-25","vartime":"10:30:00.000Z"}]`<br>→ `"2026-12-25T18:30:00.000Z"` |
@@ -463,6 +491,7 @@ Creates a date and time in the time zone of the user from its parts or from a Un
 | **Flow** | `I1__SystemDatetimeNewInstanced64b7` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeNewInstanced64b7/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeNewInstanced64b7.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeNewInstanced64b7` |
 | **Inputs** | `year` Integer<br>`month` Integer<br>`day` Integer<br>`hour` Integer<br>`minute` Integer<br>`second` Integer |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"year":2026,"month":12,"day":25,"hour":14,"minute":30,"second":0}]`<br>→ `"2026-12-25T22:30:00.000Z"` |
@@ -476,6 +505,7 @@ Creates a date and time in the time zone of the user from its parts or from a Un
 | **Flow** | `I1__SystemDatetimeNewInstance1dbdc` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeNewInstance1dbdc/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeNewInstance1dbdc.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeNewInstance1dbdc` |
 | **Inputs** | `year` Integer<br>`month` Integer<br>`day` Integer |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"year":2026,"month":12,"day":25}]`<br>→ `"2026-12-25T08:00:00.000Z"` |
@@ -489,6 +519,7 @@ Creates a date and time in the time zone of the user from its parts or from a Un
 | **Flow** | `I1__SystemDatetimeNewInstancee5725` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeNewInstancee5725/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeNewInstancee5725.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeNewInstancee5725` |
 | **Inputs** | `milliseconds` Long |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"milliseconds":1798209000000}]`<br>→ `"2026-12-25T14:30:00.000Z"` |
@@ -503,6 +534,7 @@ Creates a date and time in GMT from its parts.
 | **Flow** | `I1__SystemDatetimeNewInstanceGmt32cee` in the category *I1 System Datetime*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeNewInstanceGmt32cee/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeNewInstanceGmt32cee.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeNewInstanceGmt32cee` |
 | **Inputs** | `vardate` Date<br>`vartime` Time |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"vardate":"2026-12-25","vartime":"10:30:00.000Z"}]`<br>→ `"2026-12-25T10:30:00.000Z"` |
@@ -517,6 +549,7 @@ Creates a date and time in GMT from its parts.
 | **Flow** | `I1__SystemDatetimeNewInstanceGmt92fc2` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeNewInstanceGmt92fc2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeNewInstanceGmt92fc2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeNewInstanceGmt92fc2` |
 | **Inputs** | `year` Integer<br>`month` Integer<br>`vardate` Integer<br>`hour` Integer<br>`minute` Integer<br>`second` Integer |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"year":2026,"month":12,"vardate":25,"hour":14,"minute":30,"second":0}]`<br>→ `"2026-12-25T14:30:00.000Z"` |
@@ -531,6 +564,7 @@ Creates a date and time in GMT from its parts.
 | **Flow** | `I1__SystemDatetimeNewInstanceGmtc9169` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeNewInstanceGmtc9169/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeNewInstanceGmtc9169.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeNewInstanceGmtc9169` |
 | **Inputs** | `year` Integer<br>`month` Integer<br>`vardate` Integer |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"year":2026,"month":12,"vardate":25}]`<br>→ `"2026-12-25T00:00:00.000Z"` |
@@ -545,6 +579,7 @@ Current date and time.
 | **Flow** | `I1__SystemDatetimeNow61428` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeNow61428/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeNow61428.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeNow61428` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Datetime |
 | **Built-in** | `NOW()` |
@@ -558,6 +593,7 @@ Converts text in the format of the user's locale to a date and time.
 | **Flow** | `I1__SystemDatetimeParse7925b` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeParse7925b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeParse7925b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeParse7925b` |
 | **Inputs** | `datetimeString` String |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"datetimeString":"12/25/2026, 2:30 PM"}]`<br>→ `"2026-12-25T22:30:00.000Z"` |
@@ -571,6 +607,7 @@ Second of the time.
 | **Flow** | `I1__SystemDatetimeSecond87e59` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeSecond87e59/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeSecond87e59.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeSecond87e59` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:15Z"}]`<br>→ `15` |
@@ -585,6 +622,7 @@ Second of the time in GMT.
 | **Flow** | `I1__SystemDatetimeSecondGmt43b77` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeSecondGmt43b77/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeSecondGmt43b77.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeSecondGmt43b77` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T14:30:15Z"}]`<br>→ `15` |
@@ -599,6 +637,7 @@ Time part in the time zone of the user.
 | **Flow** | `I1__SystemDatetimeTimef10ad` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeTimef10ad/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeTimef10ad.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeTimef10ad` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Time<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z"}]`<br>→ `"18:30:00.000Z"` |
@@ -612,6 +651,7 @@ Time part in GMT.
 | **Flow** | `I1__SystemDatetimeTimeGmte6e11` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeTimeGmte6e11/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeTimeGmte6e11.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeTimeGmte6e11` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Time<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25T02:30:00Z"}]`<br>→ `"02:30:00.000Z"` |
@@ -626,6 +666,7 @@ Converts text such as 2026-12-31 23:59:59 to a date and time in the time zone of
 | **Flow** | `I1__SystemDatetimeValueOfd4949` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeValueOfd4949/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeValueOfd4949.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeValueOfd4949` |
 | **Inputs** | `dateTimeString` String |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"dateTimeString":"2026-12-25 14:30:00"}]`<br>→ `"2026-12-25T22:30:00.000Z"` |
@@ -639,6 +680,7 @@ Converts text such as 2026-12-31 23:59:59 to a date and time in GMT.
 | **Flow** | `I1__SystemDatetimeValueOfGmt1ca08` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeValueOfGmt1ca08/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeValueOfGmt1ca08.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeValueOfGmt1ca08` |
 | **Inputs** | `dateTimeString` String |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"dateTimeString":"2026-12-25 14:30:00"}]`<br>→ `"2026-12-25T14:30:00.000Z"` |
@@ -653,6 +695,7 @@ Year in the time zone of the user.
 | **Flow** | `I1__SystemDatetimeYearddafe` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeYearddafe/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeYearddafe.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeYearddafe` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2027-01-01T02:30:00Z"}]`<br>→ `2026` |
@@ -667,6 +710,7 @@ Year in GMT.
 | **Flow** | `I1__SystemDatetimeYearGmt00c7f` in the category *I1 System Datetime* |
 | **REST** | `POST /services/apexrest/I1/System/DatetimeYearGmt00c7f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatetimeYearGmt00c7f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatetimeYearGmt00c7f` |
 | **Inputs** | `variableToApplyMethodOn` Datetime |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Datetime |
 | **Example** | `[{"variableToApplyMethodOn":"2027-01-01T02:30:00Z"}]`<br>→ `2027` |

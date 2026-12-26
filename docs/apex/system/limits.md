@@ -13,7 +13,7 @@ TIA 63.1.0 offers **36 of 70** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`getAggregateQueries()`](#getaggregatequeries) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getApexCursorRows()`](#getapexcursorrows)<br>new in [Summer '24](../changes/summer-24.md) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -88,29 +88,31 @@ TIA 63.1.0 offers **36 of 70** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `getAggregateQueries()`
 
-Number of aggregate queries used in this transaction.
+Number of aggregate queries used by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetAggregateQueries4e0b8` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetAggregateQueries4e0b8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetAggregateQueries4e0b8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetAggregateQueries4e0b8` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getApexCursorRows()`
 
-Number of rows used by Apex cursors in this transaction.
+Number of rows used by Apex cursors of TIA in this transaction, not of your code.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetApexCursorRowse756f` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetApexCursorRowse756f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetApexCursorRowse756f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetApexCursorRowse756f` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -123,102 +125,111 @@ Reserved for future use.
 | **Flow** | `I1__SystemLimitsGetAsyncCalls43f29` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetAsyncCalls43f29/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetAsyncCalls43f29.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetAsyncCalls43f29` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getCallouts()`
 
-Number of callouts used in this transaction.
+Number of callouts used by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetCallouts63108` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetCallouts63108/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetCallouts63108.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetCallouts63108` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getCpuTime()`
 
-CPU time in milliseconds used in this transaction.
+CPU time in milliseconds used in this transaction, by TIA and all other code.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetCpuTime8e986` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetCpuTime8e986/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetCpuTime8e986.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetCpuTime8e986` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getDMLRows()`
 
-Number of records changed in this transaction.
+Number of records changed by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetDMLRows2a16b` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetDMLRows2a16b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetDMLRows2a16b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetDMLRows2a16b` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getDMLStatements()`
 
-Number of DML statements used in this transaction.
+Number of DML statements used by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetDMLStatements35489` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetDMLStatements35489/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetDMLStatements35489.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetDMLStatements35489` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getEmailInvocations()`
 
-Number of email sends used in this transaction.
+Number of email sends used by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetEmailInvocations4b95b` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetEmailInvocations4b95b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetEmailInvocations4b95b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetEmailInvocations4b95b` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getFetchCallsOnApexCursor()`
 
-Number of reads from Apex cursors in this transaction.
+Number of reads from Apex cursors of TIA in this transaction, not of your code.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetFetchCallsOb0f59` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetFetchCallsOb0f59/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetFetchCallsOb0f59.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetFetchCallsOb0f59` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getFutureCalls()`
 
-Number of future calls used in this transaction.
+Number of future calls used by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetFutureCallsd59ad` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetFutureCallsd59ad/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetFutureCallsd59ad.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetFutureCallsd59ad` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getHeapSize()`
 
-Memory in bytes used in this transaction.
+Memory in bytes used in this transaction, by TIA and all other code.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetHeapSize21876` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetHeapSize21876/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetHeapSize21876.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetHeapSize21876` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -231,6 +242,7 @@ Maximum number of aggregate queries in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitAggrege48b8` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitAggrege48b8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitAggrege48b8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitAggrege48b8` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -243,6 +255,7 @@ Maximum number of rows of Apex cursors in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitApexCursorRows13d9a` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitApexCursorRows13d9a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitApexCursorRows13d9a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitApexCursorRows13d9a` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -255,6 +268,7 @@ Reserved for future use.
 | **Flow** | `I1__SystemLimitsGetLimitAsyncCalls96a6d` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitAsyncCalls96a6d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitAsyncCalls96a6d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitAsyncCalls96a6d` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -267,6 +281,7 @@ Maximum number of callouts in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitCalloutsa542d` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitCalloutsa542d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitCalloutsa542d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitCalloutsa542d` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -279,6 +294,7 @@ Maximum CPU time in milliseconds in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitCpuTime20bff` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitCpuTime20bff/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitCpuTime20bff.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitCpuTime20bff` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -291,6 +307,7 @@ Maximum number of changed records in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitDMLRows64c86` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitDMLRows64c86/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitDMLRows64c86.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitDMLRows64c86` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -303,6 +320,7 @@ Maximum number of DML statements in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitDMLStatements80b0c` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitDMLStatements80b0c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitDMLStatements80b0c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitDMLStatements80b0c` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -315,6 +333,7 @@ Maximum number of email sends in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitEmailIf85c3` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitEmailIf85c3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitEmailIf85c3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitEmailIf85c3` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -327,6 +346,7 @@ Maximum number of reads from Apex cursors in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitFetchCd1314` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitFetchCd1314/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitFetchCd1314.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitFetchCd1314` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -339,6 +359,7 @@ Maximum number of future calls in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitFutureCallscd9ab` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitFutureCallscd9ab/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitFutureCallscd9ab.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitFutureCallscd9ab` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -351,6 +372,7 @@ Maximum memory in bytes in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitHeapSize7d716` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitHeapSize7d716/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitHeapSize7d716.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitHeapSize7d716` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -363,6 +385,7 @@ Maximum number of mobile push calls in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitMobile5d6a6` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitMobile5d6a6/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitMobile5d6a6.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitMobile5d6a6` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -375,6 +398,7 @@ Maximum number of platform events published immediately in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitPublisf323b` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitPublisf323b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitPublisf323b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitPublisf323b` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -387,6 +411,7 @@ Maximum number of SOQL queries in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitQueries35f3b` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitQueries35f3b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitQueries35f3b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitQueries35f3b` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -399,6 +424,7 @@ Maximum number of records from query locators in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitQueryL2cb78` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitQueryL2cb78/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitQueryL2cb78.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitQueryL2cb78` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -411,6 +437,7 @@ Maximum number of records from SOQL queries in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitQueryRowsfb2d2` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitQueryRowsfb2d2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitQueryRowsfb2d2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitQueryRowsfb2d2` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -423,6 +450,7 @@ Maximum number of queueable jobs in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitQueueableJobs1a41d` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitQueueableJobs1a41d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitQueueableJobs1a41d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitQueueableJobs1a41d` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -435,89 +463,97 @@ Maximum number of SOSL searches in a transaction.
 | **Flow** | `I1__SystemLimitsGetLimitSoslQueriescf167` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetLimitSoslQueriescf167/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetLimitSoslQueriescf167.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetLimitSoslQueriescf167` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getMobilePushApexCalls()`
 
-Number of mobile push calls used in this transaction.
+Number of mobile push calls used by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetMobilePushApexCallsbcb02` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetMobilePushApexCallsbcb02/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetMobilePushApexCallsbcb02.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetMobilePushApexCallsbcb02` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getPublishImmediateDML()`
 
-Number of platform events published immediately in this transaction.
+Number of platform events published immediately by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetPublishImmediateDML68af2` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetPublishImmediateDML68af2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetPublishImmediateDML68af2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetPublishImmediateDML68af2` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getQueries()`
 
-Number of SOQL queries used in this transaction.
+Number of SOQL queries used by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetQueriesb443c` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetQueriesb443c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetQueriesb443c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetQueriesb443c` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getQueryLocatorRows()`
 
-Number of records from query locators in this transaction.
+Number of records from query locators of TIA in this transaction, not of your code.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetQueryLocatorRows668b4` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetQueryLocatorRows668b4/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetQueryLocatorRows668b4.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetQueryLocatorRows668b4` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getQueryRows()`
 
-Number of records from SOQL queries in this transaction.
+Number of records from SOQL queries of TIA in this transaction, not of your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetQueryRows4f0a9` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetQueryRows4f0a9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetQueryRows4f0a9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetQueryRows4f0a9` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getQueueableJobs()`
 
-Number of queueable jobs added in this transaction.
+Number of queueable jobs added by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetQueueableJobs604e6` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetQueueableJobs604e6/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetQueueableJobs604e6.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetQueueableJobs604e6` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
 ### `getSoslQueries()`
 
-Number of SOSL searches used in this transaction.
+Number of SOSL searches used by TIA in this transaction, not by your flow.
 
 | | |
 | --- | --- |
 | **Flow** | `I1__SystemLimitsGetSoslQueriesd1ace` in the category *I1 System Limits* |
 | **REST** | `POST /services/apexrest/I1/System/LimitsGetSoslQueriesd1ace/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLimitsGetSoslQueriesd1ace.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLimitsGetSoslQueriesd1ace` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |

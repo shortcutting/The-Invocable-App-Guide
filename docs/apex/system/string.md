@@ -13,7 +13,7 @@ TIA 63.1.0 offers **122 of 131** methods of this class. [Apex Reference Guide](h
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`abbreviate(Integer maxWidth, Integer offset)`](#abbreviateinteger-maxwidth-integer-offset) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`abbreviate(Integer maxWidth)`](#abbreviateinteger-maxwidth) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -149,7 +149,7 @@ TIA 63.1.0 offers **122 of 131** methods of this class. [Apex Reference Guide](h
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `abbreviate(Integer maxWidth, Integer offset)`
 
@@ -160,6 +160,7 @@ Shortens text to a maximum length and adds three dots.
 | **Flow** | `I1__SystemStringAbbreviatecc57a` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringAbbreviatecc57a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringAbbreviatecc57a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringAbbreviatecc57a` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`maxWidth` Integer<br>`offset` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"The quick brown fox jumps","maxWidth":14,"offset":10}]`<br>→ `"...brown fo..."` |
@@ -173,6 +174,7 @@ Shortens text to a maximum length and adds three dots.
 | **Flow** | `I1__SystemStringAbbreviate366ae` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringAbbreviate366ae/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringAbbreviate366ae.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringAbbreviate366ae` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`maxWidth` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"The quick brown fox","maxWidth":10}]`<br>→ `"The qui..."` |
@@ -187,6 +189,7 @@ Changes the first letter to upper case.
 | **Flow** | `I1__SystemStringCapitalizeb91e7` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringCapitalizeb91e7/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringCapitalizeb91e7.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringCapitalizeb91e7` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"hello world"}]`<br>→ `"Hello world"` |
@@ -201,6 +204,7 @@ Centers text by adding spaces or other characters on both sides.
 | **Flow** | `I1__SystemStringCenter8e9ce` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringCenter8e9ce/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringCenter8e9ce.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringCenter8e9ce` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`size` Integer<br>`paddingString` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"hi","size":6,"paddingString":"*"}]`<br>→ `"**hi**"` |
@@ -214,6 +218,7 @@ Centers text by adding spaces or other characters on both sides.
 | **Flow** | `I1__SystemStringCenterd3675` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringCenterd3675/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringCenterd3675.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringCenterd3675` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`size` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"hi","size":6}]`<br>→ `"  hi  "` |
@@ -227,6 +232,7 @@ Character code at a position.
 | **Flow** | `I1__SystemStringCharAt78597` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringCharAt78597/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringCharAt78597.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringCharAt78597` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`index` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","index":1}]`<br>→ `101` |
@@ -241,6 +247,7 @@ Unicode number of the character at a position.
 | **Flow** | `I1__SystemStringCodePointAt3eaed` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringCodePointAt3eaed/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringCodePointAt3eaed.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringCodePointAt3eaed` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`index` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","index":1}]`<br>→ `101` |
@@ -255,6 +262,7 @@ Unicode number of the character before a position.
 | **Flow** | `I1__SystemStringCodePointBefore2abcd` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringCodePointBefore2abcd/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringCodePointBefore2abcd.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringCodePointBefore2abcd` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`index` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","index":1}]`<br>→ `72` |
@@ -269,6 +277,7 @@ Number of Unicode characters between two positions.
 | **Flow** | `I1__SystemStringCodePointCount1da24` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringCodePointCount1da24/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringCodePointCount1da24.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringCodePointCount1da24` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`beginIndex` Integer<br>`endIndex` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","beginIndex":0,"endIndex":3}]`<br>→ `3` |
@@ -282,6 +291,7 @@ Compares two texts: negative, 0 or positive, for sorting.
 | **Flow** | `I1__SystemStringCompareToe77e9` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringCompareToe77e9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringCompareToe77e9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringCompareToe77e9` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`secondString` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"apple","secondString":"banana"}]`<br>→ `-1` |
@@ -295,6 +305,7 @@ Whether text contains another text, upper and lower case matter.
 | **Flow** | `I1__SystemStringContainsb80c9` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringContainsb80c9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringContainsb80c9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringContainsb80c9` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","substring":"World"}]`<br>→ `true` |
@@ -309,6 +320,7 @@ Whether text contains at least one of the given characters.
 | **Flow** | `I1__SystemStringContainsAnyc6a72` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringContainsAnyc6a72/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringContainsAnyc6a72.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringContainsAnyc6a72` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`inputString` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","inputString":"xyzo"}]`<br>→ `true` |
@@ -323,6 +335,7 @@ Whether text contains another text, upper and lower case do not matter.
 | **Flow** | `I1__SystemStringContainsIgnoreCase370cb` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringContainsIgnoreCase370cb/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringContainsIgnoreCase370cb.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringContainsIgnoreCase370cb` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","substring":"world"}]`<br>→ `true` |
@@ -337,6 +350,7 @@ Whether text contains none of the given characters.
 | **Flow** | `I1__SystemStringContainsNone8f546` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringContainsNone8f546/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringContainsNone8f546.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringContainsNone8f546` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`inputString` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","inputString":"xyz"}]`<br>→ `true` |
@@ -351,6 +365,7 @@ Whether text consists only of the given characters.
 | **Flow** | `I1__SystemStringContainsOnlyac303` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringContainsOnlyac303/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringContainsOnlyac303.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringContainsOnlyac303` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`inputString` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25","inputString":"0123456789-"}]`<br>→ `true` |
@@ -365,6 +380,7 @@ Whether text contains spaces, tabs or line breaks.
 | **Flow** | `I1__SystemStringContainsWhitespacea45c0` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringContainsWhitespacea45c0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringContainsWhitespacea45c0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringContainsWhitespacea45c0` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World"}]`<br>→ `true` |
@@ -379,6 +395,7 @@ How often a text occurs in another text.
 | **Flow** | `I1__SystemStringCountMatches47452` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringCountMatches47452/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringCountMatches47452.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringCountMatches47452` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"a;b;c","substring":";"}]`<br>→ `2` |
@@ -393,6 +410,7 @@ Removes all spaces, tabs and line breaks.
 | **Flow** | `I1__SystemStringDeleteWhitespaceeba10` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringDeleteWhitespaceeba10/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringDeleteWhitespaceeba10.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringDeleteWhitespaceeba10` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":" DE 12 34\t56 "}]`<br>→ `"DE123456"` |
@@ -407,6 +425,7 @@ Part of the second text from the first difference on.
 | **Flow** | `I1__SystemStringDifferencec8a24` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringDifferencec8a24/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringDifferencec8a24.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringDifferencec8a24` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`secondString` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","secondString":"Hello Moon"}]`<br>→ `"Moon"` |
@@ -420,6 +439,7 @@ Whether text ends with another text.
 | **Flow** | `I1__SystemStringEndsWith548e0` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEndsWith548e0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEndsWith548e0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEndsWith548e0` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`suffix` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"invoice.pdf","suffix":".pdf"}]`<br>→ `true` |
@@ -434,6 +454,7 @@ Whether text ends with another text, upper and lower case do not matter.
 | **Flow** | `I1__SystemStringEndsWithIgnoreCase3b2fd` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEndsWithIgnoreCase3b2fd/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEndsWithIgnoreCase3b2fd.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEndsWithIgnoreCase3b2fd` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`suffix` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"invoice.PDF","suffix":".pdf"}]`<br>→ `true` |
@@ -448,6 +469,7 @@ Whether two texts are equal, upper and lower case do not matter.
 | **Flow** | `I1__SystemStringEqualsIgnoreCase75528` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEqualsIgnoreCase75528/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEqualsIgnoreCase75528.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEqualsIgnoreCase75528` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`secondString` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","secondString":"HELLO"}]`<br>→ `true` |
@@ -462,6 +484,7 @@ Makes text safe for a column of a CSV file: adds quotation marks if necessary.
 | **Flow** | `I1__SystemStringEscapeCsv08f55` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEscapeCsv08f55/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEscapeCsv08f55.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEscapeCsv08f55` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Smith, \"Jim\""}]`<br>→ `"\"Smith, \"\"Jim\"\"\""` |
@@ -475,6 +498,7 @@ Makes text safe for JavaScript.
 | **Flow** | `I1__SystemStringEscapeEcmaScript567f1` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEscapeEcmaScript567f1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEscapeEcmaScript567f1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEscapeEcmaScript567f1` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"It's \"ok\""}]`<br>→ `"It\\'s \\\"ok\\\""` |
@@ -489,6 +513,7 @@ Makes text safe for HTML 3: &amp; becomes &amp;amp;.
 | **Flow** | `I1__SystemStringEscapeHtml36a4b4` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEscapeHtml36a4b4/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEscapeHtml36a4b4.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEscapeHtml36a4b4` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"<b>Müller & Co</b>"}]`<br>→ `"&lt;b&gt;M&uuml;ller &amp; Co&lt;/b&gt;"` |
@@ -503,6 +528,7 @@ Makes text safe for HTML: &amp; becomes &amp;amp;, umlauts become entities.
 | **Flow** | `I1__SystemStringEscapeHtml403d49` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEscapeHtml403d49/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEscapeHtml403d49.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEscapeHtml403d49` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"<b>Müller & Co</b>"}]`<br>→ `"&lt;b&gt;M&uuml;ller &amp; Co&lt;/b&gt;"` |
@@ -517,6 +543,7 @@ Makes text safe for Java and similar languages.
 | **Flow** | `I1__SystemStringEscapeJava1af84` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEscapeJava1af84/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEscapeJava1af84.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEscapeJava1af84` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Line 1\nLine 2"}]`<br>→ `"Line 1\\nLine 2"` |
@@ -530,6 +557,7 @@ Escapes single quotation marks, for values in a dynamic SOQL query.
 | **Flow** | `I1__SystemStringEscapeSingleQuotesd594b` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEscapeSingleQuotesd594b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEscapeSingleQuotesd594b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEscapeSingleQuotesd594b` |
 | **Inputs** | `stringToEscape` String |
 | **Outputs** | `result` String |
 | **Example** | `[{"stringToEscape":"O'Neil"}]`<br>→ `"O\\'Neil"` |
@@ -544,6 +572,7 @@ Converts special characters to Unicode escape sequences.
 | **Flow** | `I1__SystemStringEscapeUnicode726be` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEscapeUnicode726be/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEscapeUnicode726be.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEscapeUnicode726be` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Müller"}]`<br>→ `"M\\u00FCller"` |
@@ -557,6 +586,7 @@ Makes text safe for XML: &amp; becomes &amp;amp;.
 | **Flow** | `I1__SystemStringEscapeXml1f4b2` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringEscapeXml1f4b2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringEscapeXml1f4b2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringEscapeXml1f4b2` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"<b>Müller & Co</b>"}]`<br>→ `"&lt;b&gt;Müller &amp; Co&lt;/b&gt;"` |
@@ -570,6 +600,7 @@ Creates text from a list of character codes.
 | **Flow** | `I1__SystemStringFromCharArray32b54` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringFromCharArray32b54/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringFromCharArray32b54.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringFromCharArray32b54` |
 | **Inputs** | `charArray` List&lt;Integer> |
 | **Outputs** | `result` String |
 | **Example** | `[{"charArray":[72,105]}]`<br>→ `"Hi"` |
@@ -583,6 +614,7 @@ List of the character codes of a text.
 | **Flow** | `I1__SystemStringGetCharsfc469` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringGetCharsfc469/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringGetCharsfc469.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringGetCharsfc469` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` List&lt;Integer><br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hi"}]`<br>→ `[72,105]` |
@@ -596,6 +628,7 @@ Common beginning of several texts.
 | **Flow** | `I1__SystemStringGetCommonPrefixd37a5` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringGetCommonPrefixd37a5/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringGetCommonPrefixd37a5.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringGetCommonPrefixd37a5` |
 | **Inputs** | `strings` List&lt;String> |
 | **Outputs** | `result` String |
 | **Example** | `[{"strings":["Project-A-1","Project-A-2","Project-B-1"]}]`<br>→ `"Project-"` |
@@ -609,6 +642,7 @@ Number of changes from one text to another: fuzzy matching, typos, similar names
 | **Flow** | `I1__SystemStringGetLevenshteinDistance62be2` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringGetLevenshteinDistance62be2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringGetLevenshteinDistance62be2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringGetLevenshteinDistance62be2` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`stringToCompare` String<br>`threshold` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Meyer","stringToCompare":"Schmidt","threshold":3}]`<br>→ `-1` |
@@ -622,6 +656,7 @@ Number of changes from one text to another: fuzzy matching, typos, similar names
 | **Flow** | `I1__SystemStringGetLevenshteinDistance4c88a` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringGetLevenshteinDistance4c88a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringGetLevenshteinDistance4c88a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringGetLevenshteinDistance4c88a` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`stringToCompare` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Meyer","stringToCompare":"Meier"}]`<br>→ `1` |
@@ -635,6 +670,7 @@ Hash number of a text.
 | **Flow** | `I1__SystemStringHashCode2b74e` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringHashCode2b74e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringHashCode2b74e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringHashCode2b74e` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello"}]`<br>→ `69609650` |
@@ -648,6 +684,7 @@ Position of the first occurrence of a text, -1 if it is not found.
 | **Flow** | `I1__SystemStringIndexOf8b813` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIndexOf8b813/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIndexOf8b813.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIndexOf8b813` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String<br>`index` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","substring":"o","index":5}]`<br>→ `7` |
@@ -662,6 +699,7 @@ Position of the first occurrence of a text, -1 if it is not found.
 | **Flow** | `I1__SystemStringIndexOf1724e` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIndexOf1724e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIndexOf1724e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIndexOf1724e` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","substring":"o"}]`<br>→ `4` |
@@ -676,6 +714,7 @@ Position of the first of several characters.
 | **Flow** | `I1__SystemStringIndexOfAny70db2` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIndexOfAny70db2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIndexOfAny70db2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIndexOfAny70db2` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","substring":"xyzW"}]`<br>→ `6` |
@@ -689,6 +728,7 @@ Position of the first character that is not one of the given characters.
 | **Flow** | `I1__SystemStringIndexOfAnyButf80f2` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIndexOfAnyButf80f2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIndexOfAnyButf80f2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIndexOfAnyButf80f2` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","substring":"Hel"}]`<br>→ `4` |
@@ -702,6 +742,7 @@ Position of the first occurrence of a character code.
 | **Flow** | `I1__SystemStringIndexOfChar65416` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIndexOfChar65416/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIndexOfChar65416.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIndexOfChar65416` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`character` Integer<br>`startIndex` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","character":108,"startIndex":3}]`<br>→ `3` |
@@ -716,6 +757,7 @@ Position of the first occurrence of a character code.
 | **Flow** | `I1__SystemStringIndexOfCharb4283` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIndexOfCharb4283/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIndexOfCharb4283.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIndexOfCharb4283` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`character` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","character":101}]`<br>→ `1` |
@@ -730,6 +772,7 @@ Position where two texts start to differ.
 | **Flow** | `I1__SystemStringIndexOfDifferenceb64ad` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIndexOfDifferenceb64ad/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIndexOfDifferenceb64ad.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIndexOfDifferenceb64ad` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`stringToCompare` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","stringToCompare":"Hello Moon"}]`<br>→ `6` |
@@ -743,6 +786,7 @@ Position of the first occurrence of a text, upper and lower case do not matter.
 | **Flow** | `I1__SystemStringIndexOfIgnoreCasea4db3` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIndexOfIgnoreCasea4db3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIndexOfIgnoreCasea4db3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIndexOfIgnoreCasea4db3` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String<br>`startPosition` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","substring":"O","startPosition":5}]`<br>→ `7` |
@@ -757,6 +801,7 @@ Position of the first occurrence of a text, upper and lower case do not matter.
 | **Flow** | `I1__SystemStringIndexOfIgnoreCase12310` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIndexOfIgnoreCase12310/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIndexOfIgnoreCase12310.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIndexOfIgnoreCase12310` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","substring":"world"}]`<br>→ `6` |
@@ -771,6 +816,7 @@ Whether all characters are lower case letters.
 | **Flow** | `I1__SystemStringIsAllLowerCase6bf81` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsAllLowerCase6bf81/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsAllLowerCase6bf81.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsAllLowerCase6bf81` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"hello"}]`<br>→ `true` |
@@ -785,6 +831,7 @@ Whether all characters are upper case letters.
 | **Flow** | `I1__SystemStringIsAllUpperCase53a09` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsAllUpperCase53a09/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsAllUpperCase53a09.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsAllUpperCase53a09` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"HELLO"}]`<br>→ `true` |
@@ -799,6 +846,7 @@ Whether text contains only letters, including letters such as ä or é.
 | **Flow** | `I1__SystemStringIsAlphaa6edf` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsAlphaa6edf/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsAlphaa6edf.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsAlphaa6edf` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Müller"}]`<br>→ `true` |
@@ -813,6 +861,7 @@ Whether text contains only letters and digits.
 | **Flow** | `I1__SystemStringIsAlphanumeric40369` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsAlphanumeric40369/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsAlphanumeric40369.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsAlphanumeric40369` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"AB1234"}]`<br>→ `true` |
@@ -827,6 +876,7 @@ Whether text contains only letters, digits and spaces.
 | **Flow** | `I1__SystemStringIsAlphanumericSpace3c7f8` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsAlphanumericSpace3c7f8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsAlphanumericSpace3c7f8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsAlphanumericSpace3c7f8` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"AB 1234"}]`<br>→ `true` |
@@ -841,6 +891,7 @@ Whether text contains only letters and spaces.
 | **Flow** | `I1__SystemStringIsAlphaSpacecbf05` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsAlphaSpacecbf05/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsAlphaSpacecbf05.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsAlphaSpacecbf05` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World"}]`<br>→ `true` |
@@ -855,6 +906,7 @@ Whether text contains only printable ASCII characters.
 | **Flow** | `I1__SystemStringIsAsciiPrintable983b2` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsAsciiPrintable983b2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsAsciiPrintable983b2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsAsciiPrintable983b2` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Müller"}]`<br>→ `false` |
@@ -869,6 +921,7 @@ Whether text is empty or contains only spaces.
 | **Flow** | `I1__SystemStringIsBlankfa9a1` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsBlankfa9a1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsBlankfa9a1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsBlankfa9a1` |
 | **Inputs** | `inputString` String |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"inputString":"   "}]`<br>→ `true` |
@@ -883,6 +936,7 @@ Whether text is empty.
 | **Flow** | `I1__SystemStringIsEmpty65813` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsEmpty65813/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsEmpty65813.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsEmpty65813` |
 | **Inputs** | `inputString` String |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"inputString":"   "}]`<br>→ `false` |
@@ -897,6 +951,7 @@ Whether text contains more than spaces.
 | **Flow** | `I1__SystemStringIsNotBlankf8929` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsNotBlankf8929/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsNotBlankf8929.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsNotBlankf8929` |
 | **Inputs** | `inputString` String |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"inputString":"   "}]`<br>→ `false` |
@@ -911,6 +966,7 @@ Whether text is not empty.
 | **Flow** | `I1__SystemStringIsNotEmptyd1fbe` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsNotEmptyd1fbe/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsNotEmptyd1fbe.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsNotEmptyd1fbe` |
 | **Inputs** | `inputString` String |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"inputString":"   "}]`<br>→ `true` |
@@ -925,6 +981,7 @@ Whether text contains only digits.
 | **Flow** | `I1__SystemStringIsNumericd21c7` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsNumericd21c7/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsNumericd21c7.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsNumericd21c7` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"1234"}]`<br>→ `true` |
@@ -939,6 +996,7 @@ Whether text contains only digits and spaces.
 | **Flow** | `I1__SystemStringIsNumericSpace49525` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsNumericSpace49525/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsNumericSpace49525.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsNumericSpace49525` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"12 34"}]`<br>→ `true` |
@@ -953,6 +1011,7 @@ Whether text contains only spaces, tabs or line breaks.
 | **Flow** | `I1__SystemStringIsWhitespace0492a` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringIsWhitespace0492a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringIsWhitespace0492a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringIsWhitespace0492a` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":" \t"}]`<br>→ `true` |
@@ -967,6 +1026,7 @@ Position of the last occurrence of a text, -1 if it is not found.
 | **Flow** | `I1__SystemStringLastIndexOf59eab` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringLastIndexOf59eab/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringLastIndexOf59eab.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringLastIndexOf59eab` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String<br>`endPosition` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"a/b/c","substring":"/","endPosition":2}]`<br>→ `1` |
@@ -980,6 +1040,7 @@ Position of the last occurrence of a text, -1 if it is not found.
 | **Flow** | `I1__SystemStringLastIndexOf90783` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringLastIndexOf90783/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringLastIndexOf90783.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringLastIndexOf90783` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"a/b/c","substring":"/"}]`<br>→ `3` |
@@ -994,6 +1055,7 @@ Position of the last occurrence of a character code.
 | **Flow** | `I1__SystemStringLastIndexOfChar029ea` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringLastIndexOfChar029ea/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringLastIndexOfChar029ea.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringLastIndexOfChar029ea` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`character` Integer<br>`endIndex` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"a/b/c","character":47,"endIndex":2}]`<br>→ `1` |
@@ -1007,6 +1069,7 @@ Position of the last occurrence of a character code.
 | **Flow** | `I1__SystemStringLastIndexOfCharf0f67` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringLastIndexOfCharf0f67/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringLastIndexOfCharf0f67.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringLastIndexOfCharf0f67` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`character` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"a/b/c","character":47}]`<br>→ `3` |
@@ -1020,6 +1083,7 @@ Position of the last occurrence of a text, upper and lower case do not matter.
 | **Flow** | `I1__SystemStringLastIndexOfIgnoreCased2566` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringLastIndexOfIgnoreCased2566/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringLastIndexOfIgnoreCased2566.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringLastIndexOfIgnoreCased2566` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String<br>`endPosition` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello hello","substring":"HELLO","endPosition":5}]`<br>→ `0` |
@@ -1033,6 +1097,7 @@ Position of the last occurrence of a text, upper and lower case do not matter.
 | **Flow** | `I1__SystemStringLastIndexOfIgnoreCasef5ff4` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringLastIndexOfIgnoreCasef5ff4/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringLastIndexOfIgnoreCasef5ff4.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringLastIndexOfIgnoreCasef5ff4` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello hello","substring":"HELLO"}]`<br>→ `6` |
@@ -1047,6 +1112,7 @@ First characters of a text.
 | **Flow** | `I1__SystemStringLeft4b5ba` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringLeft4b5ba/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringLeft4b5ba.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringLeft4b5ba` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`length` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","length":5}]`<br>→ `"Hello"` |
@@ -1061,6 +1127,7 @@ Fills text on the left up to a length: leading zeros.
 | **Flow** | `I1__SystemStringLeftPad48cbf` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringLeftPad48cbf/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringLeftPad48cbf.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringLeftPad48cbf` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`length` Integer<br>`padStr` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"42","length":6,"padStr":"0"}]`<br>→ `"000042"` |
@@ -1075,6 +1142,7 @@ Fills text on the left up to a length: leading zeros.
 | **Flow** | `I1__SystemStringLeftPad46ed0` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringLeftPad46ed0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringLeftPad46ed0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringLeftPad46ed0` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`length` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"42","length":6}]`<br>→ `"    42"` |
@@ -1089,6 +1157,7 @@ Number of characters.
 | **Flow** | `I1__SystemStringLengthc3f4d` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringLengthc3f4d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringLengthc3f4d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringLengthc3f4d` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello"}]`<br>→ `5` |
@@ -1103,6 +1172,7 @@ Characters from a position on with a given length.
 | **Flow** | `I1__SystemStringMid1c556` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringMid1c556/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringMid1c556.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringMid1c556` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`startIndex` Integer<br>`length` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","startIndex":6,"length":5}]`<br>→ `"World"` |
@@ -1117,6 +1187,7 @@ Removes spaces at both ends and reduces several spaces to one: clean up imported
 | **Flow** | `I1__SystemStringNormalizeSpace1a0a9` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringNormalizeSpace1a0a9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringNormalizeSpace1a0a9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringNormalizeSpace1a0a9` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"  Jane \t  Doe\n"}]`<br>→ `"Jane Doe"` |
@@ -1130,6 +1201,7 @@ Position that is a number of Unicode characters away from a start position.
 | **Flow** | `I1__SystemStringOffsetByCodePointseb6b6` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringOffsetByCodePointseb6b6/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringOffsetByCodePointseb6b6.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringOffsetByCodePointseb6b6` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`index` Integer<br>`codePointOffset` Integer |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello","index":1,"codePointOffset":2}]`<br>→ `3` |
@@ -1143,6 +1215,7 @@ Removes all occurrences of a text.
 | **Flow** | `I1__SystemStringRemovef3317` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringRemovef3317/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringRemovef3317.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringRemovef3317` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"1.234.567","substring":"."}]`<br>→ `"1234567"` |
@@ -1157,6 +1230,7 @@ Removes a text if it is at the end.
 | **Flow** | `I1__SystemStringRemoveEndd6408` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringRemoveEndd6408/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringRemoveEndd6408.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringRemoveEndd6408` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Smith Inc.","substring":"Inc."}]`<br>→ `"Smith "` |
@@ -1171,6 +1245,7 @@ Removes a text if it is at the end, upper and lower case do not matter.
 | **Flow** | `I1__SystemStringRemoveEndIgnoreCaseef677` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringRemoveEndIgnoreCaseef677/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringRemoveEndIgnoreCaseef677.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringRemoveEndIgnoreCaseef677` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Smith INC","substring":"Inc"}]`<br>→ `"Smith "` |
@@ -1185,6 +1260,7 @@ Removes a text if it is at the beginning.
 | **Flow** | `I1__SystemStringRemoveStart68c57` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringRemoveStart68c57/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringRemoveStart68c57.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringRemoveStart68c57` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Re: Your order","substring":"Re: "}]`<br>→ `"Your order"` |
@@ -1199,6 +1275,7 @@ Removes a text if it is at the beginning, upper and lower case do not matter.
 | **Flow** | `I1__SystemStringRemoveStartIgnoreCase5284c` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringRemoveStartIgnoreCase5284c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringRemoveStartIgnoreCase5284c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringRemoveStartIgnoreCase5284c` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`substring` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"RE: Your order","substring":"Re: "}]`<br>→ `"Your order"` |
@@ -1213,6 +1290,7 @@ Repeats text a number of times, optionally with a separator.
 | **Flow** | `I1__SystemStringRepeat2f0e4` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringRepeat2f0e4/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringRepeat2f0e4.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringRepeat2f0e4` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`numberOfTimes` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"ab","numberOfTimes":3}]`<br>→ `"ababab"` |
@@ -1227,6 +1305,7 @@ Repeats text a number of times, optionally with a separator.
 | **Flow** | `I1__SystemStringRepeat5316f` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringRepeat5316f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringRepeat5316f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringRepeat5316f` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`separator` String<br>`numberOfTimes` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"ab","separator":"-","numberOfTimes":3}]`<br>→ `"ab-ab-ab"` |
@@ -1240,6 +1319,7 @@ Replaces all occurrences of a text.
 | **Flow** | `I1__SystemStringReplace02166` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringReplace02166/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringReplace02166.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringReplace02166` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`target` String<br>`replacement` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"1.234,56","target":",","replacement":";"}]`<br>→ `"1.234;56"` |
@@ -1254,6 +1334,7 @@ Replaces everything that matches a regular expression: keep only digits, clean p
 | **Flow** | `I1__SystemStringReplaceAll97f05` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringReplaceAll97f05/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringReplaceAll97f05.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringReplaceAll97f05` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`regExp` String<br>`replacement` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"+49 (30) 123-456","regExp":"[^0-9+]","replacement":""}]`<br>→ `"+4930123456"` |
@@ -1267,6 +1348,7 @@ Replaces the first match of a regular expression.
 | **Flow** | `I1__SystemStringReplaceFirstb187b` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringReplaceFirstb187b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringReplaceFirstb187b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringReplaceFirstb187b` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`regExp` String<br>`replacement` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25","regExp":"-","replacement":"/"}]`<br>→ `"2026/12-25"` |
@@ -1280,6 +1362,7 @@ Text backwards.
 | **Flow** | `I1__SystemStringReverse45622` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringReverse45622/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringReverse45622.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringReverse45622` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello"}]`<br>→ `"olleH"` |
@@ -1294,6 +1377,7 @@ Last characters of a text.
 | **Flow** | `I1__SystemStringRight9c1f3` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringRight9c1f3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringRight9c1f3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringRight9c1f3` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`length` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","length":5}]`<br>→ `"World"` |
@@ -1308,6 +1392,7 @@ Fills text on the right up to a length.
 | **Flow** | `I1__SystemStringRightPadac233` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringRightPadac233/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringRightPadac233.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringRightPadac233` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`length` Integer<br>`padStr` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"42","length":6,"padStr":"0"}]`<br>→ `"420000"` |
@@ -1322,6 +1407,7 @@ Fills text on the right up to a length.
 | **Flow** | `I1__SystemStringRightPadddc8a` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringRightPadddc8a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringRightPadddc8a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringRightPadddc8a` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`length` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"42","length":6}]`<br>→ `"42    "` |
@@ -1336,6 +1422,7 @@ Splits text into a collection, for example values that are separated by commas, 
 | **Flow** | `I1__SystemStringSplit4ac68` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSplit4ac68/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSplit4ac68.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSplit4ac68` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`regExp` String<br>`varlimit` Integer |
 | **Outputs** | `result` String[]<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"red;green;blue","regExp":";","varlimit":2}]`<br>→ `["red","green;blue"]` |
@@ -1349,6 +1436,7 @@ Splits text into a collection, for example values that are separated by commas, 
 | **Flow** | `I1__SystemStringSplitbfba4` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSplitbfba4/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSplitbfba4.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSplitbfba4` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`regExp` String |
 | **Outputs** | `result` String[]<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"red;green;blue","regExp":";"}]`<br>→ `["red","green","blue"]` |
@@ -1362,6 +1450,7 @@ Splits text where the type of the characters changes: letters, digits, spaces.
 | **Flow** | `I1__SystemStringSplitByCharacterTyped5fd5` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSplitByCharacterTyped5fd5/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSplitByCharacterTyped5fd5.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSplitByCharacterTyped5fd5` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` List&lt;String><br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"AB-1234"}]`<br>→ `["AB","-","1234"]` |
@@ -1375,6 +1464,7 @@ Splits text such as OrderItemNumber into its words.
 | **Flow** | `I1__SystemStringSplitByCharact08f86` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSplitByCharact08f86/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSplitByCharact08f86.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSplitByCharact08f86` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` List&lt;String><br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"orderItemNumber"}]`<br>→ `["order","Item","Number"]` |
@@ -1388,6 +1478,7 @@ Whether text begins with another text.
 | **Flow** | `I1__SystemStringStartsWithd1cf5` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringStartsWithd1cf5/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringStartsWithd1cf5.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringStartsWithd1cf5` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`prefix` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"+49 30 123456","prefix":"+49"}]`<br>→ `true` |
@@ -1402,6 +1493,7 @@ Whether text begins with another text, upper and lower case do not matter.
 | **Flow** | `I1__SystemStringStartsWithIgnoreCase780a1` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringStartsWithIgnoreCase780a1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringStartsWithIgnoreCase780a1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringStartsWithIgnoreCase780a1` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`prefix` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"RE: Your order","prefix":"re:"}]`<br>→ `true` |
@@ -1416,6 +1508,7 @@ Removes HTML tags: plain text from rich text fields and emails.
 | **Flow** | `I1__SystemStringStripHtmlTags57951` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringStripHtmlTags57951/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringStripHtmlTags57951.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringStripHtmlTags57951` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"<p>Hello <b>World</b></p>"}]`<br>→ `"Hello World"` |
@@ -1429,6 +1522,7 @@ Part of a text from a start position on, optionally up to an end position.
 | **Flow** | `I1__SystemStringSubstring03bd2` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSubstring03bd2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSubstring03bd2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSubstring03bd2` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`startIndex` Integer<br>`endIndex` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","startIndex":0,"endIndex":5}]`<br>→ `"Hello"` |
@@ -1443,6 +1537,7 @@ Part of a text from a start position on, optionally up to an end position.
 | **Flow** | `I1__SystemStringSubstring17e3d` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSubstring17e3d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSubstring17e3d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSubstring17e3d` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`startIndex` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World","startIndex":6}]`<br>→ `"World"` |
@@ -1457,6 +1552,7 @@ Text after the first occurrence of a separator.
 | **Flow** | `I1__SystemStringSubstringAfterc4983` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSubstringAfterc4983/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSubstringAfterc4983.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSubstringAfterc4983` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`separator` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"jane.doe@example.com","separator":"@"}]`<br>→ `"example.com"` |
@@ -1471,6 +1567,7 @@ Text after the last occurrence of a separator: file extension, last name.
 | **Flow** | `I1__SystemStringSubstringAfterLast0b3d3` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSubstringAfterLast0b3d3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSubstringAfterLast0b3d3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSubstringAfterLast0b3d3` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`separator` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"report.final.pdf","separator":"."}]`<br>→ `"pdf"` |
@@ -1485,6 +1582,7 @@ Text before the first occurrence of a separator.
 | **Flow** | `I1__SystemStringSubstringBeforece57a` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSubstringBeforece57a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSubstringBeforece57a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSubstringBeforece57a` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`separator` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"jane.doe@example.com","separator":"@"}]`<br>→ `"jane.doe"` |
@@ -1499,6 +1597,7 @@ Text before the last occurrence of a separator.
 | **Flow** | `I1__SystemStringSubstringBeforeLasta73e3` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSubstringBeforeLasta73e3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSubstringBeforeLasta73e3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSubstringBeforeLasta73e3` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`separator` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"report.final.pdf","separator":"."}]`<br>→ `"report.final"` |
@@ -1513,6 +1612,7 @@ Text between two markers: extract a value from an email or a URL.
 | **Flow** | `I1__SystemStringSubstringBetween23bd2` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSubstringBetween23bd2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSubstringBetween23bd2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSubstringBetween23bd2` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`open` String<br>`close` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Order [A-4711] shipped","open":"[","close":"]"}]`<br>→ `"A-4711"` |
@@ -1527,6 +1627,7 @@ Text between two markers: extract a value from an email or a URL.
 | **Flow** | `I1__SystemStringSubstringBetween39edb` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSubstringBetween39edb/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSubstringBetween39edb.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSubstringBetween39edb` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`tag` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"This is *important* today","tag":"*"}]`<br>→ `"important"` |
@@ -1541,6 +1642,7 @@ Changes upper case to lower case and the other way round.
 | **Flow** | `I1__SystemStringSwapCasea4868` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringSwapCasea4868/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringSwapCasea4868.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringSwapCasea4868` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World"}]`<br>→ `"hELLO wORLD"` |
@@ -1554,6 +1656,7 @@ Changes all letters to lower case, optionally with the rules of a locale.
 | **Flow** | `I1__SystemStringToLowerCased67d4` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringToLowerCased67d4/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringToLowerCased67d4.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringToLowerCased67d4` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World"}]`<br>→ `"hello world"` |
@@ -1568,6 +1671,7 @@ Changes all letters to lower case, optionally with the rules of a locale.
 | **Flow** | `I1__SystemStringToLowerCasead31f` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringToLowerCasead31f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringToLowerCasead31f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringToLowerCasead31f` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`locale` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"TITLE","locale":"tr"}]`<br>→ `"tıtle"` |
@@ -1582,6 +1686,7 @@ Changes all letters to upper case, optionally with the rules of a locale.
 | **Flow** | `I1__SystemStringToUpperCasee90a0` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringToUpperCasee90a0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringToUpperCasee90a0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringToUpperCasee90a0` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World"}]`<br>→ `"HELLO WORLD"` |
@@ -1596,6 +1701,7 @@ Changes all letters to upper case, optionally with the rules of a locale.
 | **Flow** | `I1__SystemStringToUpperCase425c9` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringToUpperCase425c9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringToUpperCase425c9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringToUpperCase425c9` |
 | **Inputs** | `variableToApplyMethodOn` String<br>`locale` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"title","locale":"tr"}]`<br>→ `"TİTLE"` |
@@ -1610,6 +1716,7 @@ Removes spaces and line breaks at the beginning and at the end.
 | **Flow** | `I1__SystemStringTrim86209` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringTrim86209/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringTrim86209.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringTrim86209` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"  Hello World  "}]`<br>→ `"Hello World"` |
@@ -1624,6 +1731,7 @@ Changes the first letter to lower case.
 | **Flow** | `I1__SystemStringUncapitalizec4a3e` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringUncapitalizec4a3e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringUncapitalizec4a3e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringUncapitalizec4a3e` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Hello World"}]`<br>→ `"hello World"` |
@@ -1638,6 +1746,7 @@ Removes the quotation marks of a CSV value.
 | **Flow** | `I1__SystemStringUnescapeCsv44df7` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringUnescapeCsv44df7/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringUnescapeCsv44df7.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringUnescapeCsv44df7` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"\"Smith, \"\"Jim\"\"\""}]`<br>→ `"Smith, \"Jim\""` |
@@ -1651,6 +1760,7 @@ Converts escaped JavaScript text back to normal text.
 | **Flow** | `I1__SystemStringUnescapeEcmaScriptb42a8` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringUnescapeEcmaScriptb42a8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringUnescapeEcmaScriptb42a8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringUnescapeEcmaScriptb42a8` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"It\\'s \\\"ok\\\""}]`<br>→ `"It's \"ok\""` |
@@ -1664,6 +1774,7 @@ Converts HTML 3 entities back to normal characters.
 | **Flow** | `I1__SystemStringUnescapeHtml3c38bc` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringUnescapeHtml3c38bc/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringUnescapeHtml3c38bc.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringUnescapeHtml3c38bc` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"M&uuml;ller &amp; Co"}]`<br>→ `"Müller & Co"` |
@@ -1677,6 +1788,7 @@ Converts HTML entities back to normal characters: &amp;amp; becomes &amp;.
 | **Flow** | `I1__SystemStringUnescapeHtml4fe328` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringUnescapeHtml4fe328/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringUnescapeHtml4fe328.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringUnescapeHtml4fe328` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"M&uuml;ller &amp; Co"}]`<br>→ `"Müller & Co"` |
@@ -1690,6 +1802,7 @@ Converts escaped Java text back to normal text.
 | **Flow** | `I1__SystemStringUnescapeJavabcc3f` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringUnescapeJavabcc3f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringUnescapeJavabcc3f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringUnescapeJavabcc3f` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Line 1\\nLine 2"}]`<br>→ `"Line 1\nLine 2"` |
@@ -1703,6 +1816,7 @@ Converts Unicode escape sequences back to normal characters.
 | **Flow** | `I1__SystemStringUnescapeUnicodecd1d1` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringUnescapeUnicodecd1d1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringUnescapeUnicodecd1d1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringUnescapeUnicodecd1d1` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"M\\u00FCller"}]`<br>→ `"Müller"` |
@@ -1716,6 +1830,7 @@ Converts XML entities back to normal characters.
 | **Flow** | `I1__SystemStringUnescapeXml0a559` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringUnescapeXml0a559/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringUnescapeXml0a559.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringUnescapeXml0a559` |
 | **Inputs** | `variableToApplyMethodOn` String |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` String |
 | **Example** | `[{"variableToApplyMethodOn":"Smith &amp; Co"}]`<br>→ `"Smith & Co"` |
@@ -1729,6 +1844,7 @@ Converts a date, a date and time or a number to text.
 | **Flow** | `I1__SystemStringValueOf2d37e` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringValueOf2d37e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringValueOf2d37e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringValueOf2d37e` |
 | **Inputs** | `dateToConvert` Date |
 | **Outputs** | `result` String |
 | **Example** | `[{"dateToConvert":"2026-12-25"}]`<br>→ `"2026-12-25"` |
@@ -1743,6 +1859,7 @@ Converts a date, a date and time or a number to text.
 | **Flow** | `I1__SystemStringValueOf54f34` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringValueOf54f34/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringValueOf54f34.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringValueOf54f34` |
 | **Inputs** | `datetimeToConvert` Datetime |
 | **Outputs** | `result` String |
 | **Example** | `[{"datetimeToConvert":"2026-12-25T02:30:00Z"}]`<br>→ `"2026-12-24 18:30:00"` |
@@ -1756,6 +1873,7 @@ Converts a date, a date and time or a number to text.
 | **Flow** | `I1__SystemStringValueOf27c32` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringValueOf27c32/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringValueOf27c32.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringValueOf27c32` |
 | **Inputs** | `decimalToConvert` Decimal |
 | **Outputs** | `result` String |
 | **Example** | `[{"decimalToConvert":7.25}]`<br>→ `"7.25"` |
@@ -1770,6 +1888,7 @@ Converts a date, a date and time or a number to text.
 | **Flow** | `I1__SystemStringValueOf22a29` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringValueOf22a29/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringValueOf22a29.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringValueOf22a29` |
 | **Inputs** | `doubleToConvert` Double |
 | **Outputs** | `result` String |
 | **Example** | `[{"doubleToConvert":7.25}]`<br>→ `"7.25"` |
@@ -1784,6 +1903,7 @@ Converts a date, a date and time or a number to text.
 | **Flow** | `I1__SystemStringValueOf7b93b` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringValueOf7b93b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringValueOf7b93b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringValueOf7b93b` |
 | **Inputs** | `integerToConvert` Integer |
 | **Outputs** | `result` String |
 | **Example** | `[{"integerToConvert":7}]`<br>→ `"7"` |
@@ -1798,6 +1918,7 @@ Converts a date, a date and time or a number to text.
 | **Flow** | `I1__SystemStringValueOf028d3` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringValueOf028d3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringValueOf028d3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringValueOf028d3` |
 | **Inputs** | `longToConvert` Long |
 | **Outputs** | `result` String |
 | **Example** | `[{"longToConvert":7}]`<br>→ `"7"` |
@@ -1812,6 +1933,7 @@ Converts a date and time to text in GMT.
 | **Flow** | `I1__SystemStringValueOfGmt31c7b` in the category *I1 System String* |
 | **REST** | `POST /services/apexrest/I1/System/StringValueOfGmt31c7b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemStringValueOfGmt31c7b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemStringValueOfGmt31c7b` |
 | **Inputs** | `datetimeToConvert` Datetime |
 | **Outputs** | `result` String |
 | **Example** | `[{"datetimeToConvert":"2026-12-25T02:30:00Z"}]`<br>→ `"2026-12-25 02:30:00"` |

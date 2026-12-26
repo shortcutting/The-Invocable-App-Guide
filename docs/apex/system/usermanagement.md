@@ -13,7 +13,7 @@ TIA 63.1.0 offers **2 of 16** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`clone()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-usermanagement.html#clone) | `Object` | ✓ | – | ✓ | – | – | – | – | – | – |
 | [`deregisterVerificationMethod(Id userId, Auth.VerificationMethod method)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-usermanagement.html#deregisterverificationmethoduserid-method) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -40,7 +40,7 @@ TIA 63.1.0 offers **2 of 16** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `countryCodeIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `countryCodeIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `formatPhoneNumber(String countryCode, String phoneNumber)`
 
@@ -51,6 +51,7 @@ Formats a mobile phone number for user verification.
 | **Flow** | `I1__SystemUserManagementFormatPhoneNum42b09` in the category *I1 System UserManagement* |
 | **REST** | `POST /services/apexrest/I1/System/UserManagementFormatPhoneNum42b09/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserManagementFormatPhoneNum42b09.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserManagementFormatPhoneNum42b09` |
 | **Inputs** | `countryCode` String<br>`phoneNumber` String |
 | **Outputs** | `result` String |
 | **Example** | `[{"countryCode":"49","phoneNumber":"170 1234567"}]`<br>→ `"+49 1701234567"` |
@@ -64,5 +65,6 @@ Sends a user an email to verify the email address.
 | **Flow** | `I1__SystemUserManagementSendAsyncEmaildced5` in the category *I1 System UserManagement* |
 | **REST** | `POST /services/apexrest/I1/System/UserManagementSendAsyncEmaildced5/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserManagementSendAsyncEmaildced5.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserManagementSendAsyncEmaildced5` |
 | **Inputs** | `userId` String<br>`emailTemplateId` String<br>`networkId` String<br>`startUrl` String |
 | **Outputs** | `result` Boolean |

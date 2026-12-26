@@ -13,7 +13,7 @@ TIA 63.1.0 offers **4 of 8** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`changeProtection(String apiName, String typeApiName, String protection)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-featuremanagement.html#changeprotectionapiname-typeapiname-protection) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`checkPackageBooleanValue(String apiName)`](#checkpackagebooleanvaluestring-apiname) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -32,7 +32,7 @@ TIA 63.1.0 offers **4 of 8** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `apiNameIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `apiNameIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `checkPackageBooleanValue(String apiName)`
 
@@ -43,6 +43,7 @@ Checkbox value of a feature parameter of a managed package.
 | **Flow** | `I1__SystemFeatureManagemCheckPackageBo4afc1` in the category *I1 System FeatureManagement* |
 | **REST** | `POST /services/apexrest/I1/System/FeatureManagemCheckPackageBo4afc1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemFeatureManagemCheckPackageBo4afc1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemFeatureManagemCheckPackageBo4afc1` |
 | **Inputs** | `apiName` String |
 | **Outputs** | `result` Boolean |
 
@@ -55,6 +56,7 @@ Date value of a feature parameter of a managed package.
 | **Flow** | `I1__SystemFeatureManagemCheckPackageDab66e2` in the category *I1 System FeatureManagement* |
 | **REST** | `POST /services/apexrest/I1/System/FeatureManagemCheckPackageDab66e2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemFeatureManagemCheckPackageDab66e2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemFeatureManagemCheckPackageDab66e2` |
 | **Inputs** | `apiName` String |
 | **Outputs** | `result` Date |
 
@@ -67,6 +69,7 @@ Number value of a feature parameter of a managed package.
 | **Flow** | `I1__SystemFeatureManagemCheckPackageIncef14` in the category *I1 System FeatureManagement* |
 | **REST** | `POST /services/apexrest/I1/System/FeatureManagemCheckPackageIncef14/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemFeatureManagemCheckPackageIncef14.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemFeatureManagemCheckPackageIncef14` |
 | **Inputs** | `apiName` String |
 | **Outputs** | `result` Integer |
 
@@ -79,6 +82,7 @@ Whether the running user has a custom permission, the name can be variable.
 | **Flow** | `I1__SystemFeatureManagemCheckPermissio87919` in the category *I1 System FeatureManagement* |
 | **REST** | `POST /services/apexrest/I1/System/FeatureManagemCheckPermissio87919/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemFeatureManagemCheckPermissio87919.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemFeatureManagemCheckPermissio87919` |
 | **Inputs** | `apiName` String |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"apiName":"Approve_Discounts"}]`<br>→ `false` |

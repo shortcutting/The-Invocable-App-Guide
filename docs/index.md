@@ -23,7 +23,7 @@ Apex can do things that Flow cannot: split text, add working hours to a date, re
 | Flow, Agentforce and the REST API for actions | <!--n:flow-->483<!--/n--> | [Flow](flow.md), [AI agents](ai-agents.md) |
 | Lightning web components and Aura components  | <!--n:aura-->483<!--/n--> | [Lightning web components](lwc.md)         |
 | REST                                          | <!--n:rest-->465<!--/n--> | [REST](rest.md)                            |
-| SOAP                                          | <!--n:soap-->502<!--/n--> | WSDL of the Apex class in Setup            |
+| SOAP                                          | <!--n:soap-->502<!--/n--> | [SOAP](soap.md)                            |
 
 Every method takes a list and returns a list. One call can therefore process many values or records.
 

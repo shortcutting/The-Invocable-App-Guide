@@ -10,6 +10,11 @@ const FILTERS = {
     all: ["All methods", () => true],
     flow: ["Usable in Flow with TIA", ({ tia }) => tia.includes("F")],
     rest: ["Usable with REST with TIA", ({ tia }) => tia.includes("R")],
+    lwc: [
+        "Usable in Lightning web components with TIA",
+        ({ tia }) => tia.includes("A")
+    ],
+    soap: ["Usable with SOAP with TIA", ({ tia }) => tia.includes("S")],
     needed: [
         "Usable in Flow, no built-in alternative",
         ({ tia, builtIn }) => tia.includes("F") && !builtIn
@@ -21,7 +26,7 @@ const FILTERS = {
     none: ["Not in TIA", ({ tia }) => !tia]
 };
 const SOURCES = { R: "Reference Guide", J: "jorje", C: "Tooling API" };
-const SURFACES = { F: "Flow", R: "REST", A: "Aura", S: "SOAP" };
+const SURFACES = { F: "Flow", R: "REST", A: "LWC", S: "SOAP" };
 
 /** The same rules as in scripts/docs/build-pages.mjs. */
 const slug = (text) =>

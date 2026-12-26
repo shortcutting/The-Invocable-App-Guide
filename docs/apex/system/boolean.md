@@ -13,7 +13,7 @@ TIA 63.1.0 offers **1 of 6** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | `addError(Exception param1, Boolean param2)` | `void` | – | ✓ | – | – | – | – | – | – | – |
 | `addError(Exception param1)` | `void` | – | ✓ | – | – | – | – | – | – | – |
@@ -24,7 +24,7 @@ TIA 63.1.0 offers **1 of 6** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `stringToBooleanIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `stringToBooleanIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `valueOf(String stringToBoolean)`
 
@@ -35,6 +35,7 @@ Converts text to a checkbox value: "true" becomes true, everything else false.
 | **Flow** | `I1__SystemBooleanValueOfe9eec` in the category *I1 System Boolean* |
 | **REST** | `POST /services/apexrest/I1/System/BooleanValueOfe9eec/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemBooleanValueOfe9eec.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemBooleanValueOfe9eec` |
 | **Inputs** | `stringToBoolean` String |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"stringToBoolean":"true"}]`<br>→ `true` |

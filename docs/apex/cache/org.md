@@ -13,7 +13,7 @@ TIA 63.1.0 offers **9 of 26** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`contains(List<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-org.html#containskeys) | `List<Boolean>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`contains(Set<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-org.html#containssetofkeys) | `Map<String, Boolean>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -50,7 +50,7 @@ TIA 63.1.0 offers **9 of 26** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `keyIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `keyIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `contains(String key)`
 
@@ -61,6 +61,7 @@ Whether the org cache holds a value for a key.
 | **Flow** | `I1__CacheOrgContains6c8df` in the category *I1 Cache Org* |
 | **REST** | `POST /services/apexrest/I1/Cache/OrgContains6c8df/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheOrgContains6c8df.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheOrgContains6c8df` |
 | **Inputs** | `key` String |
 | **Outputs** | `result` Boolean |
 
@@ -73,6 +74,7 @@ Average size in bytes of the values read from the org cache.
 | **Flow** | `I1__CacheOrgGetAvgGetSize2d99a` in the category *I1 Cache Org* |
 | **REST** | `POST /services/apexrest/I1/Cache/OrgGetAvgGetSize2d99a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheOrgGetAvgGetSize2d99a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheOrgGetAvgGetSize2d99a` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -85,6 +87,7 @@ Average time in nanoseconds to read a value from the org cache.
 | **Flow** | `I1__CacheOrgGetAvgGetTimeaded3` in the category *I1 Cache Org* |
 | **REST** | `POST /services/apexrest/I1/Cache/OrgGetAvgGetTimeaded3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheOrgGetAvgGetTimeaded3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheOrgGetAvgGetTimeaded3` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -97,6 +100,7 @@ Used part of the org cache in percent.
 | **Flow** | `I1__CacheOrgGetCapacitydc4c6` in the category *I1 Cache Org* |
 | **REST** | `POST /services/apexrest/I1/Cache/OrgGetCapacitydc4c6/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheOrgGetCapacitydc4c6.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheOrgGetCapacitydc4c6` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Double |
 
@@ -109,6 +113,7 @@ Size in bytes of the largest value read from the org cache.
 | **Flow** | `I1__CacheOrgGetMaxGetSize03666` in the category *I1 Cache Org* |
 | **REST** | `POST /services/apexrest/I1/Cache/OrgGetMaxGetSize03666/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheOrgGetMaxGetSize03666.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheOrgGetMaxGetSize03666` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -121,6 +126,7 @@ Longest time in nanoseconds to read a value from the org cache.
 | **Flow** | `I1__CacheOrgGetMaxGetTime1d4bf` in the category *I1 Cache Org* |
 | **REST** | `POST /services/apexrest/I1/Cache/OrgGetMaxGetTime1d4bf/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheOrgGetMaxGetTime1d4bf.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheOrgGetMaxGetTime1d4bf` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -133,6 +139,7 @@ Share of reads that did not find a value in the org cache.
 | **Flow** | `I1__CacheOrgGetMissRatef61cb` in the category *I1 Cache Org* |
 | **REST** | `POST /services/apexrest/I1/Cache/OrgGetMissRatef61cb/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheOrgGetMissRatef61cb.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheOrgGetMissRatef61cb` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Double |
 
@@ -145,6 +152,7 @@ Number of keys in the org cache.
 | **Flow** | `I1__CacheOrgGetNumKeys06df2` in the category *I1 Cache Org* |
 | **REST** | `POST /services/apexrest/I1/Cache/OrgGetNumKeys06df2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheOrgGetNumKeys06df2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheOrgGetNumKeys06df2` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -157,5 +165,6 @@ Deletes the value of a key from the org cache.
 | **Flow** | `I1__CacheOrgRemove7a39a` in the category *I1 Cache Org* |
 | **REST** | `POST /services/apexrest/I1/Cache/OrgRemove7a39a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheOrgRemove7a39a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheOrgRemove7a39a` |
 | **Inputs** | `key` String |
 | **Outputs** | `result` Boolean |

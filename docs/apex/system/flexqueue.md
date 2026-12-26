@@ -13,7 +13,7 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`moveAfterJob(Id jobToMoveId, Id jobInQueueId)`](#moveafterjobid-jobtomoveid-id-jobinqueueid) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`moveBeforeJob(Id jobToMoveId, Id jobInQueueId)`](#movebeforejobid-jobtomoveid-id-jobinqueueid) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -22,7 +22,7 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `jobToMoveIdIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `jobToMoveIdIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `moveAfterJob(Id jobToMoveId, Id jobInQueueId)`
 
@@ -33,6 +33,7 @@ Moves a waiting batch job behind another one in the flex queue.
 | **Flow** | `I1__SystemFlexQueueMoveAfterJob484f8` in the category *I1 System FlexQueue* |
 | **REST** | `POST /services/apexrest/I1/System/FlexQueueMoveAfterJob484f8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemFlexQueueMoveAfterJob484f8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemFlexQueueMoveAfterJob484f8` |
 | **Inputs** | `jobToMoveId` Id<br>`jobInQueueId` Id |
 | **Outputs** | `result` Boolean |
 
@@ -45,6 +46,7 @@ Moves a waiting batch job in front of another one in the flex queue.
 | **Flow** | `I1__SystemFlexQueueMoveBeforeJob08613` in the category *I1 System FlexQueue* |
 | **REST** | `POST /services/apexrest/I1/System/FlexQueueMoveBeforeJob08613/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemFlexQueueMoveBeforeJob08613.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemFlexQueueMoveBeforeJob08613` |
 | **Inputs** | `jobToMoveId` Id<br>`jobInQueueId` Id |
 | **Outputs** | `result` Boolean |
 
@@ -57,6 +59,7 @@ Moves a waiting batch job to the end of the flex queue.
 | **Flow** | `I1__SystemFlexQueueMoveJobToEnd47dc2` in the category *I1 System FlexQueue* |
 | **REST** | `POST /services/apexrest/I1/System/FlexQueueMoveJobToEnd47dc2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemFlexQueueMoveJobToEnd47dc2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemFlexQueueMoveJobToEnd47dc2` |
 | **Inputs** | `jobId` Id |
 | **Outputs** | `result` Boolean |
 
@@ -69,5 +72,6 @@ Moves a waiting batch job to the front of the flex queue.
 | **Flow** | `I1__SystemFlexQueueMoveJobToFrontdf4a3` in the category *I1 System FlexQueue* |
 | **REST** | `POST /services/apexrest/I1/System/FlexQueueMoveJobToFrontdf4a3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemFlexQueueMoveJobToFrontdf4a3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemFlexQueueMoveJobToFrontdf4a3` |
 | **Inputs** | `jobId` Id |
 | **Outputs** | `result` Boolean |

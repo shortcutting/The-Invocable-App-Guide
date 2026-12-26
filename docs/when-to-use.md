@@ -45,6 +45,7 @@ The community site [UnofficialSF](https://unofficialsf.com/flow-actions/) and th
 - You need several Apex methods in flows and do not want to write, test and deploy Apex.
 - A flow, an integration and a component must calculate in the same way, for example with the same business hours.
 - An AI agent has to calculate with your [business hours, holidays or time zones](ai-agents.md).
+- A transaction needs more than 100 SOQL queries, and the usual solutions do not help. TIA has [its own limit for queries](limits.md).
 
 These are frequent tasks without a built-in alternative:
 
@@ -64,9 +65,10 @@ The filter [Usable in Flow, no built-in alternative](finder.md?show=needed) of t
 
 ## What TIA cannot do
 
-- **Binary data.** Flow has no data type for it. Encryption, hash values and Base64 therefore work only with SOAP.
+- **Binary data.** Flow has no data type for it. Encryption, hash values and Base64 therefore work only with [SOAP](soap.md).
 - **Methods with other Apex types**, for example JSON, HTTP requests, XML or UUID. The [Apex index](apex/index.md) shows what TIA offers.
 - **Flows before the save.** They cannot call any action.
 - **Professional and Group Edition.** Flows cannot call Apex actions there, and the package [cannot be installed](getting-started.md#1-install-the-package).
+- **More CPU time or memory.** Both are [shared by all code of a transaction](limits.md).
 - **Errors for single records.** One wrong value [affects the whole batch](flow.md#errors).
 - **Everyday names.** The actions have the names of the Apex methods, also in the search of Flow Builder.

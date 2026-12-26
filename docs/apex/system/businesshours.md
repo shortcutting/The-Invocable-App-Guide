@@ -13,7 +13,7 @@ TIA 63.1.0 offers **5 of 5** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`add(String businessHoursId, Datetime startDate, Long intervalMilliseconds)`](#addstring-businesshoursid-datetime-startdate-long-intervalmilliseconds)<br>in the platform: `add(Id businessHoursId, Datetime startDate, Long interval)` | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`addGmt(String businessHoursId, Datetime startDate, Long intervalMilliseconds)`](#addgmtstring-businesshoursid-datetime-startdate-long-intervalmilliseconds)<br>in the platform: `addGmt(Id businessHoursId, Datetime startDate, Long interval)` | `Datetime` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -29,7 +29,7 @@ TIA 63.1.0 offers **5 of 5** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `businessHoursIdIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `businessHoursIdIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `add(String businessHoursId, Datetime startDate, Long intervalMilliseconds)`
 
@@ -40,6 +40,7 @@ Adds working time in milliseconds to a date and time, skips closed hours and hol
 | **Flow** | `I1__SystemBusinessHoursAdd920cc` in the category *I1 System BusinessHours* |
 | **REST** | `POST /services/apexrest/I1/System/BusinessHoursAdd920cc/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemBusinessHoursAdd920cc.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemBusinessHoursAdd920cc` |
 | **Inputs** | `businessHoursId` String<br>`startDate` Datetime<br>`intervalMilliseconds` Long |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"businessHoursId":"01m…","startDate":"2026-12-18T15:00:00Z","intervalMilliseconds":14400000}]`<br>→ `"2026-12-21T11:00:00.000Z"` |
@@ -53,6 +54,7 @@ Adds working time in milliseconds to a date and time, skips closed hours and hol
 | **Flow** | `I1__SystemBusinessHoursAddGmt792e0` in the category *I1 System BusinessHours* |
 | **REST** | `POST /services/apexrest/I1/System/BusinessHoursAddGmt792e0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemBusinessHoursAddGmt792e0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemBusinessHoursAddGmt792e0` |
 | **Inputs** | `businessHoursId` String<br>`startDate` Datetime<br>`intervalMilliseconds` Long |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"businessHoursId":"01m…","startDate":"2026-12-18T15:00:00Z","intervalMilliseconds":14400000}]`<br>→ `"2026-12-21T11:00:00.000Z"` |
@@ -66,6 +68,7 @@ Working time in milliseconds between two dates, without closed hours and holiday
 | **Flow** | `I1__SystemBusinessHoursDiff3a7da` in the category *I1 System BusinessHours* |
 | **REST** | `POST /services/apexrest/I1/System/BusinessHoursDiff3a7da/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemBusinessHoursDiff3a7da.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemBusinessHoursDiff3a7da` |
 | **Inputs** | `businessHoursId` String<br>`startDate` Datetime<br>`endDate` Datetime |
 | **Outputs** | `result` Long |
 | **Example** | `[{"businessHoursId":"01m…","startDate":"2026-12-18T15:00:00Z","endDate":"2026-12-21T09:00:00Z"}]`<br>→ `7200000` |
@@ -79,6 +82,7 @@ Whether a date and time is within the business hours: is the team available now?
 | **Flow** | `I1__SystemBusinessHoursIsWithinaee5c` in the category *I1 System BusinessHours* |
 | **REST** | `POST /services/apexrest/I1/System/BusinessHoursIsWithinaee5c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemBusinessHoursIsWithinaee5c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemBusinessHoursIsWithinaee5c` |
 | **Inputs** | `businessHoursId` String<br>`targetDate` Datetime |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"businessHoursId":"01m…","targetDate":"2026-12-19T10:00:00Z"}]`<br>→ `false` |
@@ -92,6 +96,7 @@ Next date and time when the business hours are open: next business day.
 | **Flow** | `I1__SystemBusinessHoursNextStartDate6407f` in the category *I1 System BusinessHours* |
 | **REST** | `POST /services/apexrest/I1/System/BusinessHoursNextStartDate6407f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemBusinessHoursNextStartDate6407f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemBusinessHoursNextStartDate6407f` |
 | **Inputs** | `businessHoursId` String<br>`targetDate` Datetime |
 | **Outputs** | `result` Datetime |
 | **Example** | `[{"businessHoursId":"01m…","targetDate":"2026-12-19T10:00:00Z"}]`<br>→ `"2026-12-21T08:00:00.000Z"` |

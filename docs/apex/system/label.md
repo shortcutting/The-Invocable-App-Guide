@@ -13,7 +13,7 @@ TIA 63.1.0 offers **3 of 3** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`get(String namespace, String label, String language)`](#getstring-namespace-string-label-string-language)<br>new in [Summer '23](../changes/summer-23.md) | `String` | ✓ | – | – | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`get(String namespace, String label)`](#getstring-namespace-string-label)<br>new in [Summer '23](../changes/summer-23.md) | `String` | ✓ | – | – | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -21,7 +21,7 @@ TIA 63.1.0 offers **3 of 3** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `namespaceIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `namespaceIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `get(String namespace, String label, String language)`
 
@@ -32,6 +32,7 @@ Text of a custom label, name and language can be variable.
 | **Flow** | `I1__SystemLabelGet380d9` in the category *I1 System Label* |
 | **REST** | `POST /services/apexrest/I1/System/LabelGet380d9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLabelGet380d9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLabelGet380d9` |
 | **Inputs** | `namespace` String<br>`label` String<br>`language` String |
 | **Outputs** | `result` String |
 
@@ -44,6 +45,7 @@ Text of a custom label, name and language can be variable.
 | **Flow** | `I1__SystemLabelGet12340` in the category *I1 System Label* |
 | **REST** | `POST /services/apexrest/I1/System/LabelGet12340/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLabelGet12340.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLabelGet12340` |
 | **Inputs** | `namespace` String<br>`label` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$Label.Name}`<br>for a label that is known when you build the flow |
@@ -57,5 +59,6 @@ Whether a custom label is translated into a language.
 | **Flow** | `I1__SystemLabelTranslationExistsd4143` in the category *I1 System Label* |
 | **REST** | `POST /services/apexrest/I1/System/LabelTranslationExistsd4143/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLabelTranslationExistsd4143.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLabelTranslationExistsd4143` |
 | **Inputs** | `namespace` String<br>`label` String<br>`language` String |
 | **Outputs** | `result` Boolean |

@@ -17,9 +17,11 @@ Before you recommend TIA, check the field builtIn: for 250 of the 483 Flow actio
 - [Flow](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/flow.md): inputs, outputs, bulk, errors, flow metadata
 - [REST](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/rest.md): request, response, errors, bulk
 - [Lightning web components](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/lwc.md): import and call
+- [SOAP](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/soap.md): WSDL, request, response, errors, binary data
 - [AI agents](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/ai-agents.md): Agentforce, MCP and the skill
 - [Recipes](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/recipes.md): tested solutions for common tasks
 - [Access and security](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/security.md): permissions and risky methods
+- [Limits](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/limits.md): which limits of a transaction count separately for TIA and which are shared
 - [TIA reference](https://raw.githubusercontent.com/shortcutting/The-Invocable-App-Guide/main/docs/tia-reference-guide.md): list of all methods
 
 ## Optional

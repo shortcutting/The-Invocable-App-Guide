@@ -13,7 +13,7 @@ TIA 63.1.0 offers **11 of 11** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`getContentHostname()`](#getcontenthostname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getExperienceCloudSitesBuilderHostname()`](#getexperiencecloudsitesbuilderhostname)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -35,7 +35,7 @@ TIA 63.1.0 offers **11 of 11** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `getContentHostname()`
 
@@ -46,6 +46,7 @@ Host name for files of the org.
 | **Flow** | `I1__SystemDomainCreatorGetContentHost7be6d` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetContentHost7be6d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetContentHost7be6d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetContentHost7be6d` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -58,6 +59,7 @@ Host name of Experience Builder.
 | **Flow** | `I1__SystemDomainCreatorGetExperienceC7a44c` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetExperienceC7a44c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetExperienceC7a44c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetExperienceC7a44c` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -70,6 +72,7 @@ Host name of the Experience Cloud sites of the org.
 | **Flow** | `I1__SystemDomainCreatorGetExperienceC3ee19` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetExperienceC3ee19/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetExperienceC3ee19.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetExperienceC3ee19` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -82,6 +85,7 @@ Host name of the live preview of Experience Cloud sites.
 | **Flow** | `I1__SystemDomainCreatorGetExperienceCe7bcd` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetExperienceCe7bcd/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetExperienceCe7bcd.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetExperienceCe7bcd` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -94,6 +98,7 @@ Host name of the preview of Experience Cloud sites.
 | **Flow** | `I1__SystemDomainCreatorGetExperienceCe15e8` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetExperienceCe15e8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetExperienceCe15e8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetExperienceCe15e8` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -106,6 +111,7 @@ Host name of Lightning container components of a package.
 | **Flow** | `I1__SystemDomainCreatorGetLightningCobe065` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetLightningCobe065/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetLightningCobe065.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetLightningCobe065` |
 | **Inputs** | `packageName` String |
 | **Outputs** | `result` String |
 
@@ -118,6 +124,7 @@ Host name of Lightning Experience: for links to records.
 | **Flow** | `I1__SystemDomainCreatorGetLightningHo6c364` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetLightningHo6c364/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetLightningHo6c364.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetLightningHo6c364` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `SUBSTITUTE(MID({!$Api.Partner_Server_URL_680}, 9, FIND("/services", {!$Api.Partner_Server_URL_680}) - 9), ".my.salesforce.com", ".lightning.force.com")` |
@@ -131,6 +138,7 @@ My Domain host name of the org: for login and API calls.
 | **Flow** | `I1__SystemDomainCreatorGetOrgMyDomaind52e8` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetOrgMyDomaind52e8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetOrgMyDomaind52e8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetOrgMyDomaind52e8` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `MID({!$Api.Partner_Server_URL_680}, 9, FIND("/services", {!$Api.Partner_Server_URL_680}) - 9)` |
@@ -144,6 +152,7 @@ Host name of the Salesforce Sites of the org.
 | **Flow** | `I1__SystemDomainCreatorGetSalesforceS24e89` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetSalesforceS24e89/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetSalesforceS24e89.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetSalesforceS24e89` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -156,6 +165,7 @@ Host name of the Setup pages.
 | **Flow** | `I1__SystemDomainCreatorGetSetupHostna0eec2` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetSetupHostna0eec2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetSetupHostna0eec2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetSetupHostna0eec2` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -168,5 +178,6 @@ Host name of the Visualforce pages of a package or of the org.
 | **Flow** | `I1__SystemDomainCreatorGetVisualforce1b76b` in the category *I1 System DomainCreator* |
 | **REST** | `POST /services/apexrest/I1/System/DomainCreatorGetVisualforce1b76b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDomainCreatorGetVisualforce1b76b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDomainCreatorGetVisualforce1b76b` |
 | **Inputs** | `packageName` String |
 | **Outputs** | `result` String |

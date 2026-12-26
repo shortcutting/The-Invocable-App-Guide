@@ -13,7 +13,7 @@ TIA 63.1.0 offers **2 of 24** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`isLocked(Id id)`](#islockedid-id) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`isLocked(List<Id> ids)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-approval.html#islockedids) | `Map<Id,Boolean>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -42,7 +42,7 @@ TIA 63.1.0 offers **2 of 24** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `idIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `idIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `isLocked(Id id)`
 
@@ -53,6 +53,7 @@ Whether a record is locked, for example by an approval process.
 | **Flow** | `I1__SystemApprovalIsLocked6d7f6` in the category *I1 System Approval* |
 | **REST** | `POST /services/apexrest/I1/System/ApprovalIsLocked6d7f6/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemApprovalIsLocked6d7f6.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemApprovalIsLocked6d7f6` |
 | **Inputs** | `id` Id |
 | **Outputs** | `result` Boolean |
 
@@ -65,5 +66,6 @@ Whether a record is locked, for example by an approval process.
 | **Flow** | `I1__SystemApprovalIsLocked35c0f` in the category *I1 System Approval* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemApprovalIsLocked35c0f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemApprovalIsLocked35c0f` |
 | **Inputs** | `varsobject` SObject |
 | **Outputs** | `result` Boolean |

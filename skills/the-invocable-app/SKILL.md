@@ -55,7 +55,10 @@ TIA makes about 500 standard Apex methods available as Flow actions, REST resour
 - A wrong name of a time zone causes no error, the result is then in GMT. Use names with region and city, such as `America/New_York`. `EST` has no daylight saving time.
 - Do not call an action in a loop. Flow already sends all records of a transaction in one call. For REST and components, send one list with all values.
 - Actions work in flows that run after the save, not before the save.
-- Never pass text from users, websites or agents to `System.Database.query`. It runs any SOQL and does not check object and field permissions. Prefer the element Get Records.
+- Never pass text from users, websites or agents to `System.Database.query` or `countQuery`. They run any SOQL and do not check object and field permissions. Prefer the element Get Records.
+- Both query actions use the SOQL limit of TIA, which is separate from the limit of the org: 100 more queries per transaction. They run one query for each record, so they fail in a record-triggered flow for more than 100 records. Suggest them only if moving Get Records out of loops and the asynchronous path are not enough. CPU time and heap size are shared.
+- The actions of `System.Limits` return the values of TIA, not those of the flow. Only CPU time and heap size are the ones of the transaction.
+- Methods with binary data work only with SOAP: operation `callSOAP` at `/services/Soap/class/I1/<class without I1.>`, values as Base64.
 - Ask before you use methods that change something, such as `System.System.process`, `System.System.purgeOldAsyncJobs`, `System.Site.createExternalUser`, `System.FlexQueue.moveJobToFront` or `Auth.AuthToken.revokeAccess`.
 - Users who call TIA with REST or a component need access to the Apex class. Users who run a flow do not in most orgs. Some older orgs still check it.
 - Names of days and months and AM/PM in `System.Datetime.format` are always English.

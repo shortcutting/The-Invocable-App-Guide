@@ -13,7 +13,7 @@ TIA 63.1.0 offers **2 of 31** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`contains(Set<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-partition.html#containssetofkeys) | `Map<String, Boolean>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`contains(String key)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-partition.html#containskey) | `Boolean` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -55,7 +55,7 @@ TIA 63.1.0 offers **2 of 31** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `namespaceIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `namespaceIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `createFullyQualifiedKey(String namespace, String partition, String key)`
 
@@ -66,6 +66,7 @@ Builds the full name of a cache key: namespace, partition and key.
 | **Flow** | `I1__CachePartitionCreateFullyQua7f63b` in the category *I1 Cache Partition* |
 | **REST** | `POST /services/apexrest/I1/Cache/PartitionCreateFullyQua7f63b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CachePartitionCreateFullyQua7f63b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CachePartitionCreateFullyQua7f63b` |
 | **Inputs** | `namespace` String<br>`partition` String<br>`key` String |
 | **Outputs** | `result` String |
 | **Example** | `[{"namespace":"local","partition":"Settings","key":"country"}]`<br>→ `"local.Settings.country"` |
@@ -79,6 +80,7 @@ Builds the full name of a cache partition: namespace and partition.
 | **Flow** | `I1__CachePartitionCreateFullyQuaad903` in the category *I1 Cache Partition* |
 | **REST** | `POST /services/apexrest/I1/Cache/PartitionCreateFullyQuaad903/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CachePartitionCreateFullyQuaad903.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CachePartitionCreateFullyQuaad903` |
 | **Inputs** | `namespace` String<br>`partition` String |
 | **Outputs** | `result` String |
 | **Example** | `[{"namespace":"local","partition":"Settings"}]`<br>→ `"local.Settings"` |

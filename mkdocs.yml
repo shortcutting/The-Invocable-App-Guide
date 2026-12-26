@@ -26,8 +26,10 @@ nav:
           - Flow: flow.md
           - REST: rest.md
           - Lightning web components: lwc.md
+          - SOAP: soap.md
           - AI agents: ai-agents.md
           - Access and security: security.md
+          - Limits: limits.md
     - Recipes: recipes.md
     - Method finder: finder.md
     - Reference:

@@ -13,7 +13,7 @@ TIA 63.1.0 offers **2 of 169** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | `convertLead(Database.LeadConvert leadConvert)` | `Database.LeadConvertResult` | – | ✓ | ✓ | – | – | – | – | – | – |
 | [`convertLead(Database.LeadConvert leadToConvert, Boolean allOrNone, System.AccessLevel accessLevel)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-database.html#convertleadleadtoconvert-allornone-accesslevel)<br>new in [Summer '22](../changes/summer-22.md) | `Database.LeadConvertResult` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -187,7 +187,7 @@ TIA 63.1.0 offers **2 of 169** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `queryIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `queryIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `countQuery(String query)`
 
@@ -198,6 +198,7 @@ Number of records that a SOQL query with COUNT() finds, the query is built as te
 | **Flow** | `I1__SystemDatabaseCountQuery67afa` in the category *I1 System Database* |
 | **REST** | `POST /services/apexrest/I1/System/DatabaseCountQuery67afa/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatabaseCountQuery67afa.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatabaseCountQuery67afa` |
 | **Inputs** | `query` String |
 | **Outputs** | `result` Integer |
 | **Example** | `[{"query":"SELECT COUNT() FROM Organization"}]`<br>→ `1` |
@@ -212,6 +213,7 @@ Records of a SOQL query that is built as text at run time: object, fields and fi
 | **Flow** | `I1__SystemDatabaseQuerya70f3` in the category *I1 System Database* |
 | **REST** | `POST /services/apexrest/I1/System/DatabaseQuerya70f3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDatabaseQuerya70f3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDatabaseQuerya70f3` |
 | **Inputs** | `queryString` String |
 | **Outputs** | `result` List&lt;SObject> |
 | **Example** | `[{"queryString":"SELECT Name FROM Profile WHERE Name = 'System Administrator' LIMIT 1"}]`<br>→ `[{"Name":"System Administrator"}]` |

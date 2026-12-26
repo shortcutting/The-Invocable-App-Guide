@@ -13,7 +13,7 @@ TIA 63.1.0 offers **1 of 27** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`end()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-pattern-and-matcher-matcher-methods.html#end) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`end(Integer groupIndex)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-pattern-and-matcher-matcher-methods.html#endgroupindex) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -45,7 +45,7 @@ TIA 63.1.0 offers **1 of 27** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `inputStringIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `inputStringIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `quoteReplacement(String inputString)`
 
@@ -56,6 +56,7 @@ Escapes $ and \ in the replacement text of a regular expression.
 | **Flow** | `I1__SystemMatcherQuoteReplacement24cf9` in the category *I1 System Matcher* |
 | **REST** | `POST /services/apexrest/I1/System/MatcherQuoteReplacement24cf9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMatcherQuoteReplacement24cf9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMatcherQuoteReplacement24cf9` |
 | **Inputs** | `inputString` String |
 | **Outputs** | `result` String |
 | **Example** | `[{"inputString":"$5.00"}]`<br>→ `"\\$5.00"` |

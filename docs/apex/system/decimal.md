@@ -13,7 +13,7 @@ TIA 63.1.0 offers **16 of 24** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`abs()`](#abs) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `addError(Exception param1, Boolean param2)` | `void` | – | ✓ | – | – | – | – | – | – | – |
@@ -42,7 +42,7 @@ TIA 63.1.0 offers **16 of 24** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `abs()`
 
@@ -53,6 +53,7 @@ Number without its sign.
 | **Flow** | `I1__SystemDecimalAbs4c233` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalAbs4c233/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalAbs4c233.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalAbs4c233` |
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` Decimal<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":-7.25}]`<br>→ `7.25` |
@@ -67,6 +68,7 @@ Divides two numbers and rounds the result to a number of decimal places.
 | **Flow** | `I1__SystemDecimalDivide0b12d` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalDivide0b12d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalDivide0b12d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalDivide0b12d` |
 | **Inputs** | `variableToApplyMethodOn` Decimal<br>`divisor` Decimal<br>`scale` Integer |
 | **Outputs** | `result` Decimal<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":100,"divisor":3,"scale":2}]`<br>→ `33.33` |
@@ -81,6 +83,7 @@ Converts the number to a Double.
 | **Flow** | `I1__SystemDecimalDoubleValue5cf0d` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalDoubleValue5cf0d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalDoubleValue5cf0d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalDoubleValue5cf0d` |
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` Double<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":7.25}]`<br>→ `7.25` |
@@ -95,6 +98,7 @@ Number as text in the format of the user's locale: thousands separator and decim
 | **Flow** | `I1__SystemDecimalFormat2d6af` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalFormat2d6af/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalFormat2d6af.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalFormat2d6af` |
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":1234567.891}]`<br>→ `"1,234,567.891"` |
@@ -109,6 +113,7 @@ Whole number, the decimal places are cut off.
 | **Flow** | `I1__SystemDecimalIntValue0603f` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalIntValue0603f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalIntValue0603f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalIntValue0603f` |
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":7.95}]`<br>→ `7` |
@@ -123,6 +128,7 @@ Whole number of type Long, the decimal places are cut off.
 | **Flow** | `I1__SystemDecimalLongValue7579c` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalLongValue7579c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalLongValue7579c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalLongValue7579c` |
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` Long<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":7.95}]`<br>→ `7` |
@@ -137,6 +143,7 @@ Raises the number to a power.
 | **Flow** | `I1__SystemDecimalPow89bfc` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalPow89bfc/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalPow89bfc.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalPow89bfc` |
 | **Inputs** | `variableToApplyMethodOn` Decimal<br>`exponent` Integer |
 | **Outputs** | `result` Decimal<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":1.5,"exponent":2}]`<br>→ `2.25` |
@@ -151,6 +158,7 @@ Number of digits of the number.
 | **Flow** | `I1__SystemDecimalPrecisionaeb30` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalPrecisionaeb30/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalPrecisionaeb30.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalPrecisionaeb30` |
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":123.45}]`<br>→ `5` |
@@ -164,6 +172,7 @@ Rounds to the nearest whole number, 0.5 goes to the even number.
 | **Flow** | `I1__SystemDecimalRound87bb4` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalRound87bb4/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalRound87bb4.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalRound87bb4` |
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` Long<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":2.5}]`<br>→ `2` |
@@ -178,6 +187,7 @@ Number of decimal places of the number.
 | **Flow** | `I1__SystemDecimalScaled8ecb` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalScaled8ecb/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalScaled8ecb.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalScaled8ecb` |
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":123.45}]`<br>→ `2` |
@@ -191,6 +201,7 @@ Rounds to a number of decimal places, 0.5 goes to the even digit.
 | **Flow** | `I1__SystemDecimalSetScale4186d` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalSetScale4186d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalSetScale4186d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalSetScale4186d` |
 | **Inputs** | `variableToApplyMethodOn` Decimal<br>`scale` Integer |
 | **Outputs** | `result` Decimal<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":7.125,"scale":2}]`<br>→ `7.12` |
@@ -205,6 +216,7 @@ Removes zeros at the end of the decimal places.
 | **Flow** | `I1__SystemDecimalStripTrailingZerosd4807` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalStripTrailingZerosd4807/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalStripTrailingZerosd4807.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalStripTrailingZerosd4807` |
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` Decimal<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":7.5}]`<br>→ `7.5` |
@@ -218,6 +230,7 @@ Number as text without exponent.
 | **Flow** | `I1__SystemDecimalToPlainStringc4603` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalToPlainStringc4603/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalToPlainStringc4603.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalToPlainStringc4603` |
 | **Inputs** | `variableToApplyMethodOn` Decimal |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Decimal |
 | **Example** | `[{"variableToApplyMethodOn":1234567.891}]`<br>→ `"1234567.891"` |
@@ -232,6 +245,7 @@ Converts text or another number to a decimal number.
 | **Flow** | `I1__SystemDecimalValueOf3708d` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalValueOf3708d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalValueOf3708d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalValueOf3708d` |
 | **Inputs** | `doubleToDecimal` Double |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"doubleToDecimal":7.25}]`<br>→ `7.25` |
@@ -246,6 +260,7 @@ Converts text or another number to a decimal number.
 | **Flow** | `I1__SystemDecimalValueOf284bc` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalValueOf284bc/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalValueOf284bc.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalValueOf284bc` |
 | **Inputs** | `longToDecimal` Long |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"longToDecimal":7}]`<br>→ `7` |
@@ -260,6 +275,7 @@ Converts text or another number to a decimal number.
 | **Flow** | `I1__SystemDecimalValueOfd8861` in the category *I1 System Decimal* |
 | **REST** | `POST /services/apexrest/I1/System/DecimalValueOfd8861/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDecimalValueOfd8861.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDecimalValueOfd8861` |
 | **Inputs** | `stringToDecimal` String |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"stringToDecimal":"7.25"}]`<br>→ `7.25` |

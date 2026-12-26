@@ -22,7 +22,7 @@ Skip this step if you use TIA only in flows.
 Users need access to the Apex classes if they
 
 - open a Lightning component that calls TIA,
-- call TIA with REST or SOAP, for example as an integration user.
+- call TIA with [REST](rest.md) or [SOAP](soap.md), for example as an integration user.
 
 Assign them the permission set **The Invocable App: All Apex Class Access**. If they should only use certain methods, create your [own permission set](security.md#allow-only-certain-methods).
 

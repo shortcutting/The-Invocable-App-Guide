@@ -13,7 +13,7 @@ TIA 63.1.0 offers **3 of 26** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`getAllowInternalUserLoginEnabled()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-authconfiguration.html#getallowinternaluserloginenabled) | `Boolean` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getAuthConfig()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-authconfiguration.html#getauthconfig) | `AuthConfig` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -51,7 +51,7 @@ TIA 63.1.0 offers **3 of 26** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `communityUrlIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `communityUrlIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `getAuthProviderSsoDomainUrl(String communityUrl, String startUrl, String developerName)`
 
@@ -62,6 +62,7 @@ Single sign-on URL of an authentication provider for an Experience Cloud site.
 | **Flow** | `I1__AuthAuthConfiguratiGetAuthProvider25c25` in the category *I1 Auth AuthConfiguration* |
 | **REST** | `POST /services/apexrest/I1/Auth/AuthConfiguratiGetAuthProvider25c25/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthAuthConfiguratiGetAuthProvider25c25.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthAuthConfiguratiGetAuthProvider25c25` |
 | **Inputs** | `communityUrl` String<br>`startUrl` String<br>`developerName` String |
 | **Outputs** | `result` String |
 
@@ -74,6 +75,7 @@ Login URL for users who log in with a certificate.
 | **Flow** | `I1__AuthAuthConfiguratiGetCertificateL72588` in the category *I1 Auth AuthConfiguration* |
 | **REST** | `POST /services/apexrest/I1/Auth/AuthConfiguratiGetCertificateL72588/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthAuthConfiguratiGetCertificateL72588.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthAuthConfiguratiGetCertificateL72588` |
 | **Inputs** | `domainUrl` String<br>`startUrl` String |
 | **Outputs** | `result` String |
 
@@ -86,5 +88,6 @@ Single sign-on URL of a SAML identity provider for an Experience Cloud site.
 | **Flow** | `I1__AuthAuthConfigurationGetSamlSsoUrlfb854` in the category *I1 Auth AuthConfiguration* |
 | **REST** | `POST /services/apexrest/I1/Auth/AuthConfigurationGetSamlSsoUrlfb854/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthAuthConfigurationGetSamlSsoUrlfb854.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthAuthConfigurationGetSamlSsoUrlfb854` |
 | **Inputs** | `communityUrl` String<br>`startUrl` String<br>`samlId` String |
 | **Outputs** | `result` String |

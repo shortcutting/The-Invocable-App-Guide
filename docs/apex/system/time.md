@@ -13,7 +13,7 @@ TIA 63.1.0 offers **9 of 9** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`addHours(Integer additionalHours)`](#addhoursinteger-additionalhours) | `Time` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`addMilliseconds(Integer additionalMilliseconds)`](#addmillisecondsinteger-additionalmilliseconds) | `Time` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -27,7 +27,7 @@ TIA 63.1.0 offers **9 of 9** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `addHours(Integer additionalHours)`
 
@@ -38,6 +38,7 @@ Adds hours to a time.
 | **Flow** | `I1__SystemTimeAddHours4e40b` in the category *I1 System Time*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/TimeAddHours4e40b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemTimeAddHours4e40b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemTimeAddHours4e40b` |
 | **Inputs** | `variableToApplyMethodOn` Time<br>`additionalHours` Integer |
 | **Outputs** | `result` Time<br>`variableMethodAppliedOn` Time |
 | **Example** | `[{"variableToApplyMethodOn":"10:30:00.000Z","additionalHours":5}]`<br>→ `"15:30:00.000Z"` |
@@ -52,6 +53,7 @@ Adds milliseconds to a time.
 | **Flow** | `I1__SystemTimeAddMilliseconds131b0` in the category *I1 System Time*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/TimeAddMilliseconds131b0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemTimeAddMilliseconds131b0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemTimeAddMilliseconds131b0` |
 | **Inputs** | `variableToApplyMethodOn` Time<br>`additionalMilliseconds` Integer |
 | **Outputs** | `result` Time<br>`variableMethodAppliedOn` Time |
 | **Example** | `[{"variableToApplyMethodOn":"10:30:00.000Z","additionalMilliseconds":250}]`<br>→ `"10:30:00.250Z"` |
@@ -66,6 +68,7 @@ Adds minutes to a time.
 | **Flow** | `I1__SystemTimeAddMinutes8db87` in the category *I1 System Time*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/TimeAddMinutes8db87/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemTimeAddMinutes8db87.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemTimeAddMinutes8db87` |
 | **Inputs** | `variableToApplyMethodOn` Time<br>`additionalMinutes` Integer |
 | **Outputs** | `result` Time<br>`variableMethodAppliedOn` Time |
 | **Example** | `[{"variableToApplyMethodOn":"10:30:00.000Z","additionalMinutes":45}]`<br>→ `"11:15:00.000Z"` |
@@ -80,6 +83,7 @@ Adds seconds to a time.
 | **Flow** | `I1__SystemTimeAddSeconds29ac8` in the category *I1 System Time*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/TimeAddSeconds29ac8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemTimeAddSeconds29ac8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemTimeAddSeconds29ac8` |
 | **Inputs** | `variableToApplyMethodOn` Time<br>`additionalSeconds` Integer |
 | **Outputs** | `result` Time<br>`variableMethodAppliedOn` Time |
 | **Example** | `[{"variableToApplyMethodOn":"10:30:00.000Z","additionalSeconds":90}]`<br>→ `"10:31:30.000Z"` |
@@ -94,6 +98,7 @@ Hour of a time.
 | **Flow** | `I1__SystemTimeHour4768f` in the category *I1 System Time*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/TimeHour4768f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemTimeHour4768f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemTimeHour4768f` |
 | **Inputs** | `variableToApplyMethodOn` Time |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Time |
 | **Example** | `[{"variableToApplyMethodOn":"10:30:15.250Z"}]`<br>→ `10` |
@@ -108,6 +113,7 @@ Milliseconds of a time.
 | **Flow** | `I1__SystemTimeMillisecond35888` in the category *I1 System Time*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/TimeMillisecond35888/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemTimeMillisecond35888.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemTimeMillisecond35888` |
 | **Inputs** | `variableToApplyMethodOn` Time |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Time |
 | **Example** | `[{"variableToApplyMethodOn":"10:30:15.250Z"}]`<br>→ `250` |
@@ -122,6 +128,7 @@ Minute of a time.
 | **Flow** | `I1__SystemTimeMinute7f2a9` in the category *I1 System Time*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/TimeMinute7f2a9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemTimeMinute7f2a9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemTimeMinute7f2a9` |
 | **Inputs** | `variableToApplyMethodOn` Time |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Time |
 | **Example** | `[{"variableToApplyMethodOn":"10:30:15.250Z"}]`<br>→ `30` |
@@ -136,6 +143,7 @@ Creates a time from its parts.
 | **Flow** | `I1__SystemTimeNewInstance966e0` in the category *I1 System Time*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/TimeNewInstance966e0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemTimeNewInstance966e0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemTimeNewInstance966e0` |
 | **Inputs** | `hour` Integer<br>`minutes` Integer<br>`seconds` Integer<br>`milliseconds` Integer |
 | **Outputs** | `result` Time |
 | **Example** | `[{"hour":10,"minutes":30,"seconds":0,"milliseconds":0}]`<br>→ `"10:30:00.000Z"` |
@@ -150,6 +158,7 @@ Second of a time.
 | **Flow** | `I1__SystemTimeSecond74254` in the category *I1 System Time*<br>The label still says that the method is not usable in Flow. That is out of date, Flow supports the data type Time since Summer '25 |
 | **REST** | `POST /services/apexrest/I1/System/TimeSecond74254/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemTimeSecond74254.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemTimeSecond74254` |
 | **Inputs** | `variableToApplyMethodOn` Time |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Time |
 | **Example** | `[{"variableToApplyMethodOn":"10:30:15.250Z"}]`<br>→ `15` |

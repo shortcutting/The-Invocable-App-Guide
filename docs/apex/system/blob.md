@@ -13,7 +13,7 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`size()`](#size) | `Integer` | ✓ | ✓ | ✓ | – | – | – | – | ✓ | – |
 | [`toPdf(String stringToConvert)`](#topdfstring-stringtoconvert) | `Blob` | ✓ | ✓ | ✓ | – | – | – | – | ✓ | – |
@@ -22,7 +22,7 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `size()`
 
@@ -33,6 +33,7 @@ Number of bytes in binary data.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemBlobSizecea81` |
 | **Inputs** | `variableToApplyMethodOn` Blob |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Blob |
 
@@ -45,6 +46,7 @@ Creates a PDF file from text.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemBlobToPdfc6cba` |
 | **Inputs** | `stringToConvert` String |
 | **Outputs** | `result` Blob |
 
@@ -57,6 +59,7 @@ Converts binary data to text.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemBlobToString301eb` |
 | **Inputs** | `variableToApplyMethodOn` Blob |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Blob |
 
@@ -69,5 +72,6 @@ Converts text to binary data.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemBlobValueOf978ad` |
 | **Inputs** | `stringToBlob` String |
 | **Outputs** | `result` Blob |

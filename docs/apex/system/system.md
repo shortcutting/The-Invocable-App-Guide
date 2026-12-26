@@ -13,7 +13,7 @@ TIA 63.1.0 offers **12 of 51** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`abortJob(String jobId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#abortjobjobid) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`assert(Boolean condition, Object msg)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html#assertcondition-msg) | `void` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -75,7 +75,7 @@ TIA 63.1.0 offers **12 of 51** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `currentTimeMillis()`
 
@@ -86,6 +86,7 @@ Current time in milliseconds since January 1, 1970: Unix timestamp.
 | **Flow** | `I1__SystemSystemCurrentTimeMillis56556` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemCurrentTimeMillis56556/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemCurrentTimeMillis56556.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemCurrentTimeMillis56556` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 | **Built-in** | `UNIXTIMESTAMP(NOW()) * 1000`<br>without milliseconds |
@@ -99,6 +100,7 @@ Whether the code runs in a batch job.
 | **Flow** | `I1__SystemSystemIsBatcha1d15` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemIsBatcha1d15/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemIsBatcha1d15.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemIsBatcha1d15` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 
@@ -111,6 +113,7 @@ Whether the code runs in the callback of a Salesforce Function.
 | **Flow** | `I1__SystemSystemIsFunctionCallbackab80c` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemIsFunctionCallbackab80c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemIsFunctionCallbackab80c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemIsFunctionCallbackab80c` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 
@@ -123,6 +126,7 @@ Whether the code runs in a future method.
 | **Flow** | `I1__SystemSystemIsFutured59aa` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemIsFutured59aa/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemIsFutured59aa.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemIsFutured59aa` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 
@@ -135,6 +139,7 @@ Whether the code runs in a queueable job.
 | **Flow** | `I1__SystemSystemIsQueueable5406a` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemIsQueueable5406a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemIsQueueable5406a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemIsQueueable5406a` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 
@@ -147,6 +152,7 @@ Reserved for future use.
 | **Flow** | `I1__SystemSystemIsRunningElast03349` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemIsRunningElast03349/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemIsRunningElast03349.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemIsRunningElast03349` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 
@@ -159,6 +165,7 @@ Whether the code runs in a scheduled job.
 | **Flow** | `I1__SystemSystemIsScheduledcaae0` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemIsScheduledcaae0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemIsScheduledcaae0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemIsScheduledcaae0` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 
@@ -171,6 +178,7 @@ Current date and time.
 | **Flow** | `I1__SystemSystemNow14d31` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemNow14d31/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemNow14d31.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemNow14d31` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Datetime |
 | **Built-in** | `NOW()` |
@@ -184,6 +192,7 @@ Approves, rejects or recalls several approval requests at once.
 | **Flow** | `I1__SystemSystemProcess493c6` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemProcess493c6/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemProcess493c6.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemProcess493c6` |
 | **Inputs** | `workItemIds` List&lt;Id><br>`action` String<br>`comments` String<br>`nextApprover` String |
 | **Outputs** | `result` List&lt;Id> |
 
@@ -196,6 +205,7 @@ Deletes finished asynchronous jobs that are older than a date.
 | **Flow** | `I1__SystemSystemPurgeOldAsyncJobse2420` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemPurgeOldAsyncJobse2420/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemPurgeOldAsyncJobse2420.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemPurgeOldAsyncJobse2420` |
 | **Inputs** | `dt` Date |
 | **Outputs** | `result` Integer |
 
@@ -208,6 +218,7 @@ Submits several records for approval at once.
 | **Flow** | `I1__SystemSystemSubmit4573e` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemSubmit4573e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemSubmit4573e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemSubmit4573e` |
 | **Inputs** | `workItemIds` List&lt;ID><br>`comments` String<br>`nextApprover` String |
 | **Outputs** | `result` List&lt;ID> |
 | **Built-in** | Submit for Approval action |
@@ -221,6 +232,7 @@ Current date in the time zone of the user.
 | **Flow** | `I1__SystemSystemToday5d69f` in the category *I1 System System* |
 | **REST** | `POST /services/apexrest/I1/System/SystemToday5d69f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSystemToday5d69f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSystemToday5d69f` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Date |
 | **Built-in** | `TODAY()` |

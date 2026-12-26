@@ -13,7 +13,7 @@ TIA 63.1.0 offers **2 of 8** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`addError(Exception exceptionError, Boolean escape)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-id.html#adderrorexceptionerror-escape) | `Void` | ✓ | ✓ | – | – | – | – | – | – | – |
 | [`addError(Exception exceptionError)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-id.html#adderrorexceptionerror) | `Void` | ✓ | ✓ | – | – | – | – | – | – | – |
@@ -26,7 +26,7 @@ TIA 63.1.0 offers **2 of 8** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `strIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `strIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `valueOf(String str, Boolean restoreCasing)`
 
@@ -37,6 +37,7 @@ Converts text to a record ID and fails if it is not a valid ID.
 | **Flow** | `I1__SystemIdValueOf6700d` in the category *I1 System Id* |
 | **REST** | `POST /services/apexrest/I1/System/IdValueOf6700d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemIdValueOf6700d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemIdValueOf6700d` |
 | **Inputs** | `str` String<br>`restoreCasing` Boolean |
 | **Outputs** | `result` Id |
 | **Example** | `[{"str":"001000000000001aaa","restoreCasing":true}]`<br>→ `"001000000000001AAA"` |
@@ -50,6 +51,7 @@ Converts text to a record ID and fails if it is not a valid ID.
 | **Flow** | `I1__SystemIdValueOfe2401` in the category *I1 System Id* |
 | **REST** | `POST /services/apexrest/I1/System/IdValueOfe2401/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemIdValueOfe2401.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemIdValueOfe2401` |
 | **Inputs** | `toID` String |
 | **Outputs** | `result` Id |
 | **Example** | `[{"toID":"001000000000001"}]`<br>→ `"001000000000001AAA"` |

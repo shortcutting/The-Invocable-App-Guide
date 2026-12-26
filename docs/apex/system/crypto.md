@@ -13,7 +13,7 @@ TIA 63.1.0 offers **13 of 26** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`decrypt(String algorithm, String enc, Blob privateKey, Blob ephemeralPublicKey, Blob encryptedKey, Blob iv, Blob ciphertext, Blob tag, Blob aad)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-restful-crypto.html#decryptalgorithm-enc-privatekey-ephemeralpublickey-encryptedkey-iv-ciphertext-tag-aad)<br>new in [Winter '27](../changes/winter-27.md) | `Blob` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`decrypt(String algorithmName, Blob secretKey, Blob initializationVector, Blob cipherText)`](#decryptstring-algorithmname-blob-privatekey-blob-initializationvector-blob-ciphertext) | `Blob` | ✓ | ✓ | ✓ | – | – | – | – | ✓ | – |
@@ -50,7 +50,7 @@ TIA 63.1.0 offers **13 of 26** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `algorithmNameIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `algorithmNameIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `decrypt(String algorithmName, Blob privateKey, Blob initializationVector, Blob cipherText)`
 
@@ -61,6 +61,7 @@ Decrypts data with an AES key and an initialization vector.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoDecryptbb156` |
 | **Inputs** | `algorithmName` String<br>`privateKey` Blob<br>`initializationVector` Blob<br>`cipherText` Blob |
 | **Outputs** | `result` Blob |
 
@@ -73,6 +74,7 @@ Decrypts data with an AES key, the initialization vector is part of the data.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoDecryptWithManagedIVaf994` |
 | **Inputs** | `algorithmName` String<br>`privateKey` Blob<br>`IVAndCipherText` Blob |
 | **Outputs** | `result` Blob |
 
@@ -85,6 +87,7 @@ Encrypts data with an AES key and an initialization vector.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoEncrypt27e90` |
 | **Inputs** | `algorithmName` String<br>`privateKey` Blob<br>`initializationVector` Blob<br>`clearText` Blob |
 | **Outputs** | `result` Blob |
 
@@ -97,6 +100,7 @@ Encrypts data with an AES key and adds a random initialization vector to the res
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoEncryptWithManagedIV766b9` |
 | **Inputs** | `algorithmName` String<br>`privateKey` Blob<br>`clearText` Blob |
 | **Outputs** | `result` Blob |
 
@@ -109,6 +113,7 @@ Creates a random AES key with 128, 192 or 256 bits.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoGenerateAesKey3592a` |
 | **Inputs** | `size` Integer |
 | **Outputs** | `result` Blob |
 
@@ -121,6 +126,7 @@ Hash of data, for example SHA-256 or MD5.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoGenerateDigeste7428` |
 | **Inputs** | `algorithmName` String<br>`input` Blob |
 | **Outputs** | `result` Blob |
 
@@ -133,6 +139,7 @@ Signature of data with a shared secret (HMAC), for example for webhooks.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoGenerateMac5cefc` |
 | **Inputs** | `algorithmName` String<br>`input` Blob<br>`privateKey` Blob |
 | **Outputs** | `result` Blob |
 
@@ -145,6 +152,7 @@ Random whole number, positive or negative.
 | **Flow** | `I1__SystemCryptoGetRandomInteger5a7b1` in the category *I1 System Crypto* |
 | **REST** | `POST /services/apexrest/I1/System/CryptoGetRandomInteger5a7b1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemCryptoGetRandomInteger5a7b1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoGetRandomInteger5a7b1` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -157,6 +165,7 @@ Random large whole number, positive or negative.
 | **Flow** | `I1__SystemCryptoGetRandomLongef27e` in the category *I1 System Crypto* |
 | **REST** | `POST /services/apexrest/I1/System/CryptoGetRandomLongef27e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemCryptoGetRandomLongef27e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoGetRandomLongef27e` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -169,6 +178,7 @@ Signs data with a private key.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoSign4a555` |
 | **Inputs** | `algorithmName` String<br>`input` Blob<br>`privateKey` Blob |
 | **Outputs** | `result` Blob |
 
@@ -181,6 +191,7 @@ Signs data with a certificate of the org.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoSignWithCertificate3781b` |
 | **Inputs** | `algorithmName` String<br>`input` Blob<br>`certDevName` String |
 | **Outputs** | `result` Blob |
 
@@ -193,6 +204,7 @@ Checks the digital signature of data.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoVerify7eaf0` |
 | **Inputs** | `algorithmName` String<br>`data` Blob<br>`signature` Blob<br>`publicKey` Blob |
 | **Outputs** | `result` Boolean |
 
@@ -205,5 +217,6 @@ Checks the digital signature of data.
 | **Flow** | not usable, Flow has no data type for binary data (Blob) |
 | **REST** | not available |
 | **LWC, Aura** | not available, binary data cannot be passed to components |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemCryptoVerify5aea9` |
 | **Inputs** | `algorithmName` String<br>`data` Blob<br>`signature` Blob<br>`certDevName` String |
 | **Outputs** | `result` Boolean |

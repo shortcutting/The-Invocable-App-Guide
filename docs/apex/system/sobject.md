@@ -13,7 +13,7 @@ TIA 63.1.0 offers **9 of 44** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`addError(Exception exceptionError, Boolean escape)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject.html#adderrorexceptionerror-escape) | `Void` | ✓ | ✓ | – | – | – | – | – | – | – |
 | [`addError(Exception exceptionError)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-sobject.html#adderrorexceptionerror) | `Void` | ✓ | ✓ | – | – | – | – | – | – | – |
@@ -62,7 +62,7 @@ TIA 63.1.0 offers **9 of 44** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `clone(Boolean preserveId, Boolean isDeepClone, Boolean preserveReadonlyTimestamps, Boolean preserveAutonumber)`
 
@@ -73,6 +73,7 @@ Creates a copy of a record in memory, with or without ID and system dates.
 | **Flow** | `I1__SystemSObjectClone587e7` in the category *I1 System SObject* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSObjectClone587e7.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSObjectClone587e7` |
 | **Inputs** | `variableToApplyMethodOn` SObject<br>`preserveId` Boolean<br>`isDeepClone` Boolean<br>`preserveReadonlyTimestamps` Boolean<br>`preserveAutonumber` Boolean |
 | **Outputs** | `result` SObject<br>`variableMethodAppliedOn` SObject |
 | **Built-in** | Assignment element that copies the record to a second record variable<br>with an empty ID, the copy can be created as a new record |
@@ -86,6 +87,7 @@ ID of the record from which a record was cloned.
 | **Flow** | `I1__SystemSObjectGetCloneSourceIdcdd0a` in the category *I1 System SObject* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSObjectGetCloneSourceIdcdd0a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSObjectGetCloneSourceIdcdd0a` |
 | **Inputs** | `variableToApplyMethodOn` SObject |
 | **Outputs** | `result` Id<br>`variableMethodAppliedOn` SObject |
 
@@ -98,6 +100,7 @@ Name of the quick action that created the record.
 | **Flow** | `I1__SystemSObjectGetQuickActionName4cb02` in the category *I1 System SObject* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSObjectGetQuickActionName4cb02.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSObjectGetQuickActionName4cb02` |
 | **Inputs** | `variableToApplyMethodOn` SObject |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` SObject |
 
@@ -110,6 +113,7 @@ Related parent record of a record.
 | **Flow** | `I1__SystemSObjectGetSObjectdb612` in the category *I1 System SObject* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSObjectGetSObjectdb612.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSObjectGetSObjectdb612` |
 | **Inputs** | `variableToApplyMethodOn` SObject<br>`fieldName` String |
 | **Outputs** | `result` SObject<br>`variableMethodAppliedOn` SObject |
 
@@ -122,6 +126,7 @@ Related child records of a record.
 | **Flow** | `I1__SystemSObjectGetSObjectsce76c` in the category *I1 System SObject* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSObjectGetSObjectsce76c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSObjectGetSObjectsce76c` |
 | **Inputs** | `variableToApplyMethodOn` SObject<br>`fieldName` String |
 | **Outputs** | `result` SObject[]<br>`variableMethodAppliedOn` SObject |
 
@@ -134,6 +139,7 @@ Whether a record has errors.
 | **Flow** | `I1__SystemSObjectHasErrors41830` in the category *I1 System SObject* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSObjectHasErrors41830.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSObjectHasErrors41830` |
 | **Inputs** | `variableToApplyMethodOn` SObject |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` SObject |
 
@@ -146,6 +152,7 @@ Whether a record was cloned from another record.
 | **Flow** | `I1__SystemSObjectIsCloned2fee` in the category *I1 System SObject* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSObjectIsCloned2fee.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSObjectIsCloned2fee` |
 | **Inputs** | `variableToApplyMethodOn` SObject |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` SObject |
 
@@ -158,6 +165,7 @@ Whether a field of a record was queried or has a value.
 | **Flow** | `I1__SystemSObjectIsSetccf62` in the category *I1 System SObject* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSObjectIsSetccf62.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSObjectIsSetccf62` |
 | **Inputs** | `variableToApplyMethodOn` SObject<br>`fieldName` String |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` SObject |
 
@@ -170,5 +178,6 @@ Sets the related parent record of a record.
 | **Flow** | `I1__SystemSObjectPutSObjectcab99` in the category *I1 System SObject* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemSObjectPutSObjectcab99.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemSObjectPutSObjectcab99` |
 | **Inputs** | `variableToApplyMethodOn` SObject<br>`fieldName` String<br>`value` SObject |
 | **Outputs** | `result` SObject<br>`variableMethodAppliedOn` SObject |

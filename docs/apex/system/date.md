@@ -13,7 +13,7 @@ TIA 63.1.0 offers **19 of 20** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`addDays(Integer additionalDays)`](#adddaysinteger-additionaldays) | `Date` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`addMonths(Integer additionalMonths)`](#addmonthsinteger-additionalmonths) | `Date` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -38,7 +38,7 @@ TIA 63.1.0 offers **19 of 20** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `addDays(Integer additionalDays)`
 
@@ -49,6 +49,7 @@ Adds days to a date, a negative number subtracts them.
 | **Flow** | `I1__SystemDateAddDays7231c` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateAddDays7231c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateAddDays7231c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateAddDays7231c` |
 | **Inputs** | `variableToApplyMethodOn` Date<br>`additionalDays` Integer |
 | **Outputs** | `result` Date<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25","additionalDays":10}]`<br>→ `"2027-01-04"` |
@@ -63,6 +64,7 @@ Adds months to a date, a negative number subtracts them.
 | **Flow** | `I1__SystemDateAddMonths2cf6a` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateAddMonths2cf6a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateAddMonths2cf6a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateAddMonths2cf6a` |
 | **Inputs** | `variableToApplyMethodOn` Date<br>`additionalMonths` Integer |
 | **Outputs** | `result` Date<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-31","additionalMonths":2}]`<br>→ `"2027-02-28"` |
@@ -77,6 +79,7 @@ Adds years to a date, a negative number subtracts them.
 | **Flow** | `I1__SystemDateAddYearse56f1` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateAddYearse56f1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateAddYearse56f1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateAddYearse56f1` |
 | **Inputs** | `variableToApplyMethodOn` Date<br>`additionalYears` Integer |
 | **Outputs** | `result` Date<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2024-02-29","additionalYears":1}]`<br>→ `"2025-02-28"` |
@@ -91,6 +94,7 @@ Day of the month of a date, 1 to 31.
 | **Flow** | `I1__SystemDateDaydf9ca` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateDaydf9ca/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateDaydf9ca.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateDaydf9ca` |
 | **Inputs** | `variableToApplyMethodOn` Date |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25"}]`<br>→ `25` |
@@ -105,6 +109,7 @@ Day of the year of a date, 1 to 366.
 | **Flow** | `I1__SystemDateDayOfYear3bff9` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateDayOfYear3bff9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateDayOfYear3bff9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateDayOfYear3bff9` |
 | **Inputs** | `variableToApplyMethodOn` Date |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25"}]`<br>→ `359` |
@@ -119,6 +124,7 @@ Number of days between two dates.
 | **Flow** | `I1__SystemDateDaysBetween976c2` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateDaysBetween976c2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateDaysBetween976c2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateDaysBetween976c2` |
 | **Inputs** | `variableToApplyMethodOn` Date<br>`secondDate` Date |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25","secondDate":"2027-01-10"}]`<br>→ `16` |
@@ -133,6 +139,7 @@ Number of days in a month.
 | **Flow** | `I1__SystemDateDaysInMonth46fa9` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateDaysInMonth46fa9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateDaysInMonth46fa9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateDaysInMonth46fa9` |
 | **Inputs** | `year` Integer<br>`month` Integer |
 | **Outputs** | `result` Integer |
 | **Example** | `[{"year":2028,"month":2}]`<br>→ `29` |
@@ -147,6 +154,7 @@ Date as text in the format of the user's locale.
 | **Flow** | `I1__SystemDateFormat77a75` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateFormat77a75/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateFormat77a75.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateFormat77a75` |
 | **Inputs** | `variableToApplyMethodOn` Date |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25"}]`<br>→ `"12/25/2026"` |
@@ -161,6 +169,7 @@ Whether a year is a leap year.
 | **Flow** | `I1__SystemDateIsLeapYearc6211` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateIsLeapYearc6211/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateIsLeapYearc6211.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateIsLeapYearc6211` |
 | **Inputs** | `year` Integer |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"year":2028}]`<br>→ `true` |
@@ -175,6 +184,7 @@ Whether two dates are the same day.
 | **Flow** | `I1__SystemDateIsSameDay08720` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateIsSameDay08720/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateIsSameDay08720.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateIsSameDay08720` |
 | **Inputs** | `variableToApplyMethodOn` Date<br>`dateToCompare` Date |
 | **Outputs** | `result` Boolean<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25","dateToCompare":"2026-12-26"}]`<br>→ `false` |
@@ -189,6 +199,7 @@ Month of a date, 1 to 12.
 | **Flow** | `I1__SystemDateMonthf0269` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateMonthf0269/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateMonthf0269.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateMonthf0269` |
 | **Inputs** | `variableToApplyMethodOn` Date |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25"}]`<br>→ `12` |
@@ -203,6 +214,7 @@ Number of months between two dates, the days are ignored.
 | **Flow** | `I1__SystemDateMonthsBetweend713b` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateMonthsBetweend713b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateMonthsBetweend713b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateMonthsBetweend713b` |
 | **Inputs** | `variableToApplyMethodOn` Date<br>`secondDate` Date |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-10-31","secondDate":"2026-12-01"}]`<br>→ `2` |
@@ -217,6 +229,7 @@ Creates a date from year, month and day.
 | **Flow** | `I1__SystemDateNewInstance8f36b` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateNewInstance8f36b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateNewInstance8f36b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateNewInstance8f36b` |
 | **Inputs** | `year` Integer<br>`month` Integer<br>`day` Integer |
 | **Outputs** | `result` Date |
 | **Example** | `[{"year":2026,"month":12,"day":25}]`<br>→ `"2026-12-25"` |
@@ -231,6 +244,7 @@ Converts text in the format of the user's locale to a date.
 | **Flow** | `I1__SystemDateParse5202b` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateParse5202b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateParse5202b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateParse5202b` |
 | **Inputs** | `stringDate` String |
 | **Outputs** | `result` Date |
 | **Example** | `[{"stringDate":"12/25/2026"}]`<br>→ `"2026-12-25"` |
@@ -244,6 +258,7 @@ Current date in the time zone of the user.
 | **Flow** | `I1__SystemDateToday71b9e` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateToday71b9e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateToday71b9e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateToday71b9e` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Date |
 | **Built-in** | `TODAY()` |
@@ -257,6 +272,7 @@ First day of the month of a date.
 | **Flow** | `I1__SystemDateToStartOfMonthdfe5e` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateToStartOfMonthdfe5e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateToStartOfMonthdfe5e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateToStartOfMonthdfe5e` |
 | **Inputs** | `variableToApplyMethodOn` Date |
 | **Outputs** | `result` Date<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25"}]`<br>→ `"2026-12-01"` |
@@ -271,6 +287,7 @@ First day of the week of a date, depends on the locale of the user.
 | **Flow** | `I1__SystemDateToStartOfWeek09d62` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateToStartOfWeek09d62/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateToStartOfWeek09d62.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateToStartOfWeek09d62` |
 | **Inputs** | `variableToApplyMethodOn` Date |
 | **Outputs** | `result` Date<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25"}]`<br>→ `"2026-12-20"` |
@@ -285,6 +302,7 @@ Converts text such as 2026-12-31 to a date.
 | **Flow** | `I1__SystemDateValueOf54b12` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateValueOf54b12/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateValueOf54b12.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateValueOf54b12` |
 | **Inputs** | `stringDate` String |
 | **Outputs** | `result` Date |
 | **Example** | `[{"stringDate":"2026-12-25"}]`<br>→ `"2026-12-25"` |
@@ -299,6 +317,7 @@ Year of a date.
 | **Flow** | `I1__SystemDateYeard1355` in the category *I1 System Date* |
 | **REST** | `POST /services/apexrest/I1/System/DateYeard1355/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemDateYeard1355.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemDateYeard1355` |
 | **Inputs** | `variableToApplyMethodOn` Date |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Date |
 | **Example** | `[{"variableToApplyMethodOn":"2026-12-25"}]`<br>→ `2026` |

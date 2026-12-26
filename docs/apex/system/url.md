@@ -13,7 +13,7 @@ TIA 63.1.0 offers **1 of 16** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`getAuthority()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-url.html#getauthority) | `String` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getCurrentRequestUrl()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-url.html#getcurrentrequesturl) | `System.URL` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -44,7 +44,7 @@ TIA 63.1.0 offers **1 of 16** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `entityIdIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `entityIdIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `getFileFieldURL(String entityId, String fieldName)`
 
@@ -55,5 +55,6 @@ Download URL of a file field of a record.
 | **Flow** | `I1__SystemURLGetFileFieldURL4c3f5` in the category *I1 System URL* |
 | **REST** | `POST /services/apexrest/I1/System/URLGetFileFieldURL4c3f5/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemURLGetFileFieldURL4c3f5.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemURLGetFileFieldURL4c3f5` |
 | **Inputs** | `entityId` String<br>`fieldName` String |
 | **Outputs** | `result` String |

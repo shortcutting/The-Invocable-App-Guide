@@ -13,7 +13,7 @@ TIA 63.1.0 offers **3 of 5** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`findSimilar(Idea idea)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-ideas.html#findsimilaridea)<br>in the platform: `findSimilar(SObject idea)` | `ID[]` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getAllRecentReplies(String userId, String communityId)`](#getallrecentrepliesstring-userid-string-communityid) | `List<Id>` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -29,7 +29,7 @@ TIA 63.1.0 offers **3 of 5** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `userIDIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `userIDIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `getAllRecentReplies(String userID, String communityID)`
 
@@ -40,6 +40,7 @@ Ideas with new replies to posts or comments of a user, read and unread.
 | **Flow** | `I1__SystemIdeasGetAllRecentReplies70f02` in the category *I1 System Ideas* |
 | **REST** | `POST /services/apexrest/I1/System/IdeasGetAllRecentReplies70f02/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemIdeasGetAllRecentReplies70f02.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemIdeasGetAllRecentReplies70f02` |
 | **Inputs** | `userID` String<br>`communityID` String |
 | **Outputs** | `result` Id[] |
 
@@ -52,6 +53,7 @@ Ideas with new replies to posts or comments of a user that were read.
 | **Flow** | `I1__SystemIdeasGetReadRecentReplies79474` in the category *I1 System Ideas* |
 | **REST** | `POST /services/apexrest/I1/System/IdeasGetReadRecentReplies79474/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemIdeasGetReadRecentReplies79474.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemIdeasGetReadRecentReplies79474` |
 | **Inputs** | `userID` String<br>`communityID` String |
 | **Outputs** | `result` Id[] |
 
@@ -64,5 +66,6 @@ Ideas with new replies to posts or comments of a user that were not read.
 | **Flow** | `I1__SystemIdeasGetUnreadRecentReplies49098` in the category *I1 System Ideas* |
 | **REST** | `POST /services/apexrest/I1/System/IdeasGetUnreadRecentReplies49098/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemIdeasGetUnreadRecentReplies49098.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemIdeasGetUnreadRecentReplies49098` |
 | **Inputs** | `userID` String<br>`communityID` String |
 | **Outputs** | `result` Id[] |

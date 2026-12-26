@@ -13,7 +13,7 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`getClientApiVersion()`](#getclientapiversion)<br>new in Winter '24 or earlier | `Double` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getCustomParameterField(String fieldName)`](#getcustomparameterfieldstring-fieldname)<br>new in [Spring '24](../changes/spring-24.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -28,7 +28,7 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `getClientApiVersion()`
 
@@ -39,6 +39,7 @@ API version of the client that called the Commerce extension.
 | **Flow** | `I1__CommerceExtensionExtensionGetClien5f711` in the category *I1 CommerceExtension ExtensionInfo* |
 | **REST** | `POST /services/apexrest/I1/CommerceExtension/ExtensionGetClien5f711/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CommerceExtensionExtensionGetClien5f711.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CommerceExtensionExtensionGetClien5f711` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Double |
 
@@ -51,6 +52,7 @@ Value of a custom parameter that was passed to the Commerce extension.
 | **Flow** | `I1__CommerceExtensionExtensionGetCustod197e` in the category *I1 CommerceExtension ExtensionInfo* |
 | **REST** | `POST /services/apexrest/I1/CommerceExtension/ExtensionGetCustod197e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CommerceExtensionExtensionGetCustod197e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CommerceExtensionExtensionGetCustod197e` |
 | **Inputs** | `fieldName` String |
 | **Outputs** | `result` String |
 
@@ -63,6 +65,7 @@ Locale of the shopper in a Commerce extension.
 | **Flow** | `I1__CommerceExtensionExtensionGetLocal11e10` in the category *I1 CommerceExtension ExtensionInfo* |
 | **REST** | `POST /services/apexrest/I1/CommerceExtension/ExtensionGetLocal11e10/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CommerceExtensionExtensionGetLocal11e10.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CommerceExtensionExtensionGetLocal11e10` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -75,5 +78,6 @@ Whether custom parameters were passed to the Commerce extension.
 | **Flow** | `I1__CommerceExtensionExtensionIsCustom9267e` in the category *I1 CommerceExtension ExtensionInfo* |
 | **REST** | `POST /services/apexrest/I1/CommerceExtension/ExtensionIsCustom9267e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CommerceExtensionExtensionIsCustom9267e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CommerceExtensionExtensionIsCustom9267e` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |

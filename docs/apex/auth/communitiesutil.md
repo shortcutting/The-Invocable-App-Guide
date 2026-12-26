@@ -13,7 +13,7 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`getLogoutUrl()`](#getlogouturl) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getUserDisplayName()`](#getuserdisplayname) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -28,7 +28,7 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `getLogoutUrl()`
 
@@ -39,6 +39,7 @@ Page that users see after they log out, for external users the one of their site
 | **Flow** | `I1__AuthCommunitiesUtilGetLogoutUrl9aae1` in the category *I1 Auth CommunitiesUtil* |
 | **REST** | `POST /services/apexrest/I1/Auth/CommunitiesUtilGetLogoutUrl9aae1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthCommunitiesUtilGetLogoutUrl9aae1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthCommunitiesUtilGetLogoutUrl9aae1` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -51,6 +52,7 @@ Display name of the running user.
 | **Flow** | `I1__AuthCommunitiesUtilGetUserDisplayNcb407` in the category *I1 Auth CommunitiesUtil* |
 | **REST** | `POST /services/apexrest/I1/Auth/CommunitiesUtilGetUserDisplayNcb407/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthCommunitiesUtilGetUserDisplayNcb407.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthCommunitiesUtilGetUserDisplayNcb407` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -63,6 +65,7 @@ Whether the running user is a guest, that is, not logged in.
 | **Flow** | `I1__AuthCommunitiesUtilIsGuestUser4777f` in the category *I1 Auth CommunitiesUtil* |
 | **REST** | `POST /services/apexrest/I1/Auth/CommunitiesUtilIsGuestUser4777f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthCommunitiesUtilIsGuestUser4777f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthCommunitiesUtilIsGuestUser4777f` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 | **Built-in** | `ISPICKVAL({!$User.UserType}, "Guest")` |
@@ -76,6 +79,7 @@ Whether the running user is an internal user of the org.
 | **Flow** | `I1__AuthCommunitiesUtilIsInternalUser0e36a` in the category *I1 Auth CommunitiesUtil* |
 | **REST** | `POST /services/apexrest/I1/Auth/CommunitiesUtilIsInternalUser0e36a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthCommunitiesUtilIsInternalUser0e36a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthCommunitiesUtilIsInternalUser0e36a` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 | **Built-in** | `ISPICKVAL({!$User.UserType}, "Standard")` |

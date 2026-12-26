@@ -13,7 +13,7 @@ TIA 63.1.0 offers **10 of 24** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`contains(Set<String> keys)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-cache-session.html#containssetofkeys) | `Map<String, Boolean>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`contains(String key)`](#containsstring-key) | `Boolean` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -48,7 +48,7 @@ TIA 63.1.0 offers **10 of 24** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `keyIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `keyIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `contains(String key)`
 
@@ -59,6 +59,7 @@ Whether the session cache holds a value for a key.
 | **Flow** | `I1__CacheSessionContains5e880` in the category *I1 Cache Session* |
 | **REST** | `POST /services/apexrest/I1/Cache/SessionContains5e880/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheSessionContains5e880.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheSessionContains5e880` |
 | **Inputs** | `key` String |
 | **Outputs** | `result` Boolean |
 
@@ -71,6 +72,7 @@ Average size in bytes of the values read from the session cache.
 | **Flow** | `I1__CacheSessionGetAvgGetSize92253` in the category *I1 Cache Session* |
 | **REST** | `POST /services/apexrest/I1/Cache/SessionGetAvgGetSize92253/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheSessionGetAvgGetSize92253.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheSessionGetAvgGetSize92253` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -83,6 +85,7 @@ Average time in nanoseconds to read a value from the session cache.
 | **Flow** | `I1__CacheSessionGetAvgGetTimef457d` in the category *I1 Cache Session* |
 | **REST** | `POST /services/apexrest/I1/Cache/SessionGetAvgGetTimef457d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheSessionGetAvgGetTimef457d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheSessionGetAvgGetTimef457d` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -95,6 +98,7 @@ Used part of the session cache in percent.
 | **Flow** | `I1__CacheSessionGetCapacity632c9` in the category *I1 Cache Session* |
 | **REST** | `POST /services/apexrest/I1/Cache/SessionGetCapacity632c9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheSessionGetCapacity632c9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheSessionGetCapacity632c9` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Double |
 
@@ -107,6 +111,7 @@ Size in bytes of the largest value read from the session cache.
 | **Flow** | `I1__CacheSessionGetMaxGetSizef063c` in the category *I1 Cache Session* |
 | **REST** | `POST /services/apexrest/I1/Cache/SessionGetMaxGetSizef063c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheSessionGetMaxGetSizef063c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheSessionGetMaxGetSizef063c` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -119,6 +124,7 @@ Longest time in nanoseconds to read a value from the session cache.
 | **Flow** | `I1__CacheSessionGetMaxGetTime166d5` in the category *I1 Cache Session* |
 | **REST** | `POST /services/apexrest/I1/Cache/SessionGetMaxGetTime166d5/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheSessionGetMaxGetTime166d5.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheSessionGetMaxGetTime166d5` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -131,6 +137,7 @@ Share of reads that did not find a value in the session cache.
 | **Flow** | `I1__CacheSessionGetMissRateafcf4` in the category *I1 Cache Session* |
 | **REST** | `POST /services/apexrest/I1/Cache/SessionGetMissRateafcf4/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheSessionGetMissRateafcf4.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheSessionGetMissRateafcf4` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Double |
 
@@ -143,6 +150,7 @@ Number of keys in the session cache.
 | **Flow** | `I1__CacheSessionGetNumKeysd9e67` in the category *I1 Cache Session* |
 | **REST** | `POST /services/apexrest/I1/Cache/SessionGetNumKeysd9e67/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheSessionGetNumKeysd9e67.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheSessionGetNumKeysd9e67` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Long |
 
@@ -155,6 +163,7 @@ Whether the session cache can be used where the code runs.
 | **Flow** | `I1__CacheSessionIsAvailable2d2fd` in the category *I1 Cache Session* |
 | **REST** | `POST /services/apexrest/I1/Cache/SessionIsAvailable2d2fd/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheSessionIsAvailable2d2fd.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheSessionIsAvailable2d2fd` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |
 
@@ -167,5 +176,6 @@ Deletes the value of a key from the session cache.
 | **Flow** | `I1__CacheSessionRemove67eea` in the category *I1 Cache Session* |
 | **REST** | `POST /services/apexrest/I1/Cache/SessionRemove67eea/` |
 | **LWC, Aura** | `@salesforce/apex/I1.CacheSessionRemove67eea.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/CacheSessionRemove67eea` |
 | **Inputs** | `key` String |
 | **Outputs** | `result` Boolean |

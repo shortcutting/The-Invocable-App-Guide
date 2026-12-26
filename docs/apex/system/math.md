@@ -13,7 +13,7 @@ TIA 63.1.0 offers **57 of 58** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`abs(Decimal decimalValue)`](#absdecimal-decimalvalue) | `Decimal` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [`abs(Double doubleValue)`](#absdouble-doublevalue) | `Double` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -82,7 +82,7 @@ TIA 63.1.0 offers **57 of 58** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `decimalValueIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `decimalValueIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `abs(Decimal decimalValue)`
 
@@ -93,6 +93,7 @@ Number without its sign.
 | **Flow** | `I1__SystemMathAbsc16cc` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAbsc16cc/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAbsc16cc.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAbsc16cc` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue":-7.25}]`<br>→ `7.25` |
@@ -107,6 +108,7 @@ Number without its sign.
 | **Flow** | `I1__SystemMathAbsd6070` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAbsd6070/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAbsd6070.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAbsd6070` |
 | **Inputs** | `doubleValue` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue":-7.25}]`<br>→ `7.25` |
@@ -121,6 +123,7 @@ Number without its sign.
 | **Flow** | `I1__SystemMathAbse66bd` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAbse66bd/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAbse66bd.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAbse66bd` |
 | **Inputs** | `integerValue` Integer |
 | **Outputs** | `result` Integer |
 | **Example** | `[{"integerValue":-7}]`<br>→ `7` |
@@ -135,6 +138,7 @@ Number without its sign.
 | **Flow** | `I1__SystemMathAbs92fdd` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAbs92fdd/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAbs92fdd.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAbs92fdd` |
 | **Inputs** | `longValue` Long |
 | **Outputs** | `result` Long |
 | **Example** | `[{"longValue":-7}]`<br>→ `7` |
@@ -149,6 +153,7 @@ Arc cosine, result in radians.
 | **Flow** | `I1__SystemMathAcos31ecd` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAcos31ecd/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAcos31ecd.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAcos31ecd` |
 | **Inputs** | `decimalAngle` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalAngle":0.5}]`<br>→ `1.0471975511965979` |
@@ -163,6 +168,7 @@ Arc cosine, result in radians.
 | **Flow** | `I1__SystemMathAcosd9291` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAcosd9291/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAcosd9291.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAcosd9291` |
 | **Inputs** | `doubleAngle` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleAngle":0.5}]`<br>→ `1.0471975511965979` |
@@ -177,6 +183,7 @@ Arc sine, result in radians.
 | **Flow** | `I1__SystemMathAsin67119` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAsin67119/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAsin67119.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAsin67119` |
 | **Inputs** | `decimalAngle` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalAngle":0.5}]`<br>→ `0.5235987755982989` |
@@ -191,6 +198,7 @@ Arc sine, result in radians.
 | **Flow** | `I1__SystemMathAsin2c23a` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAsin2c23a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAsin2c23a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAsin2c23a` |
 | **Inputs** | `doubleAngle` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleAngle":0.5}]`<br>→ `0.5235987755982989` |
@@ -205,6 +213,7 @@ Arc tangent, result in radians.
 | **Flow** | `I1__SystemMathAtan15cac` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAtan15cac/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAtan15cac.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAtan15cac` |
 | **Inputs** | `decimalAngle` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalAngle":1}]`<br>→ `0.7853981633974483` |
@@ -219,6 +228,7 @@ Arc tangent, result in radians.
 | **Flow** | `I1__SystemMathAtane961c` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAtane961c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAtane961c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAtane961c` |
 | **Inputs** | `doubleAngle` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleAngle":1}]`<br>→ `0.7853981633974483` |
@@ -233,6 +243,7 @@ Angle in radians of a point given by its coordinates.
 | **Flow** | `I1__SystemMathAtan22b871` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAtan22b871/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAtan22b871.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAtan22b871` |
 | **Inputs** | `xCoordinate` Decimal<br>`yCoordinate` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"xCoordinate":1,"yCoordinate":2}]`<br>→ `0.4636476090008061` |
@@ -247,6 +258,7 @@ Angle in radians of a point given by its coordinates.
 | **Flow** | `I1__SystemMathAtan2e27d4` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathAtan2e27d4/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathAtan2e27d4.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathAtan2e27d4` |
 | **Inputs** | `xCoordinate` Double<br>`yCoordinate` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"xCoordinate":1,"yCoordinate":2}]`<br>→ `0.4636476090008061` |
@@ -261,6 +273,7 @@ Cube root.
 | **Flow** | `I1__SystemMathCbrtfe5f9` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathCbrtfe5f9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathCbrtfe5f9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathCbrtfe5f9` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue":27}]`<br>→ `3` |
@@ -275,6 +288,7 @@ Cube root.
 | **Flow** | `I1__SystemMathCbrtda151` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathCbrtda151/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathCbrtda151.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathCbrtda151` |
 | **Inputs** | `doubleValue` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue":27}]`<br>→ `3` |
@@ -289,6 +303,7 @@ Rounds up to the next whole number.
 | **Flow** | `I1__SystemMathCeil37828` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathCeil37828/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathCeil37828.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathCeil37828` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue":7.1}]`<br>→ `8` |
@@ -303,6 +318,7 @@ Rounds up to the next whole number.
 | **Flow** | `I1__SystemMathCeil6e339` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathCeil6e339/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathCeil6e339.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathCeil6e339` |
 | **Inputs** | `doubleValue` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue":7.1}]`<br>→ `8` |
@@ -317,6 +333,7 @@ Cosine of an angle in radians.
 | **Flow** | `I1__SystemMathCos1c467` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathCos1c467/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathCos1c467.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathCos1c467` |
 | **Inputs** | `decimalAngle` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalAngle":1}]`<br>→ `0.5403023058681398` |
@@ -331,6 +348,7 @@ Cosine of an angle in radians.
 | **Flow** | `I1__SystemMathCosb322f` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathCosb322f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathCosb322f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathCosb322f` |
 | **Inputs** | `doubleAngle` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleAngle":1}]`<br>→ `0.5403023058681398` |
@@ -345,6 +363,7 @@ Hyperbolic cosine.
 | **Flow** | `I1__SystemMathCosh5aff0` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathCosh5aff0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathCosh5aff0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathCosh5aff0` |
 | **Inputs** | `decimalAngle` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalAngle":1}]`<br>→ `1.543080634815244` |
@@ -359,6 +378,7 @@ Hyperbolic cosine.
 | **Flow** | `I1__SystemMathCosh9d1f2` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathCosh9d1f2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathCosh9d1f2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathCosh9d1f2` |
 | **Inputs** | `doubleAngle` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleAngle":1}]`<br>→ `1.543080634815244` |
@@ -373,6 +393,7 @@ Exponential function: e to the power of the number.
 | **Flow** | `I1__SystemMathExp7f2f5` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathExp7f2f5/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathExp7f2f5.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathExp7f2f5` |
 | **Inputs** | `exponentDecimal` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"exponentDecimal":1}]`<br>→ `2.718281828459045` |
@@ -387,6 +408,7 @@ Exponential function: e to the power of the number.
 | **Flow** | `I1__SystemMathExpda090` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathExpda090/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathExpda090.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathExpda090` |
 | **Inputs** | `exponentDouble` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"exponentDouble":1}]`<br>→ `2.718281828459045` |
@@ -401,6 +423,7 @@ Rounds down to the next whole number.
 | **Flow** | `I1__SystemMathFloor698c1` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathFloor698c1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathFloor698c1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathFloor698c1` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue":7.9}]`<br>→ `7` |
@@ -415,6 +438,7 @@ Rounds down to the next whole number.
 | **Flow** | `I1__SystemMathFloorf23fb` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathFloorf23fb/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathFloorf23fb.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathFloorf23fb` |
 | **Inputs** | `doubleValue` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue":7.9}]`<br>→ `7` |
@@ -429,6 +453,7 @@ Natural logarithm.
 | **Flow** | `I1__SystemMathLog439c6` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathLog439c6/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathLog439c6.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathLog439c6` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue":10}]`<br>→ `2.302585092994046` |
@@ -443,6 +468,7 @@ Natural logarithm.
 | **Flow** | `I1__SystemMathLogce09d` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathLogce09d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathLogce09d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathLogce09d` |
 | **Inputs** | `doubleValue` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue":10}]`<br>→ `2.302585092994046` |
@@ -457,6 +483,7 @@ Logarithm with base 10.
 | **Flow** | `I1__SystemMathLog10c6637` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathLog10c6637/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathLog10c6637.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathLog10c6637` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue":1000}]`<br>→ `3` |
@@ -471,6 +498,7 @@ Logarithm with base 10.
 | **Flow** | `I1__SystemMathLog109fa6f` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathLog109fa6f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathLog109fa6f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathLog109fa6f` |
 | **Inputs** | `doubleValue` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue":1000}]`<br>→ `3` |
@@ -485,6 +513,7 @@ Larger one of two numbers.
 | **Flow** | `I1__SystemMathMax13295` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathMax13295/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathMax13295.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathMax13295` |
 | **Inputs** | `decimalValue1` Decimal<br>`decimalValue2` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue1":7.25,"decimalValue2":9.5}]`<br>→ `9.5` |
@@ -499,6 +528,7 @@ Larger one of two numbers.
 | **Flow** | `I1__SystemMathMax24503` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathMax24503/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathMax24503.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathMax24503` |
 | **Inputs** | `doubleValue1` Double<br>`doubleValue2` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue1":7.25,"doubleValue2":9.5}]`<br>→ `9.5` |
@@ -513,6 +543,7 @@ Larger one of two numbers.
 | **Flow** | `I1__SystemMathMax66a3f` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathMax66a3f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathMax66a3f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathMax66a3f` |
 | **Inputs** | `integerValue1` Integer<br>`integerValue2` Integer |
 | **Outputs** | `result` Integer |
 | **Example** | `[{"integerValue1":7,"integerValue2":9}]`<br>→ `9` |
@@ -527,6 +558,7 @@ Larger one of two numbers.
 | **Flow** | `I1__SystemMathMax4ce5b` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathMax4ce5b/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathMax4ce5b.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathMax4ce5b` |
 | **Inputs** | `longValue1` Long<br>`longValue2` Long |
 | **Outputs** | `result` Long |
 | **Example** | `[{"longValue1":7,"longValue2":9}]`<br>→ `9` |
@@ -541,6 +573,7 @@ Smaller one of two numbers.
 | **Flow** | `I1__SystemMathMin9dc2e` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathMin9dc2e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathMin9dc2e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathMin9dc2e` |
 | **Inputs** | `decimalValue1` Decimal<br>`decimalValue2` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue1":7.25,"decimalValue2":9.5}]`<br>→ `7.25` |
@@ -555,6 +588,7 @@ Smaller one of two numbers.
 | **Flow** | `I1__SystemMathMinb7c14` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathMinb7c14/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathMinb7c14.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathMinb7c14` |
 | **Inputs** | `doubleValue1` Double<br>`doubleValue2` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue1":7.25,"doubleValue2":9.5}]`<br>→ `7.25` |
@@ -569,6 +603,7 @@ Smaller one of two numbers.
 | **Flow** | `I1__SystemMathMina024c` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathMina024c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathMina024c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathMina024c` |
 | **Inputs** | `integerValue1` Integer<br>`integerValue2` Integer |
 | **Outputs** | `result` Integer |
 | **Example** | `[{"integerValue1":7,"integerValue2":9}]`<br>→ `7` |
@@ -583,6 +618,7 @@ Smaller one of two numbers.
 | **Flow** | `I1__SystemMathMin21bd2` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathMin21bd2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathMin21bd2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathMin21bd2` |
 | **Inputs** | `longValue1` Long<br>`longValue2` Long |
 | **Outputs** | `result` Long |
 | **Example** | `[{"longValue1":7,"longValue2":9}]`<br>→ `7` |
@@ -597,6 +633,7 @@ Remainder of a division.
 | **Flow** | `I1__SystemMathMod76a4f` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathMod76a4f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathMod76a4f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathMod76a4f` |
 | **Inputs** | `integerValue1` Integer<br>`integerValue2` Integer |
 | **Outputs** | `result` Integer |
 | **Example** | `[{"integerValue1":17,"integerValue2":5}]`<br>→ `2` |
@@ -611,6 +648,7 @@ Remainder of a division.
 | **Flow** | `I1__SystemMathMod89ff6` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathMod89ff6/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathMod89ff6.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathMod89ff6` |
 | **Inputs** | `longValue1` Long<br>`longValue2` Long |
 | **Outputs** | `result` Long |
 | **Example** | `[{"longValue1":17,"longValue2":5}]`<br>→ `2` |
@@ -625,6 +663,7 @@ Raises a number to a power.
 | **Flow** | `I1__SystemMathPowee8bd` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathPowee8bd/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathPowee8bd.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathPowee8bd` |
 | **Inputs** | `doubleValue` Double<br>`exponent` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue":2,"exponent":10}]`<br>→ `1024` |
@@ -639,6 +678,7 @@ Random number from 0 to less than 1.
 | **Flow** | `I1__SystemMathRandom014a5` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathRandom014a5/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathRandom014a5.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathRandom014a5` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Double |
 
@@ -651,6 +691,7 @@ Rounds to the nearest whole number, 0.5 goes to the even number.
 | **Flow** | `I1__SystemMathRintd2f7a` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathRintd2f7a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathRintd2f7a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathRintd2f7a` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue":2.5}]`<br>→ `2` |
@@ -665,6 +706,7 @@ Rounds to the nearest whole number, 0.5 goes to the even number.
 | **Flow** | `I1__SystemMathRint9456e` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathRint9456e/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathRint9456e.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathRint9456e` |
 | **Inputs** | `doubleValue` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue":2.5}]`<br>→ `2` |
@@ -679,6 +721,7 @@ Rounds to the nearest whole number, 0.5 goes to the even number.
 | **Flow** | `I1__SystemMathRound2539a` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathRound2539a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathRound2539a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathRound2539a` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Integer |
 | **Example** | `[{"decimalValue":2.5}]`<br>→ `2` |
@@ -693,6 +736,7 @@ Rounds to the nearest whole number, result is a Long.
 | **Flow** | `I1__SystemMathRoundToLong17312` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathRoundToLong17312/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathRoundToLong17312.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathRoundToLong17312` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Long |
 | **Example** | `[{"decimalValue":2.5}]`<br>→ `2` |
@@ -707,6 +751,7 @@ Rounds to the nearest whole number, result is a Long.
 | **Flow** | `I1__SystemMathRoundToLongb426f` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathRoundToLongb426f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathRoundToLongb426f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathRoundToLongb426f` |
 | **Inputs** | `doubleValue` Double |
 | **Outputs** | `result` Long |
 | **Example** | `[{"doubleValue":2.5}]`<br>→ `3` |
@@ -721,6 +766,7 @@ Sign of a number: -1, 0 or 1.
 | **Flow** | `I1__SystemMathSignum9f062` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathSignum9f062/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathSignum9f062.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathSignum9f062` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue":-7.25}]`<br>→ `-1` |
@@ -735,6 +781,7 @@ Sign of a number: -1, 0 or 1.
 | **Flow** | `I1__SystemMathSignum215b3` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathSignum215b3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathSignum215b3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathSignum215b3` |
 | **Inputs** | `doubleValue` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue":-7.25}]`<br>→ `-1` |
@@ -749,6 +796,7 @@ Sine of an angle in radians.
 | **Flow** | `I1__SystemMathSina892f` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathSina892f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathSina892f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathSina892f` |
 | **Inputs** | `decimalAngle` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalAngle":1}]`<br>→ `0.8414709848078965` |
@@ -763,6 +811,7 @@ Sine of an angle in radians.
 | **Flow** | `I1__SystemMathSin33e30` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathSin33e30/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathSin33e30.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathSin33e30` |
 | **Inputs** | `doubleAngle` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleAngle":1}]`<br>→ `0.8414709848078965` |
@@ -777,6 +826,7 @@ Hyperbolic sine.
 | **Flow** | `I1__SystemMathSinh725ce` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathSinh725ce/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathSinh725ce.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathSinh725ce` |
 | **Inputs** | `decimalAngle` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalAngle":1}]`<br>→ `1.1752011936438014` |
@@ -791,6 +841,7 @@ Hyperbolic sine.
 | **Flow** | `I1__SystemMathSinhff2b2` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathSinhff2b2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathSinhff2b2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathSinhff2b2` |
 | **Inputs** | `doubleAngle` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleAngle":1}]`<br>→ `1.1752011936438014` |
@@ -805,6 +856,7 @@ Square root.
 | **Flow** | `I1__SystemMathSqrt1cd36` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathSqrt1cd36/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathSqrt1cd36.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathSqrt1cd36` |
 | **Inputs** | `decimalValue` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalValue":144}]`<br>→ `12` |
@@ -819,6 +871,7 @@ Square root.
 | **Flow** | `I1__SystemMathSqrt55685` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathSqrt55685/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathSqrt55685.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathSqrt55685` |
 | **Inputs** | `doubleValue` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleValue":144}]`<br>→ `12` |
@@ -833,6 +886,7 @@ Tangent of an angle in radians.
 | **Flow** | `I1__SystemMathTan3b1b0` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathTan3b1b0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathTan3b1b0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathTan3b1b0` |
 | **Inputs** | `decimalAngle` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalAngle":1}]`<br>→ `1.5574077246549023` |
@@ -847,6 +901,7 @@ Tangent of an angle in radians.
 | **Flow** | `I1__SystemMathTan92ab1` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathTan92ab1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathTan92ab1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathTan92ab1` |
 | **Inputs** | `doubleAngle` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleAngle":1}]`<br>→ `1.5574077246549023` |
@@ -861,6 +916,7 @@ Hyperbolic tangent.
 | **Flow** | `I1__SystemMathTanh8a02a` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathTanh8a02a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathTanh8a02a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathTanh8a02a` |
 | **Inputs** | `decimalAngle` Decimal |
 | **Outputs** | `result` Decimal |
 | **Example** | `[{"decimalAngle":1}]`<br>→ `0.7615941559557649` |
@@ -875,6 +931,7 @@ Hyperbolic tangent.
 | **Flow** | `I1__SystemMathTanh03b19` in the category *I1 System Math* |
 | **REST** | `POST /services/apexrest/I1/System/MathTanh03b19/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemMathTanh03b19.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemMathTanh03b19` |
 | **Inputs** | `doubleAngle` Double |
 | **Outputs** | `result` Double |
 | **Example** | `[{"doubleAngle":1}]`<br>→ `0.7615941559557649` |

@@ -13,7 +13,7 @@ TIA 63.1.0 offers **3 of 7** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | `addError(Exception param1, Boolean param2)` | `void` | – | ✓ | – | – | – | – | – | – | – |
 | `addError(Exception param1)` | `void` | – | ✓ | – | – | – | – | – | – | – |
@@ -25,7 +25,7 @@ TIA 63.1.0 offers **3 of 7** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `format()`
 
@@ -36,6 +36,7 @@ Large whole number as text in the format of the user's locale.
 | **Flow** | `I1__SystemLongFormata0389` in the category *I1 System Long* |
 | **REST** | `POST /services/apexrest/I1/System/LongFormata0389/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLongFormata0389.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLongFormata0389` |
 | **Inputs** | `variableToApplyMethodOn` Long |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Long |
 | **Example** | `[{"variableToApplyMethodOn":12345678901}]`<br>→ `"12,345,678,901"` |
@@ -50,6 +51,7 @@ Converts a Long to an Integer.
 | **Flow** | `I1__SystemLongIntValue50a77` in the category *I1 System Long* |
 | **REST** | `POST /services/apexrest/I1/System/LongIntValue50a77/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLongIntValue50a77.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLongIntValue50a77` |
 | **Inputs** | `variableToApplyMethodOn` Long |
 | **Outputs** | `result` Integer<br>`variableMethodAppliedOn` Long |
 | **Example** | `[{"variableToApplyMethodOn":42}]`<br>→ `42` |
@@ -64,6 +66,7 @@ Converts text to a large whole number.
 | **Flow** | `I1__SystemLongValueOf6b8e7` in the category *I1 System Long* |
 | **REST** | `POST /services/apexrest/I1/System/LongValueOf6b8e7/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemLongValueOf6b8e7.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemLongValueOf6b8e7` |
 | **Inputs** | `stringToLong` String |
 | **Outputs** | `result` Long |
 | **Example** | `[{"stringToLong":"12345678901"}]`<br>→ `12345678901` |

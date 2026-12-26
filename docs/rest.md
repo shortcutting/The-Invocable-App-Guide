@@ -58,7 +58,7 @@ The URL and an example for each method are on the pages of the [TIA reference](t
 | Time                           | Text             | `"10:30:00.000Z"`            |
 | List                           | List             | `["a", "b"]`                 |
 
-Methods with records or binary data as input have no REST resource.
+Methods with records or binary data as input have no REST resource. For binary data, use [SOAP](soap.md).
 
 ## Errors
 

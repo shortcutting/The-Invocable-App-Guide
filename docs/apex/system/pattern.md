@@ -13,7 +13,7 @@ TIA 63.1.0 offers **2 of 7** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`compile(String regExp)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-pattern-and-matcher-pattern-methods.html#compileregexp) | `System.Pattern` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`matcher(String stringtoMatch)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-pattern-and-matcher-pattern-methods.html#matcherstringtomatch) | `System.Matcher` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -25,7 +25,7 @@ TIA 63.1.0 offers **2 of 7** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `regExpIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `regExpIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `matches(String regExp, String stringtoMatch)`
 
@@ -36,6 +36,7 @@ Whether the whole text matches a regular expression.
 | **Flow** | `I1__SystemPatternMatches97345` in the category *I1 System Pattern* |
 | **REST** | `POST /services/apexrest/I1/System/PatternMatches97345/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemPatternMatches97345.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemPatternMatches97345` |
 | **Inputs** | `regExp` String<br>`stringtoMatch` String |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"regExp":"[A-Z]{2}\\d{4}","stringtoMatch":"AB1234"}]`<br>→ `true` |
@@ -50,6 +51,7 @@ Escapes text, so that it is used literally in a regular expression.
 | **Flow** | `I1__SystemPatternQuotec8c35` in the category *I1 System Pattern* |
 | **REST** | `POST /services/apexrest/I1/System/PatternQuotec8c35/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemPatternQuotec8c35.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemPatternQuotec8c35` |
 | **Inputs** | `yourString` String |
 | **Outputs** | `result` String |
 | **Example** | `[{"yourString":"a.b"}]`<br>→ `"\\Qa.b\\E"` |

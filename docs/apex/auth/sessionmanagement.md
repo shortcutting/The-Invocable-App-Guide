@@ -13,7 +13,7 @@ TIA 63.1.0 offers **4 of 17** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`finishLoginDiscovery(Auth.LoginDiscoveryMethod method, Id userId)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-sessionmanagement.html#finishlogindiscoverymethod-userid) | `System.PageReference` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`finishLoginFlow()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-sessionmanagement.html#finishloginflow) | `System.PageReference` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -41,7 +41,7 @@ TIA 63.1.0 offers **4 of 17** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `ipAddressIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `ipAddressIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `inOrgNetworkRange(String ipAddress)`
 
@@ -52,6 +52,7 @@ Whether an IP address is in the trusted IP ranges of the org.
 | **Flow** | `I1__AuthSessionManagemeInOrgNetworkRand15b2` in the category *I1 Auth SessionManagement* |
 | **REST** | `POST /services/apexrest/I1/Auth/SessionManagemeInOrgNetworkRand15b2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthSessionManagemeInOrgNetworkRand15b2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthSessionManagemeInOrgNetworkRand15b2` |
 | **Inputs** | `ipAddress` String |
 | **Outputs** | `result` Boolean |
 | **Example** | `[{"ipAddress":"203.0.113.7"}]`<br>→ `false` |
@@ -65,6 +66,7 @@ Whether an IP address is in the login IP ranges of a profile.
 | **Flow** | `I1__AuthSessionManagemeIsIpAllowedForP01e62` in the category *I1 Auth SessionManagement* |
 | **REST** | `POST /services/apexrest/I1/Auth/SessionManagemeIsIpAllowedForP01e62/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthSessionManagemeIsIpAllowedForP01e62.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthSessionManagemeIsIpAllowedForP01e62` |
 | **Inputs** | `profileId` String<br>`ipAddress` String |
 | **Outputs** | `result` Boolean |
 
@@ -77,6 +79,7 @@ Checks the one-time code of an authenticator app against a shared key.
 | **Flow** | `I1__AuthSessionManagemeValidateTotpTokc0b61` in the category *I1 Auth SessionManagement* |
 | **REST** | `POST /services/apexrest/I1/Auth/SessionManagemeValidateTotpTokc0b61/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthSessionManagemeValidateTotpTokc0b61.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthSessionManagemeValidateTotpTokc0b61` |
 | **Inputs** | `totpSharedKey` String<br>`totpCode` String<br>`description` String |
 | **Outputs** | `result` Boolean |
 
@@ -89,5 +92,6 @@ Checks the one-time code of an authenticator app for the running user.
 | **Flow** | `I1__AuthSessionManagemeValidateTotpTokbc402` in the category *I1 Auth SessionManagement* |
 | **REST** | `POST /services/apexrest/I1/Auth/SessionManagemeValidateTotpTokbc402/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthSessionManagemeValidateTotpTokbc402.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthSessionManagemeValidateTotpTokbc402` |
 | **Inputs** | `totpCode` String<br>`description` String |
 | **Outputs** | `result` Boolean |

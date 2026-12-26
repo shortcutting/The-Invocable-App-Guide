@@ -13,7 +13,7 @@ TIA 63.1.0 offers **2 of 7** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | `addError(Exception param1, Boolean param2)` | `void` | – | ✓ | – | – | – | – | – | – | – |
 | `addError(Exception param1)` | `void` | – | ✓ | – | – | – | – | – | – | – |
@@ -25,7 +25,7 @@ TIA 63.1.0 offers **2 of 7** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `variableToApplyMethodOnIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `format()`
 
@@ -36,6 +36,7 @@ Whole number as text in the format of the user's locale: thousands separator.
 | **Flow** | `I1__SystemIntegerFormat80f16` in the category *I1 System Integer* |
 | **REST** | `POST /services/apexrest/I1/System/IntegerFormat80f16/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemIntegerFormat80f16.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemIntegerFormat80f16` |
 | **Inputs** | `variableToApplyMethodOn` Integer |
 | **Outputs** | `result` String<br>`variableMethodAppliedOn` Integer |
 | **Example** | `[{"variableToApplyMethodOn":1234567}]`<br>→ `"1,234,567"` |
@@ -50,6 +51,7 @@ Converts text to a whole number.
 | **Flow** | `I1__SystemIntegerValueOf84aa3` in the category *I1 System Integer* |
 | **REST** | `POST /services/apexrest/I1/System/IntegerValueOf84aa3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemIntegerValueOf84aa3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemIntegerValueOf84aa3` |
 | **Inputs** | `stringToInteger` String |
 | **Outputs** | `result` Integer |
 | **Example** | `[{"stringToInteger":"42"}]`<br>→ `42` |

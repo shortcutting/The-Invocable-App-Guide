@@ -13,7 +13,7 @@ TIA 63.1.0 offers **1 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`getAccessToken(String authProviderId, String providerName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-authtoken.html#getaccesstokenauthproviderid-providername) | `String` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`getAccessTokenMap(String authProviderId, String providerName)`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-authtoken.html#getaccesstokenmapauthproviderid-providername) | `Map<String, String>` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
@@ -28,7 +28,7 @@ TIA 63.1.0 offers **1 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `authProviderIdIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `authProviderIdIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `revokeAccess(String authProviderId, String providerName, String userId, String remoteIdentifier)`
 
@@ -39,5 +39,6 @@ Ends the access of a user to an external service that was connected with an auth
 | **Flow** | `I1__AuthAuthTokenRevokeAccessa5667` in the category *I1 Auth AuthToken* |
 | **REST** | `POST /services/apexrest/I1/Auth/AuthTokenRevokeAccessa5667/` |
 | **LWC, Aura** | `@salesforce/apex/I1.AuthAuthTokenRevokeAccessa5667.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/AuthAuthTokenRevokeAccessa5667` |
 | **Inputs** | `authProviderId` String<br>`providerName` String<br>`userId` String<br>`remoteIdentifier` String |
 | **Outputs** | `result` Boolean |

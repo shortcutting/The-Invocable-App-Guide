@@ -13,7 +13,7 @@ TIA 63.1.0 offers **21 of 23** methods of this class. [Apex Reference Guide](htt
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`getCurrentUvid()`](#getcurrentuvid)<br>new in [Spring '24](../changes/spring-24.md) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getDefaultCurrency()`](#getdefaultcurrency) | `String` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -47,7 +47,7 @@ TIA 63.1.0 offers **21 of 23** methods of this class. [Apex Reference Guide](htt
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `getCurrentUvid()`
 
@@ -58,6 +58,7 @@ Unique visitor ID (UVID) of the current guest user.
 | **Flow** | `I1__SystemUserInfoGetCurrentUvidf132a` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetCurrentUvidf132a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetCurrentUvidf132a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetCurrentUvidf132a` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -70,6 +71,7 @@ Currency code of the running user, or of the org without multiple currencies.
 | **Flow** | `I1__SystemUserInfoGetDefaultCurrency987eb` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetDefaultCurrency987eb/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetDefaultCurrency987eb.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetDefaultCurrency987eb` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -82,6 +84,7 @@ First name of the running user.
 | **Flow** | `I1__SystemUserInfoGetFirstName568a9` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetFirstName568a9/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetFirstName568a9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetFirstName568a9` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$User.FirstName}` |
@@ -95,6 +98,7 @@ Language of the running user.
 | **Flow** | `I1__SystemUserInfoGetLanguage2fd4a` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetLanguage2fd4a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetLanguage2fd4a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetLanguage2fd4a` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `TEXT({!$User.LanguageLocaleKey})` |
@@ -108,6 +112,7 @@ Last name of the running user.
 | **Flow** | `I1__SystemUserInfoGetLastName696ca` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetLastName696ca/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetLastName696ca.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetLastName696ca` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$User.LastName}` |
@@ -121,6 +126,7 @@ Locale of the running user, for example de_DE.
 | **Flow** | `I1__SystemUserInfoGetLocale5971d` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetLocale5971d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetLocale5971d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetLocale5971d` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `TEXT({!$User.LocaleSidKey})` |
@@ -134,6 +140,7 @@ Full name of the running user.
 | **Flow** | `I1__SystemUserInfoGetNamefa071` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetNamefa071/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetNamefa071.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetNamefa071` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$User.FirstName} {!$User.LastName}` |
@@ -147,6 +154,7 @@ ID of the org.
 | **Flow** | `I1__SystemUserInfoGetOrganizationId7e9ed` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetOrganizationId7e9ed/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetOrganizationId7e9ed.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetOrganizationId7e9ed` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$Organization.Id}`<br>a formula returns 15 characters, CASESAFEID() makes 18 |
@@ -160,6 +168,7 @@ Company name of the org.
 | **Flow** | `I1__SystemUserInfoGetOrganizationName3d9c5` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetOrganizationName3d9c5/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetOrganizationName3d9c5.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetOrganizationName3d9c5` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$Organization.Name}` |
@@ -173,6 +182,7 @@ Profile ID of the running user.
 | **Flow** | `I1__SystemUserInfoGetProfileId132c8` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetProfileId132c8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetProfileId132c8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetProfileId132c8` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$User.ProfileId}`<br>a formula returns 15 characters, CASESAFEID() makes 18 |
@@ -186,6 +196,7 @@ Preferred user interface of the running user, for example Theme4d for Lightning 
 | **Flow** | `I1__SystemUserInfoGetUiTheme96d45` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetUiTheme96d45/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetUiTheme96d45.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetUiTheme96d45` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$User.UITheme}` |
@@ -199,6 +210,7 @@ User interface that the running user sees.
 | **Flow** | `I1__SystemUserInfoGetUiThemeDisplayed74b42` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetUiThemeDisplayed74b42/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetUiThemeDisplayed74b42.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetUiThemeDisplayed74b42` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$User.UIThemeDisplayed}` |
@@ -212,6 +224,7 @@ Email address of the running user.
 | **Flow** | `I1__SystemUserInfoGetUserEmail4e4e3` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetUserEmail4e4e3/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetUserEmail4e4e3.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetUserEmail4e4e3` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$User.Email}` |
@@ -225,6 +238,7 @@ User ID of the running user.
 | **Flow** | `I1__SystemUserInfoGetUserId8ca35` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetUserId8ca35/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetUserId8ca35.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetUserId8ca35` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$User.Id}`<br>a formula returns 15 characters, CASESAFEID() makes 18 |
@@ -238,6 +252,7 @@ Username of the running user.
 | **Flow** | `I1__SystemUserInfoGetUserName047c8` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetUserName047c8/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetUserName047c8.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetUserName047c8` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$User.Username}` |
@@ -251,6 +266,7 @@ Role ID of the running user.
 | **Flow** | `I1__SystemUserInfoGetUserRoleIda5ffb` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetUserRoleIda5ffb/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetUserRoleIda5ffb.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetUserRoleIda5ffb` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `{!$User.UserRoleId}`<br>a formula returns 15 characters, CASESAFEID() makes 18 |
@@ -264,6 +280,7 @@ Type of the running user, for example Standard, PowerPartner or Guest.
 | **Flow** | `I1__SystemUserInfoGetUserType179c6` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoGetUserType179c6/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoGetUserType179c6.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoGetUserType179c6` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 | **Built-in** | `TEXT({!$User.UserType})` |
@@ -277,6 +294,7 @@ Whether the running user has a package license for a managed package.
 | **Flow** | `I1__SystemUserInfoHasPackageLicensecee1f` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoHasPackageLicensecee1f/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoHasPackageLicensecee1f.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoHasPackageLicensecee1f` |
 | **Inputs** | `packageID` Id |
 | **Outputs** | `result` Boolean |
 
@@ -289,6 +307,7 @@ Whether the running user has a license for the managed package with a namespace.
 | **Flow** | `I1__SystemUserInfoIsCurrentUserLfcc54` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoIsCurrentUserLfcc54/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoIsCurrentUserLfcc54.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoIsCurrentUserLfcc54` |
 | **Inputs** | `namespace` String |
 | **Outputs** | `result` Boolean |
 
@@ -301,6 +320,7 @@ Whether the running user may use a managed package, by package license or by per
 | **Flow** | `I1__SystemUserInfoIsCurrentUserL79425` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoIsCurrentUserL79425/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoIsCurrentUserL79425.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoIsCurrentUserL79425` |
 | **Inputs** | `packageID` Id |
 | **Outputs** | `result` Boolean |
 
@@ -313,5 +333,6 @@ Whether the org uses multiple currencies.
 | **Flow** | `I1__SystemUserInfoIsMultiCurrencdd8b1` in the category *I1 System UserInfo* |
 | **REST** | `POST /services/apexrest/I1/System/UserInfoIsMultiCurrencdd8b1/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemUserInfoIsMultiCurrencdd8b1.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemUserInfoIsMultiCurrencdd8b1` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |

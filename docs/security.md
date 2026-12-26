@@ -51,10 +51,11 @@ Each class contains one method, so you can decide for each method who may use it
 
 ### Queries at run time
 
-`System.Database.query` runs any SOQL query. It does not check if the user may see the object or the field.
+`System.Database.query` runs any SOQL query and returns the records. `System.Database.countQuery` returns their number. Both do not check if the user may see the object or the field.
 
-- Never use it with text that a user, a website or an AI agent can write.
-- Do not give guest users access to the class `SystemDatabaseQuerya70f3`, and other users only if they need it.
+- Never use them with text that a user, a website or an AI agent can write.
+- Users with access to the Apex class can run their own queries with REST. Give access to the classes `SystemDatabaseQuerya70f3` and `SystemDatabaseCountQuery67afa` only to users who need it, and never to guest users.
+- If the package was installed for all users, every user has this access. To change that, open the class in Setup, select **Security** and remove the profiles.
 - In a flow, prefer **Get Records**. If you need the action, write the query in the flow and escape values with `System.String.escapeSingleQuotes`.
 
 ### Methods that change something

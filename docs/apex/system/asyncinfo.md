@@ -13,7 +13,7 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`getCurrentQueueableStackDepth()`](#getcurrentqueueablestackdepth)<br>new in [Summer '23](../changes/summer-23.md) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | [`getMaximumQueueableStackDepth()`](#getmaximumqueueablestackdepth)<br>new in [Summer '23](../changes/summer-23.md) | `Integer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
@@ -28,7 +28,7 @@ TIA 63.1.0 offers **4 of 4** methods of this class. [Apex Reference Guide](https
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `dummyIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `getCurrentQueueableStackDepth()`
 
@@ -39,6 +39,7 @@ Position of the running queueable job in its chain.
 | **Flow** | `I1__SystemAsyncInfoGetCurrentQueu03532` in the category *I1 System AsyncInfo* |
 | **REST** | `POST /services/apexrest/I1/System/AsyncInfoGetCurrentQueu03532/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemAsyncInfoGetCurrentQueu03532.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemAsyncInfoGetCurrentQueu03532` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -51,6 +52,7 @@ Maximum number of queueable jobs in the chain.
 | **Flow** | `I1__SystemAsyncInfoGetMaximumQueu4533a` in the category *I1 System AsyncInfo* |
 | **REST** | `POST /services/apexrest/I1/System/AsyncInfoGetMaximumQueu4533a/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemAsyncInfoGetMaximumQueu4533a.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemAsyncInfoGetMaximumQueu4533a` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -63,6 +65,7 @@ Minimum delay of the queueable job in minutes.
 | **Flow** | `I1__SystemAsyncInfoGetMinimumQueu0c9e0` in the category *I1 System AsyncInfo* |
 | **REST** | `POST /services/apexrest/I1/System/AsyncInfoGetMinimumQueu0c9e0/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemAsyncInfoGetMinimumQueu0c9e0.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemAsyncInfoGetMinimumQueu0c9e0` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -75,5 +78,6 @@ Whether the chain of queueable jobs has a maximum length.
 | **Flow** | `I1__SystemAsyncInfoHasMaxStackDeptha4afa` in the category *I1 System AsyncInfo* |
 | **REST** | `POST /services/apexrest/I1/System/AsyncInfoHasMaxStackDeptha4afa/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemAsyncInfoHasMaxStackDeptha4afa.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemAsyncInfoHasMaxStackDeptha4afa` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Boolean |

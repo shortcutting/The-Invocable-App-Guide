@@ -16,10 +16,10 @@ description: All documented Apex classes and methods, where Salesforce lists the
 | Guide | The method is in the [Apex Reference Guide](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-ref-guide.html) |
 | jorje | The Apex language server knows the method. It is part of the [Salesforce extensions for Visual Studio Code](https://github.com/forcedotcom/salesforcedx-vscode) |
 | Tooling | The [completions resource of the Tooling API](https://developer.salesforce.com/docs/platform/api-tooling/guide/intro-rest-resources.html) returns the method |
-| Flow | TIA has an invocable action for the method that you can use in Flow, Agentforce and the REST API for actions |
-| REST | TIA has an Apex REST resource for the method |
-| Aura, Aura cached | TIA has a method for Lightning components, without and with client-side cache |
-| SOAP | TIA has a SOAP web service for the method |
+| Flow | TIA has an invocable action (`@InvocableMethod`) for the method that you can use in Flow, Agentforce and the REST API for actions |
+| REST | TIA has an Apex REST resource (`@HttpPost`) for the method |
+| LWC, LWC cached | TIA has a method for Lightning web components and Aura components (`@AuraEnabled`), without and with client-side cache |
+| SOAP | TIA has a SOAP web service (`webservice`) for the method |
 | Built-in | You do not need TIA: a formula, a resource or an element in Flow does the same |
 
 "In the platform" below a signature means that the guide and the other two sources name different types. "New in" names the release that added the method, if that was Winter '22 or later. The list per release is in [What is new in Apex](changes/index.md).

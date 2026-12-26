@@ -13,7 +13,7 @@ TIA 63.1.0 offers **8 of 12** methods of this class. [Apex Reference Guide](http
 
 ## Methods
 
-| Method | Returns | Guide | jorje | Tooling | Flow | REST | Aura | Aura cached | SOAP | Built-in |
+| Method | Returns | Guide | jorje | Tooling | Flow | REST | LWC | LWC cached | SOAP | Built-in |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [`communitiesLanding()`](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-network.html#communitieslanding) | `System.PageReference` | ✓ | ✓ | ✓ | – | – | – | – | – | – |
 | [`createExternalUserAsync(SObject user, SObject contact, SObject account)`](#createexternaluserasyncsobject-user-sobject-contact-sobject-account)<br>new in [Spring '22](../changes/spring-22.md) | `String` | ✓ | ✓ | ✓ | ✓ | – | ✓ | ✓ | ✓ | – |
@@ -36,7 +36,7 @@ TIA 63.1.0 offers **8 of 12** methods of this class. [Apex Reference Guide](http
 
 ## Methods with TIA
 
-In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `userIV`. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).
+In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with `IV` in Flow, for example `userIV`. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).
 
 ### `createExternalUserAsync(SObject user, SObject contact, SObject account)`
 
@@ -47,6 +47,7 @@ Creates an external user with contact or person account in the background.
 | **Flow** | `I1__SystemNetworkCreateExternalea6d9` in the category *I1 System Network* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemNetworkCreateExternalea6d9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemNetworkCreateExternalea6d9` |
 | **Inputs** | `user` SObject<br>`contact` SObject<br>`account` SObject |
 | **Outputs** | `result` String |
 
@@ -59,6 +60,7 @@ Creates cases, leads or custom object records in the background, for Experience 
 | **Flow** | `I1__SystemNetworkCreateRecordAsync566f9` in the category *I1 System Network* |
 | **REST** | not available |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemNetworkCreateRecordAsync566f9.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemNetworkCreateRecordAsync566f9` |
 | **Inputs** | `processType` String<br>`mbObject` SObject |
 | **Outputs** | `result` String |
 
@@ -71,6 +73,7 @@ Login page of an Experience Cloud site.
 | **Flow** | `I1__SystemNetworkGetLoginUrl78706` in the category *I1 System Network* |
 | **REST** | `POST /services/apexrest/I1/System/NetworkGetLoginUrl78706/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemNetworkGetLoginUrl78706.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemNetworkGetLoginUrl78706` |
 | **Inputs** | `networkId` String |
 | **Outputs** | `result` String |
 
@@ -83,6 +86,7 @@ Logout page of an Experience Cloud site.
 | **Flow** | `I1__SystemNetworkGetLogoutUrld21e2` in the category *I1 System Network* |
 | **REST** | `POST /services/apexrest/I1/System/NetworkGetLogoutUrld21e2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemNetworkGetLogoutUrld21e2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemNetworkGetLogoutUrld21e2` |
 | **Inputs** | `networkId` String |
 | **Outputs** | `result` String |
 
@@ -95,6 +99,7 @@ ID of the current Experience Cloud site.
 | **Flow** | `I1__SystemNetworkGetNetworkIdc9dd2` in the category *I1 System Network* |
 | **REST** | `POST /services/apexrest/I1/System/NetworkGetNetworkIdc9dd2/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemNetworkGetNetworkIdc9dd2.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemNetworkGetNetworkIdc9dd2` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` String |
 
@@ -107,6 +112,7 @@ Registration page of an Experience Cloud site.
 | **Flow** | `I1__SystemNetworkGetSelfRegUrl3f40d` in the category *I1 System Network* |
 | **REST** | `POST /services/apexrest/I1/System/NetworkGetSelfRegUrl3f40d/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemNetworkGetSelfRegUrl3f40d.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemNetworkGetSelfRegUrl3f40d` |
 | **Inputs** | `networkId` String |
 | **Outputs** | `result` String |
 
@@ -119,6 +125,7 @@ Uses the dashboards of the Community Management package for all sites that have 
 | **Flow** | `I1__SystemNetworkLoadAllPackage0a125` in the category *I1 System Network* |
 | **REST** | `POST /services/apexrest/I1/System/NetworkLoadAllPackage0a125/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemNetworkLoadAllPackage0a125.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemNetworkLoadAllPackage0a125` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |
 
@@ -131,5 +138,6 @@ Uses the Insights reports of the Community Management package for all sites that
 | **Flow** | `I1__SystemNetworkLoadAllPackage7c12c` in the category *I1 System Network* |
 | **REST** | `POST /services/apexrest/I1/System/NetworkLoadAllPackage7c12c/` |
 | **LWC, Aura** | `@salesforce/apex/I1.SystemNetworkLoadAllPackage7c12c.callAuraEnabledCacheable` or `.callAuraEnabled` |
+| **SOAP** | `callSOAP` at `/services/Soap/class/I1/SystemNetworkLoadAllPackage7c12c` |
 | **Inputs** | `dummy` String |
 | **Outputs** | `result` Integer |

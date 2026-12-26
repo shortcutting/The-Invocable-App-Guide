@@ -166,7 +166,7 @@ const classPath = (name) =>
 const table = (head, rows) =>
     [
         `| ${head.join(" | ")} |`,
-        `| ${head.map((cell) => (/^(Guide|jorje|Tooling|Flow|REST|Aura|Aura cached|SOAP|Built-in)$/.test(cell) ? ":-:" : /^(Methods|Classes|TIA)$/.test(cell) ? "--:" : "---")).join(" | ")} |`,
+        `| ${head.map((cell) => (/^(Guide|jorje|Tooling|Flow|REST|LWC|LWC cached|SOAP|Built-in)$/.test(cell) ? ":-:" : /^(Methods|Classes|TIA)$/.test(cell) ? "--:" : "---")).join(" | ")} |`,
         ...rows.map((row) => `| ${row.join(" | ")} |`)
     ].join("\n");
 const typeOf = (type) =>
@@ -345,6 +345,12 @@ function tiaSection(method) {
                 ? `${code(`@salesforce/apex/I1.${method.class}.callAuraEnabledCacheable`)} or ${code(".callAuraEnabled")}`
                 : "not available, binary data cannot be passed to components"
         ],
+        [
+            "**SOAP**",
+            method.soap
+                ? `${code("callSOAP")} at ${code(`/services/Soap/class/I1/${method.class}`)}`
+                : "not available"
+        ],
         ["**Inputs**", text(inputs).replaceAll("&lt;br>", "<br>")],
         ["**Outputs**", outputs],
         ...(example
@@ -398,8 +404,8 @@ function classPage({ class: name, url, methods, constructors = [] }) {
                   ...head,
                   "Flow",
                   "REST",
-                  "Aura",
-                  "Aura cached",
+                  "LWC",
+                  "LWC cached",
                   "SOAP",
                   "Built-in"
               ],
@@ -452,7 +458,7 @@ function classPage({ class: name, url, methods, constructors = [] }) {
         const sections = own.map((method) => tia.get(method.tia));
         parts.push(
             "## Methods with TIA",
-            `In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with ${code("IV")} in Flow, for example ${code(`${sections.find(({ inputs }) => inputs.length)?.inputs[0].name ?? "name"}IV`)}. REST and Lightning web components use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md).`,
+            `In Flow Builder, search for the name of the method when you add an action. The API names of the inputs end with ${code("IV")} in Flow, for example ${code(`${sections.find(({ inputs }) => inputs.length)?.inputs[0].name ?? "name"}IV`)}. REST, Lightning web components and SOAP use the names in the tables. More: [Flow](../../flow.md), [REST](../../rest.md), [Lightning web components](../../lwc.md), [SOAP](../../soap.md).`,
             ...sections.map(tiaSection)
         );
     }
@@ -510,10 +516,10 @@ ${number(numbers.classes)} documented Apex classes with ${number(numbers.methods
 | Guide | The method is in the [Apex Reference Guide](https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-ref-guide.html) |
 | jorje | The Apex language server knows the method. It is part of the [Salesforce extensions for Visual Studio Code](https://github.com/forcedotcom/salesforcedx-vscode) |
 | Tooling | The [completions resource of the Tooling API](https://developer.salesforce.com/docs/platform/api-tooling/guide/intro-rest-resources.html) returns the method |
-| Flow | TIA has an invocable action for the method that you can use in Flow, Agentforce and the REST API for actions |
-| REST | TIA has an Apex REST resource for the method |
-| Aura, Aura cached | TIA has a method for Lightning components, without and with client-side cache |
-| SOAP | TIA has a SOAP web service for the method |
+| Flow | TIA has an invocable action (\`@InvocableMethod\`) for the method that you can use in Flow, Agentforce and the REST API for actions |
+| REST | TIA has an Apex REST resource (\`@HttpPost\`) for the method |
+| LWC, LWC cached | TIA has a method for Lightning web components and Aura components (\`@AuraEnabled\`), without and with client-side cache |
+| SOAP | TIA has a SOAP web service (\`webservice\`) for the method |
 | Built-in | You do not need TIA: a formula, a resource or an element in Flow does the same |
 
 "In the platform" below a signature means that the guide and the other two sources name different types. "New in" names the release that added the method, if that was ${numbers.firstrelease} or later. The list per release is in [What is new in Apex](changes/index.md).
@@ -742,19 +748,28 @@ ${generated}
 
 All ${tia.size} methods of TIA ${version}. ${numbers.flow} of them work in Flow, ${numbers.rest} with REST, ${numbers.aura} in Lightning components and ${numbers.soap} with SOAP. For ${numbers.builtin} of the Flow actions there is a [built-in alternative](when-to-use.md), marked with "built-in". You can also download the list [as JSON](assets/data/tia-methods.json).
 
+| Column | Where you can call the method | In Apex |
+| --- | --- | --- |
+| [Flow](flow.md) | Actions in Flow Builder and Agentforce, REST API for actions | \`@InvocableMethod\` |
+| [REST](rest.md) | \`POST /services/apexrest/I1/…\` | \`@HttpPost\` |
+| [LWC](lwc.md) | Lightning web components and Aura components | \`@AuraEnabled\` |
+| [SOAP](soap.md) | \`callSOAP\` at \`/services/Soap/class/I1/…\` | \`webservice\` |
+
 ${[...byClass]
     .map(
         ([name, methods]) => `## ${name}
 
 ${table(
-    ["Method", "What it does", "Flow", "REST"],
+    ["Method", "What it does", "Flow", "REST", "LWC", "SOAP"],
     methods.map((method) => {
         const signature = method.method.slice(name.length + 1);
         return [
             `[${code(signature)}](${`apex/${classPath(name)}.md`}#${slug(signature)})`,
             `${text(method.description)}${method.alternative ? " · *built-in*" : ""}`,
             mark(method.flow),
-            mark(method.rest)
+            mark(method.rest),
+            mark(method.aura),
+            mark(method.soap)
         ];
     })
 )}`
@@ -830,9 +845,11 @@ Before you recommend TIA, check the field builtIn: for ${numbers.builtin} of the
 - [Flow](${RAW}/docs/flow.md): inputs, outputs, bulk, errors, flow metadata
 - [REST](${RAW}/docs/rest.md): request, response, errors, bulk
 - [Lightning web components](${RAW}/docs/lwc.md): import and call
+- [SOAP](${RAW}/docs/soap.md): WSDL, request, response, errors, binary data
 - [AI agents](${RAW}/docs/ai-agents.md): Agentforce, MCP and the skill
 - [Recipes](${RAW}/docs/recipes.md): tested solutions for common tasks
 - [Access and security](${RAW}/docs/security.md): permissions and risky methods
+- [Limits](${RAW}/docs/limits.md): which limits of a transaction count separately for TIA and which are shared
 - [TIA reference](${RAW}/docs/tia-reference-guide.md): list of all methods
 
 ## Optional
