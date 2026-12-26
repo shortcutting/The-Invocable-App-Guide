@@ -52,7 +52,7 @@ Two methods run queries: [`System.Database.query`](apex/system/database.md) retu
 
     If a record-triggered flow runs for many records, both actions run one query for each record. An import with more than 100 records at once then fails. A **Get Records** element needs only one query for all of them, so keep it in record-triggered flows.
 
-Both actions [do not check the permissions of the user](security.md#queries-at-run-time).
+Before you use them, read [who should have access](security.md#queries-at-run-time).
 
 ## Try this first
 
