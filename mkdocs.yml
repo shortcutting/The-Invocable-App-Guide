@@ -1,0 +1,176 @@
+# Configuration of the documentation. The site is built with Zensical (https://zensical.org),
+# which reads the configuration of Material for MkDocs.
+#
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+#   node scripts/docs/build-pages.mjs     # only after changes in the folder data
+#   .venv/bin/zensical serve
+
+site_name: "TIA: The Invocable App"
+site_url: https://www.theinvocable.app/
+site_description: >-
+    TIA is a managed package for Salesforce that makes standard Apex methods available
+    in Flow, REST and Lightning web components.
+site_author: Benjamin Lörincz
+copyright: >-
+    Copyright &copy; 2023 - 2026 Benjamin Lörincz.
+    Salesforce, Agentforce, and others are trademarks of salesforce.com, inc., and are used here with permission.
+repo_url: https://github.com/shortcutting/The-Invocable-App-Guide
+repo_name: GitHub
+edit_uri: edit/main/docs/
+
+nav:
+    - Home: index.md
+    - Guide:
+          - Getting started: getting-started.md
+          - Do I need TIA?: when-to-use.md
+          - Flow: flow.md
+          - REST: rest.md
+          - Lightning web components: lwc.md
+          - SOAP: soap.md
+          - AI agents: ai-agents.md
+          - Access and security: security.md
+          - Limits: limits.md
+    - Recipes: recipes.md
+    - Method finder: finder.md
+    - Reference:
+          - TIA reference: tia-reference-guide.md
+          - Apex index: apex/index.md
+          - What is new in Apex: apex/changes/index.md
+    - Project:
+          - Issues: https://github.com/shortcutting/The-Invocable-App-Guide/issues
+          - Milestones: https://github.com/shortcutting/The-Invocable-App-Guide/milestones
+          - Roadmap: https://github.com/orgs/shortcutting/projects/6
+          - TIA on AppExchange: https://appexchange.salesforce.com/appxListingDetail?listingId=fbb2c87d-242b-4766-9d64-b5ac376cea1c
+          - Imprint: imprint.md
+
+# The pages of the Apex classes and releases are linked from the index. In the navigation they would make each page several times larger.
+not_in_nav: |
+    /apex/*/
+
+validation:
+    omitted_files: warn
+    absolute_links: warn
+    unrecognized_links: warn
+    anchors: warn
+
+theme:
+    name: material
+    custom_dir: overrides
+    language: en
+    logo: assets/logo.svg
+    favicon: assets/favicon.svg
+    icon:
+        repo: fontawesome/brands/github
+    font: false # GDPR (DSGVO): no request to Google Fonts
+    palette:
+        - media: "(prefers-color-scheme)"
+          primary: custom
+          accent: custom
+          toggle:
+              icon: material/brightness-auto
+              name: Switch to light mode
+        - media: "(prefers-color-scheme: light)"
+          scheme: default
+          primary: custom
+          accent: custom
+          toggle:
+              icon: material/weather-sunny
+              name: Switch to dark mode
+        - media: "(prefers-color-scheme: dark)"
+          scheme: slate
+          primary: custom
+          accent: custom
+          toggle:
+              icon: material/weather-night
+              name: Switch to system preference
+    features:
+        - content.action.edit
+        - content.action.view
+        - content.code.annotate
+        - content.code.copy
+        - content.tabs.link
+        - content.tooltips
+        - navigation.footer
+        - navigation.instant
+        - navigation.instant.progress
+        - navigation.path
+        - navigation.sections
+        - navigation.tabs
+        - navigation.tabs.sticky
+        - navigation.top
+        - navigation.tracking
+        - search.highlight
+        - search.share
+        - search.suggest
+        - toc.follow
+
+extra_css:
+    - assets/stylesheets/extra.css
+extra_javascript:
+    - path: assets/javascripts/finder.js
+      type: module
+
+extra:
+    generator: true
+    social:
+        - icon: fontawesome/brands/salesforce
+          link: https://appexchange.salesforce.com/appxListingDetail?listingId=fbb2c87d-242b-4766-9d64-b5ac376cea1c
+        - icon: fontawesome/brands/github
+          link: https://github.com/shortcutting/The-Invocable-App-Guide
+        - icon: fontawesome/brands/x-twitter
+          link: https://x.com/bloerincz
+        - icon: fontawesome/brands/linkedin
+          link: https://www.linkedin.com/company/shortcutting/
+        - icon: simple/xing
+          link: https://www.xing.com/profile/Benjamin_Loerincz
+
+plugins:
+    - privacy:
+          # the theme names more scripts, but no page uses them
+          assets_include:
+              - unpkg.com/mermaid*
+    - social
+    - search:
+          # splits names such as String.stripHtmlTags at dots, brackets and capital letters
+          separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
+          lang: en
+
+markdown_extensions:
+    - abbr
+    - admonition
+    - attr_list
+    - def_list
+    - footnotes
+    - md_in_html
+    - tables
+    - toc:
+          permalink: true
+    - pymdownx.betterem:
+          smart_enable: all
+    - pymdownx.caret
+    - pymdownx.details
+    - pymdownx.emoji:
+          emoji_index: !!python/name:material.extensions.emoji.twemoji
+          emoji_generator: !!python/name:material.extensions.emoji.to_svg
+    - pymdownx.highlight:
+          anchor_linenums: true
+          line_spans: __span
+          pygments_lang_class: true
+    - pymdownx.inlinehilite
+    - pymdownx.keys
+    - pymdownx.mark
+    - pymdownx.snippets
+    - pymdownx.superfences:
+          custom_fences:
+              - name: mermaid
+                class: mermaid
+                format: !!python/name:pymdownx.superfences.fence_code_format
+    - pymdownx.tabbed:
+          alternate_style: true
+          combine_header_slug: true
+          slugify: !!python/object/apply:pymdownx.slugs.slugify
+              kwds:
+                  case: lower
+    - pymdownx.tasklist:
+          custom_checkbox: true
+    - pymdownx.tilde

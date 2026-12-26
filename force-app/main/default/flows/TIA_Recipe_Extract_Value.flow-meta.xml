@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Extract</name>
+        <label>Extract value</label>
+        <locationX>176</locationX>
+        <locationY>134</locationY>
+        <actionName>I1__SystemStringReplaceAll97f05</actionName>
+        <actionType>apex</actionType>
+        <connector>
+            <targetReference>Set_outputs</targetReference>
+        </connector>
+        <flowTransactionModel>Automatic</flowTransactionModel>
+        <inputParameters>
+            <name>variableToApplyMethodOnIV</name>
+            <value>
+                <elementReference>text</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>regExpIV</name>
+            <value>
+                <elementReference>pattern</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>replacementIV</name>
+            <value>
+                <stringValue>$1</stringValue>
+            </value>
+        </inputParameters>
+        <nameSegment>I1__SystemStringReplaceAll97f05</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+        <versionSegment>1</versionSegment>
+    </actionCalls>
+    <apiVersion>63.0</apiVersion>
+    <assignments>
+        <name>Set_outputs</name>
+        <label>Set outputs</label>
+        <locationX>176</locationX>
+        <locationY>242</locationY>
+        <assignmentItems>
+            <assignToReference>value</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>found</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description
+    >Finds a value in text with a regular expression, for example an order number in an email.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>found</name>
+        <dataType>String</dataType>
+        <expression
+        >IF({!Extract.result} = {!text}, "", {!Extract.result})</expression>
+    </formulas>
+    <interviewLabel
+    >TIA Recipe: Extract a Value from Text {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>TIA Recipe: Extract a Value from Text</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Extract</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>text</name>
+        <description>Text to search in</description>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>pattern</name>
+        <description
+        >Regular expression for the whole text, the value is in the first group</description>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <stringValue>(?s).*?Order\s+(?:No\.\s*)?([A-Z0-9-]+).*</stringValue>
+        </value>
+    </variables>
+    <variables>
+        <name>value</name>
+        <description>The value, empty if the text does not match</description>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+</Flow>

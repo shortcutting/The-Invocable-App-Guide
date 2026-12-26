@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Support" icon-name="standard:business_hours">
+        <div class="slds-var-p-horizontal_medium">
+            <p lwc:if={isOpen}>We are available now.</p>
+            <p lwc:if={isClosed}>
+                We are available again&nbsp;<lightning-formatted-date-time
+                    value={opensAt}
+                    weekday="long"
+                    hour="2-digit"
+                    minute="2-digit"
+                ></lightning-formatted-date-time
+                >.
+            </p>
+            <p lwc:if={errorMessage} class="slds-text-color_error">
+                {errorMessage}
+            </p>
+        </div>
+    </lightning-card>
+</template>

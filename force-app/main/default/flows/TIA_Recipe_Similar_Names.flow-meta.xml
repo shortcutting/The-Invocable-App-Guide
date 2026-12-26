@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Count_changes</name>
+        <label>Count changes</label>
+        <locationX>176</locationX>
+        <locationY>134</locationY>
+        <actionName>I1__SystemStringGetLevenshteinDistance4c88a</actionName>
+        <actionType>apex</actionType>
+        <connector>
+            <targetReference>Set_outputs</targetReference>
+        </connector>
+        <flowTransactionModel>Automatic</flowTransactionModel>
+        <inputParameters>
+            <name>variableToApplyMethodOnIV</name>
+            <value>
+                <elementReference>lowerName1</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>stringToCompareIV</name>
+            <value>
+                <elementReference>lowerName2</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>I1__SystemStringGetLevenshteinDistance4c88a</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+        <versionSegment>1</versionSegment>
+    </actionCalls>
+    <apiVersion>63.0</apiVersion>
+    <assignments>
+        <name>Set_outputs</name>
+        <label>Set outputs</label>
+        <locationX>176</locationX>
+        <locationY>242</locationY>
+        <assignmentItems>
+            <assignToReference>similarity</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>percent</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description
+    >Calculates how similar two names are, for example to find duplicates.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>lowerName1</name>
+        <dataType>String</dataType>
+        <expression>LOWER(TRIM({!name1}))</expression>
+    </formulas>
+    <formulas>
+        <name>lowerName2</name>
+        <dataType>String</dataType>
+        <expression>LOWER(TRIM({!name2}))</expression>
+    </formulas>
+    <formulas>
+        <name>percent</name>
+        <dataType>Number</dataType>
+        <expression
+        >(1 - {!Count_changes.result} / MAX(LEN({!lowerName1}), LEN({!lowerName2}), 1)) * 100</expression>
+        <scale>2</scale>
+    </formulas>
+    <interviewLabel
+    >TIA Recipe: Compare Names {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>TIA Recipe: Compare Names</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Count_changes</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>name1</name>
+        <description>First name</description>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>name2</name>
+        <description>Second name</description>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>similarity</name>
+        <description>Similarity in percent</description>
+        <dataType>Number</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+        <scale>2</scale>
+    </variables>
+</Flow>

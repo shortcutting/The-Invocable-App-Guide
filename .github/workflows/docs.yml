@@ -1,0 +1,65 @@
+name: Documentation
+
+on:
+    push:
+        branches: [main]
+    pull_request:
+    workflow_dispatch:
+
+permissions:
+    contents: read
+
+concurrency:
+    group: documentation-${{ github.ref }}
+    cancel-in-progress: true
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        timeout-minutes: 10
+        steps:
+            - uses: actions/checkout@v7
+
+            - uses: actions/setup-node@v7
+              with:
+                  node-version: 24
+
+            - name: Check that the generated files are up to date
+              run: |
+                  node scripts/docs/build-pages.mjs
+                  if [ -n "$(git status --porcelain)" ]; then
+                      git status --short
+                      echo "::error::Please run 'node scripts/docs/build-pages.mjs' and commit the result."
+                      exit 1
+                  fi
+
+            - uses: actions/setup-python@v7
+              with:
+                  python-version: "3.13"
+                  cache: pip
+
+            - name: Build the site
+              run: |
+                  pip install -r requirements.txt
+                  zensical build --clean --strict
+
+            - uses: actions/upload-pages-artifact@v5
+              if: github.ref == 'refs/heads/main'
+              with:
+                  path: site
+
+    # Needs Settings > Pages > Source: GitHub Actions. Set the variable PAGES_ENABLED to true afterwards.
+    deploy:
+        if: github.ref == 'refs/heads/main' && vars.PAGES_ENABLED == 'true'
+        needs: build
+        runs-on: ubuntu-latest
+        timeout-minutes: 10
+        permissions:
+            pages: write
+            id-token: write
+        environment:
+            name: github-pages
+            url: ${{ steps.deployment.outputs.page_url }}
+        steps:
+            - id: deployment
+              uses: actions/deploy-pages@v5

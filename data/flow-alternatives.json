@@ -1,0 +1,936 @@
+{
+  "Auth.CommunitiesUtil.isGuestUser/0": {
+    "type": "formula",
+    "use": "ISPICKVAL({!$User.UserType}, \"Guest\")"
+  },
+  "Auth.CommunitiesUtil.isInternalUser/0": {
+    "type": "formula",
+    "use": "ISPICKVAL({!$User.UserType}, \"Standard\")"
+  },
+  "System.Boolean.valueOf/1": {
+    "type": "combination",
+    "use": "LOWER(text) = \"true\""
+  },
+  "System.Database.countQuery/1": {
+    "type": "resource",
+    "use": "Get Records element and the count of the collection",
+    "note": "if object and filters are known when you build the flow"
+  },
+  "System.Database.query/1": {
+    "type": "resource",
+    "use": "Get Records element",
+    "note": "if object and filters are known when you build the flow"
+  },
+  "System.Date.addDays/1": {
+    "type": "formula",
+    "use": "date + days"
+  },
+  "System.Date.addMonths/1": {
+    "type": "formula",
+    "use": "ADDMONTHS(date, months)",
+    "note": "if the date is the last day of a month, the formula returns the last day of the new month"
+  },
+  "System.Date.addYears/1": {
+    "type": "formula",
+    "use": "ADDMONTHS(date, 12 * years)",
+    "note": "if the date is the last day of a month, the formula returns the last day of the new month"
+  },
+  "System.Date.day/0": {
+    "type": "formula",
+    "use": "DAY(date)"
+  },
+  "System.Date.dayOfYear/0": {
+    "type": "formula",
+    "use": "DAYOFYEAR(date)"
+  },
+  "System.Date.daysBetween/1": {
+    "type": "formula",
+    "use": "date2 - date"
+  },
+  "System.Date.daysInMonth/2": {
+    "type": "combination",
+    "use": "DAY(ADDMONTHS(DATE(year, month, 1), 1) - 1)"
+  },
+  "System.Date.format/0": {
+    "type": "resource",
+    "use": "Text template with {!date}",
+    "note": "writes December 31, 2026 instead of 12/31/2026"
+  },
+  "System.Date.isLeapYear/1": {
+    "type": "combination",
+    "use": "OR(MOD(year, 400) = 0, AND(MOD(year, 4) = 0, MOD(year, 100) <> 0))"
+  },
+  "System.Date.isSameDay/1": {
+    "type": "formula",
+    "use": "date = date2"
+  },
+  "System.Date.month/0": {
+    "type": "formula",
+    "use": "MONTH(date)"
+  },
+  "System.Date.monthsBetween/1": {
+    "type": "combination",
+    "use": "(YEAR(date2) - YEAR(date)) * 12 + MONTH(date2) - MONTH(date)"
+  },
+  "System.Date.newInstance/3": {
+    "type": "formula",
+    "use": "DATE(year, month, day)"
+  },
+  "System.Date.toStartOfMonth/0": {
+    "type": "combination",
+    "use": "DATE(YEAR(date), MONTH(date), 1)"
+  },
+  "System.Date.toStartOfWeek/0": {
+    "type": "combination",
+    "use": "date - WEEKDAY(date) + 1",
+    "note": "the formula always starts on Sunday, Apex uses the locale of the user"
+  },
+  "System.Date.today/0": {
+    "type": "formula",
+    "use": "TODAY()"
+  },
+  "System.Date.valueOf/1": {
+    "type": "formula",
+    "use": "DATEVALUE(text)"
+  },
+  "System.Date.year/0": {
+    "type": "formula",
+    "use": "YEAR(date)"
+  },
+  "System.Datetime.addDays/1": {
+    "type": "formula",
+    "use": "datetime + days"
+  },
+  "System.Datetime.addHours/1": {
+    "type": "formula",
+    "use": "datetime + hours / 24"
+  },
+  "System.Datetime.addMinutes/1": {
+    "type": "formula",
+    "use": "datetime + minutes / 1440"
+  },
+  "System.Datetime.addMonths/1": {
+    "type": "formula",
+    "use": "ADDMONTHS(datetime, months)",
+    "note": "if the date is the last day of a month, the formula returns the last day of the new month"
+  },
+  "System.Datetime.addSeconds/1": {
+    "type": "formula",
+    "use": "datetime + seconds / 86400"
+  },
+  "System.Datetime.addYears/1": {
+    "type": "formula",
+    "use": "ADDMONTHS(datetime, 12 * years)",
+    "note": "if the date is the last day of a month, the formula returns the last day of the new month"
+  },
+  "System.Datetime.date/0": {
+    "type": "formula",
+    "use": "DATEVALUE(datetime)"
+  },
+  "System.Datetime.dateGMT/0": {
+    "type": "combination",
+    "use": "DATEVALUE(LEFT(TEXT(datetime), 10))"
+  },
+  "System.Datetime.day/0": {
+    "type": "formula",
+    "use": "DAY(DATEVALUE(datetime))"
+  },
+  "System.Datetime.dayGmt/0": {
+    "type": "combination",
+    "use": "DAY(DATEVALUE(LEFT(TEXT(datetime), 10)))"
+  },
+  "System.Datetime.dayOfYear/0": {
+    "type": "formula",
+    "use": "DAYOFYEAR(DATEVALUE(datetime))"
+  },
+  "System.Datetime.dayOfYearGmt/0": {
+    "type": "combination",
+    "use": "DAYOFYEAR(DATEVALUE(LEFT(TEXT(datetime), 10)))"
+  },
+  "System.Datetime.format/0": {
+    "type": "resource",
+    "use": "Text template with {!datetime}"
+  },
+  "System.Datetime.getTime/0": {
+    "type": "formula",
+    "use": "UNIXTIMESTAMP(datetime) * 1000",
+    "note": "without milliseconds"
+  },
+  "System.Datetime.hourGmt/0": {
+    "type": "formula",
+    "use": "HOUR(TIMEVALUE(datetime))"
+  },
+  "System.Datetime.isSameDay/1": {
+    "type": "combination",
+    "use": "DATEVALUE(datetime) = DATEVALUE(datetime2)"
+  },
+  "System.Datetime.millisecond/0": {
+    "type": "formula",
+    "use": "MILLISECOND(TIMEVALUE(datetime))"
+  },
+  "System.Datetime.millisecondGmt/0": {
+    "type": "formula",
+    "use": "MILLISECOND(TIMEVALUE(datetime))"
+  },
+  "System.Datetime.minuteGmt/0": {
+    "type": "formula",
+    "use": "MINUTE(TIMEVALUE(datetime))"
+  },
+  "System.Datetime.month/0": {
+    "type": "formula",
+    "use": "MONTH(DATEVALUE(datetime))"
+  },
+  "System.Datetime.monthGmt/0": {
+    "type": "combination",
+    "use": "MONTH(DATEVALUE(LEFT(TEXT(datetime), 10)))"
+  },
+  "System.Datetime.newInstance(Long)": {
+    "type": "formula",
+    "use": "FROMUNIXTIME(milliseconds / 1000)"
+  },
+  "System.Datetime.newInstanceGmt(Date,Time)": {
+    "type": "combination",
+    "use": "DATETIMEVALUE(TEXT(date) & \" \" & LEFT(TEXT(time), 8))",
+    "note": "without milliseconds"
+  },
+  "System.Datetime.newInstanceGmt/3": {
+    "type": "combination",
+    "use": "DATETIMEVALUE(DATE(year, month, day))"
+  },
+  "System.Datetime.newInstanceGmt/6": {
+    "type": "combination",
+    "use": "DATETIMEVALUE(DATE(year, month, day)) + (hour * 3600 + minute * 60 + second) / 86400"
+  },
+  "System.Datetime.now/0": {
+    "type": "formula",
+    "use": "NOW()"
+  },
+  "System.Datetime.second/0": {
+    "type": "formula",
+    "use": "SECOND(TIMEVALUE(datetime))"
+  },
+  "System.Datetime.secondGmt/0": {
+    "type": "formula",
+    "use": "SECOND(TIMEVALUE(datetime))"
+  },
+  "System.Datetime.timeGmt/0": {
+    "type": "formula",
+    "use": "TIMEVALUE(datetime)"
+  },
+  "System.Datetime.valueOfGmt/1": {
+    "type": "formula",
+    "use": "DATETIMEVALUE(text)"
+  },
+  "System.Datetime.year/0": {
+    "type": "formula",
+    "use": "YEAR(DATEVALUE(datetime))"
+  },
+  "System.Datetime.yearGmt/0": {
+    "type": "combination",
+    "use": "YEAR(DATEVALUE(LEFT(TEXT(datetime), 10)))"
+  },
+  "System.Decimal.abs/0": {
+    "type": "formula",
+    "use": "ABS(number)"
+  },
+  "System.Decimal.divide/2": {
+    "type": "combination",
+    "use": "ROUND(number / divisor, scale)",
+    "note": "2.5 becomes 2 in Apex and 3 in the formula, because Apex rounds to the even number"
+  },
+  "System.Decimal.doubleValue/0": {
+    "type": "resource",
+    "use": "The number itself",
+    "note": "Flow has one data type for all numbers"
+  },
+  "System.Decimal.format/0": {
+    "type": "resource",
+    "use": "Text template with {!number}",
+    "note": "writes all decimal places of the resource, for example 12,000.00"
+  },
+  "System.Decimal.intValue/0": {
+    "type": "formula",
+    "use": "TRUNC(number, 0)"
+  },
+  "System.Decimal.longValue/0": {
+    "type": "formula",
+    "use": "TRUNC(number, 0)"
+  },
+  "System.Decimal.pow/1": {
+    "type": "formula",
+    "use": "number ^ exponent"
+  },
+  "System.Decimal.round/0": {
+    "type": "formula",
+    "use": "ROUND(number, 0)",
+    "note": "2.5 becomes 2 in Apex and 3 in the formula, because Apex rounds to the even number"
+  },
+  "System.Decimal.setScale/1": {
+    "type": "formula",
+    "use": "ROUND(number, scale)",
+    "note": "2.5 becomes 2 in Apex and 3 in the formula, because Apex rounds to the even number"
+  },
+  "System.Decimal.toPlainString/0": {
+    "type": "formula",
+    "use": "TEXT(number)"
+  },
+  "System.Decimal.valueOf(Double)": {
+    "type": "resource",
+    "use": "The number itself",
+    "note": "Flow has one data type for all numbers"
+  },
+  "System.Decimal.valueOf(Long)": {
+    "type": "resource",
+    "use": "The number itself",
+    "note": "Flow has one data type for all numbers"
+  },
+  "System.Decimal.valueOf(String)": {
+    "type": "formula",
+    "use": "VALUE(text)"
+  },
+  "System.DomainCreator.getLightningHostname/0": {
+    "type": "combination",
+    "use": "SUBSTITUTE(MID({!$Api.Partner_Server_URL_680}, 9, FIND(\"/services\", {!$Api.Partner_Server_URL_680}) - 9), \".my.salesforce.com\", \".lightning.force.com\")"
+  },
+  "System.DomainCreator.getOrgMyDomainHostname/0": {
+    "type": "combination",
+    "use": "MID({!$Api.Partner_Server_URL_680}, 9, FIND(\"/services\", {!$Api.Partner_Server_URL_680}) - 9)"
+  },
+  "System.Double.format/0": {
+    "type": "resource",
+    "use": "Text template with {!number}",
+    "note": "writes all decimal places of the resource, for example 12,000.00"
+  },
+  "System.Double.intValue/0": {
+    "type": "formula",
+    "use": "TRUNC(number, 0)"
+  },
+  "System.Double.longValue/0": {
+    "type": "formula",
+    "use": "TRUNC(number, 0)"
+  },
+  "System.Double.round/0": {
+    "type": "formula",
+    "use": "ROUND(number, 0)",
+    "note": "-2.5 becomes -2 in Apex and -3 in the formula"
+  },
+  "System.Double.valueOf(String)": {
+    "type": "formula",
+    "use": "VALUE(text)"
+  },
+  "System.EncodingUtil.urlEncode/2": {
+    "type": "formula",
+    "use": "URLENCODE(text)"
+  },
+  "System.FeatureManagement.checkPermission/1": {
+    "type": "resource",
+    "use": "{!$Permission.Name}",
+    "note": "for a permission that is known when you build the flow"
+  },
+  "System.Id.valueOf(String)": {
+    "type": "formula",
+    "use": "CASESAFEID(id)",
+    "note": "converts to 18 characters, does not check the value"
+  },
+  "System.Integer.format/0": {
+    "type": "resource",
+    "use": "Text template with {!number}"
+  },
+  "System.Integer.valueOf(String)": {
+    "type": "formula",
+    "use": "VALUE(text)"
+  },
+  "System.Label.get/2": {
+    "type": "resource",
+    "use": "{!$Label.Name}",
+    "note": "for a label that is known when you build the flow"
+  },
+  "System.Long.format/0": {
+    "type": "resource",
+    "use": "Text template with {!number}"
+  },
+  "System.Long.intValue/0": {
+    "type": "resource",
+    "use": "The number itself",
+    "note": "Flow has one data type for all numbers"
+  },
+  "System.Long.valueOf(String)": {
+    "type": "formula",
+    "use": "VALUE(text)"
+  },
+  "System.Math.abs/1": {
+    "type": "formula",
+    "use": "ABS(number)"
+  },
+  "System.Math.acos/1": {
+    "type": "formula",
+    "use": "ACOS(number)"
+  },
+  "System.Math.asin/1": {
+    "type": "formula",
+    "use": "ASIN(number)"
+  },
+  "System.Math.atan/1": {
+    "type": "formula",
+    "use": "ATAN(number)"
+  },
+  "System.Math.atan2/2": {
+    "type": "formula",
+    "use": "ATAN2(y, x)"
+  },
+  "System.Math.cbrt/1": {
+    "type": "combination",
+    "use": "EXP(LN(number) / 3)",
+    "note": "only for positive numbers"
+  },
+  "System.Math.ceil/1": {
+    "type": "formula",
+    "use": "MCEILING(number)"
+  },
+  "System.Math.cos/1": {
+    "type": "formula",
+    "use": "COS(number)"
+  },
+  "System.Math.cosh/1": {
+    "type": "combination",
+    "use": "(EXP(number) + EXP(-number)) / 2"
+  },
+  "System.Math.exp/1": {
+    "type": "formula",
+    "use": "EXP(number)"
+  },
+  "System.Math.floor/1": {
+    "type": "formula",
+    "use": "MFLOOR(number)"
+  },
+  "System.Math.log/1": {
+    "type": "formula",
+    "use": "LN(number)"
+  },
+  "System.Math.log10/1": {
+    "type": "formula",
+    "use": "LOG(number)"
+  },
+  "System.Math.max/2": {
+    "type": "formula",
+    "use": "MAX(number1, number2)"
+  },
+  "System.Math.min/2": {
+    "type": "formula",
+    "use": "MIN(number1, number2)"
+  },
+  "System.Math.mod/2": {
+    "type": "formula",
+    "use": "MOD(number, divisor)"
+  },
+  "System.Math.pow/2": {
+    "type": "formula",
+    "use": "number ^ exponent"
+  },
+  "System.Math.rint/1": {
+    "type": "formula",
+    "use": "ROUND(number, 0)",
+    "note": "2.5 becomes 2 in Apex and 3 in the formula, because Apex rounds to the even number"
+  },
+  "System.Math.round/1": {
+    "type": "formula",
+    "use": "ROUND(number, 0)",
+    "note": "2.5 becomes 2 in Apex and 3 in the formula, because Apex rounds to the even number"
+  },
+  "System.Math.roundToLong(Decimal)": {
+    "type": "formula",
+    "use": "ROUND(number, 0)",
+    "note": "2.5 becomes 2 in Apex and 3 in the formula, because Apex rounds to the even number"
+  },
+  "System.Math.roundToLong(Double)": {
+    "type": "formula",
+    "use": "ROUND(number, 0)",
+    "note": "-2.5 becomes -2 in Apex and -3 in the formula"
+  },
+  "System.Math.signum/1": {
+    "type": "combination",
+    "use": "IF(number > 0, 1, IF(number < 0, -1, 0))"
+  },
+  "System.Math.sin/1": {
+    "type": "formula",
+    "use": "SIN(number)"
+  },
+  "System.Math.sinh/1": {
+    "type": "combination",
+    "use": "(EXP(number) - EXP(-number)) / 2"
+  },
+  "System.Math.sqrt/1": {
+    "type": "formula",
+    "use": "SQRT(number)"
+  },
+  "System.Math.tan/1": {
+    "type": "formula",
+    "use": "TAN(number)"
+  },
+  "System.Math.tanh/1": {
+    "type": "combination",
+    "use": "(EXP(2 * number) - 1) / (EXP(2 * number) + 1)",
+    "note": "not for very large numbers"
+  },
+  "System.Pattern.matches/2": {
+    "type": "formula",
+    "use": "REGEX(text, pattern)"
+  },
+  "System.SObject.clone/4": {
+    "type": "resource",
+    "use": "Assignment element that copies the record to a second record variable",
+    "note": "with an empty ID, the copy can be created as a new record"
+  },
+  "System.String.abbreviate/1": {
+    "type": "combination",
+    "use": "IF(LEN(text) > width, LEFT(text, width - 3) & \"...\", text)"
+  },
+  "System.String.capitalize/0": {
+    "type": "combination",
+    "use": "UPPER(LEFT(text, 1)) & MID(text, 2, LEN(text))"
+  },
+  "System.String.charAt/1": {
+    "type": "combination",
+    "use": "ASCII(MID(text, index + 1, 1))"
+  },
+  "System.String.codePointAt/1": {
+    "type": "combination",
+    "use": "ASCII(MID(text, index + 1, 1))"
+  },
+  "System.String.codePointBefore/1": {
+    "type": "combination",
+    "use": "ASCII(MID(text, index, 1))"
+  },
+  "System.String.contains/1": {
+    "type": "formula",
+    "use": "CONTAINS(text, search)"
+  },
+  "System.String.containsAny/1": {
+    "type": "combination",
+    "use": "REGEX(text, \"(?s).*[\" & characters & \"].*\")",
+    "note": "the characters ] [ \\ ^ - need a backslash"
+  },
+  "System.String.containsIgnoreCase/1": {
+    "type": "combination",
+    "use": "CONTAINS(LOWER(text), LOWER(search))"
+  },
+  "System.String.containsNone/1": {
+    "type": "combination",
+    "use": "NOT(REGEX(text, \"(?s).*[\" & characters & \"].*\"))",
+    "note": "the characters ] [ \\ ^ - need a backslash"
+  },
+  "System.String.containsOnly/1": {
+    "type": "combination",
+    "use": "REGEX(text, \"[\" & characters & \"]*\")",
+    "note": "the characters ] [ \\ ^ - need a backslash"
+  },
+  "System.String.containsWhitespace/0": {
+    "type": "combination",
+    "use": "REGEX(text, \".*\\\\s.*\")"
+  },
+  "System.String.countMatches/1": {
+    "type": "combination",
+    "use": "(LEN(text) - LEN(SUBSTITUTE(text, search, \"\"))) / LEN(search)"
+  },
+  "System.String.deleteWhitespace/0": {
+    "type": "combination",
+    "use": "SUBSTITUTE(text, \" \", \"\")",
+    "note": "only spaces, no tabs or line breaks"
+  },
+  "System.String.endsWith/1": {
+    "type": "combination",
+    "use": "RIGHT(text, LEN(suffix)) = suffix"
+  },
+  "System.String.endsWithIgnoreCase/1": {
+    "type": "combination",
+    "use": "LOWER(RIGHT(text, LEN(suffix))) = LOWER(suffix)"
+  },
+  "System.String.equalsIgnoreCase/1": {
+    "type": "combination",
+    "use": "LOWER(text) = LOWER(text2)"
+  },
+  "System.String.escapeEcmaScript/0": {
+    "type": "formula",
+    "use": "JSENCODE(text)",
+    "note": "similar, not every character is escaped in the same way"
+  },
+  "System.String.escapeHtml3/0": {
+    "type": "formula",
+    "use": "HTMLENCODE(text)",
+    "note": "similar, not every character is escaped in the same way"
+  },
+  "System.String.escapeHtml4/0": {
+    "type": "formula",
+    "use": "HTMLENCODE(text)",
+    "note": "similar, not every character is escaped in the same way"
+  },
+  "System.String.escapeSingleQuotes/1": {
+    "type": "combination",
+    "use": "SUBSTITUTE(text, \"'\", \"\\\\'\")"
+  },
+  "System.String.indexOf/1": {
+    "type": "combination",
+    "use": "FIND(search, text) - 1"
+  },
+  "System.String.indexOf/2": {
+    "type": "combination",
+    "use": "FIND(search, text, start + 1) - 1"
+  },
+  "System.String.indexOfChar/1": {
+    "type": "combination",
+    "use": "FIND(CHR(character), text) - 1"
+  },
+  "System.String.indexOfChar/2": {
+    "type": "combination",
+    "use": "FIND(CHR(character), text, start + 1) - 1"
+  },
+  "System.String.indexOfIgnoreCase/1": {
+    "type": "combination",
+    "use": "FIND(LOWER(search), LOWER(text)) - 1"
+  },
+  "System.String.indexOfIgnoreCase/2": {
+    "type": "combination",
+    "use": "FIND(LOWER(search), LOWER(text), start + 1) - 1"
+  },
+  "System.String.isAllLowerCase/0": {
+    "type": "combination",
+    "use": "REGEX(text, \"\\\\p{Ll}+\")"
+  },
+  "System.String.isAllUpperCase/0": {
+    "type": "combination",
+    "use": "REGEX(text, \"\\\\p{Lu}+\")"
+  },
+  "System.String.isAlpha/0": {
+    "type": "combination",
+    "use": "REGEX(text, \"\\\\p{L}+\")"
+  },
+  "System.String.isAlphaSpace/0": {
+    "type": "combination",
+    "use": "REGEX(text, \"[\\\\p{L} ]*\")"
+  },
+  "System.String.isAlphanumeric/0": {
+    "type": "combination",
+    "use": "REGEX(text, \"[\\\\p{L}\\\\p{Nd}]+\")"
+  },
+  "System.String.isAlphanumericSpace/0": {
+    "type": "combination",
+    "use": "REGEX(text, \"[\\\\p{L}\\\\p{Nd} ]*\")"
+  },
+  "System.String.isAsciiPrintable/0": {
+    "type": "combination",
+    "use": "REGEX(text, \"[ -~]*\")"
+  },
+  "System.String.isBlank/1": {
+    "type": "formula",
+    "use": "ISBLANK(TRIM(text))"
+  },
+  "System.String.isEmpty/1": {
+    "type": "formula",
+    "use": "ISBLANK(text)"
+  },
+  "System.String.isNotBlank/1": {
+    "type": "formula",
+    "use": "NOT(ISBLANK(TRIM(text)))"
+  },
+  "System.String.isNotEmpty/1": {
+    "type": "formula",
+    "use": "NOT(ISBLANK(text))"
+  },
+  "System.String.isNumeric/0": {
+    "type": "combination",
+    "use": "REGEX(text, \"[0-9]+\")",
+    "note": "only the digits 0 to 9"
+  },
+  "System.String.isNumericSpace/0": {
+    "type": "combination",
+    "use": "REGEX(text, \"[0-9 ]*\")",
+    "note": "only the digits 0 to 9"
+  },
+  "System.String.isWhitespace/0": {
+    "type": "combination",
+    "use": "REGEX(text, \"\\\\s*\")"
+  },
+  "System.String.lastIndexOf/1": {
+    "type": "combination",
+    "use": "IF(CONTAINS(text, search), LEN(text) - FIND(REVERSE(search), REVERSE(text)) - LEN(search) + 1, -1)"
+  },
+  "System.String.lastIndexOfIgnoreCase/1": {
+    "type": "combination",
+    "use": "IF(CONTAINS(LOWER(text), LOWER(search)), LEN(text) - FIND(REVERSE(LOWER(search)), REVERSE(LOWER(text))) - LEN(search) + 1, -1)"
+  },
+  "System.String.left/1": {
+    "type": "formula",
+    "use": "LEFT(text, length)"
+  },
+  "System.String.leftPad/1": {
+    "type": "formula",
+    "use": "LPAD(text, length)",
+    "note": "the formula cuts longer text"
+  },
+  "System.String.leftPad/2": {
+    "type": "formula",
+    "use": "LPAD(text, length, padding)",
+    "note": "the formula cuts longer text"
+  },
+  "System.String.length/0": {
+    "type": "formula",
+    "use": "LEN(text)"
+  },
+  "System.String.mid/2": {
+    "type": "formula",
+    "use": "MID(text, start + 1, length)"
+  },
+  "System.String.remove/1": {
+    "type": "formula",
+    "use": "SUBSTITUTE(text, search, \"\")"
+  },
+  "System.String.removeEnd/1": {
+    "type": "combination",
+    "use": "IF(RIGHT(text, LEN(suffix)) = suffix, LEFT(text, LEN(text) - LEN(suffix)), text)"
+  },
+  "System.String.removeEndIgnoreCase/1": {
+    "type": "combination",
+    "use": "IF(LOWER(RIGHT(text, LEN(suffix))) = LOWER(suffix), LEFT(text, LEN(text) - LEN(suffix)), text)"
+  },
+  "System.String.removeStart/1": {
+    "type": "combination",
+    "use": "IF(BEGINS(text, prefix), MID(text, LEN(prefix) + 1, LEN(text)), text)"
+  },
+  "System.String.removeStartIgnoreCase/1": {
+    "type": "combination",
+    "use": "IF(BEGINS(LOWER(text), LOWER(prefix)), MID(text, LEN(prefix) + 1, LEN(text)), text)"
+  },
+  "System.String.repeat/1": {
+    "type": "combination",
+    "use": "LPAD(text, LEN(text) * times, text)"
+  },
+  "System.String.replace/2": {
+    "type": "formula",
+    "use": "SUBSTITUTE(text, search, replacement)"
+  },
+  "System.String.reverse/0": {
+    "type": "formula",
+    "use": "REVERSE(text)"
+  },
+  "System.String.right/1": {
+    "type": "formula",
+    "use": "RIGHT(text, length)"
+  },
+  "System.String.rightPad/1": {
+    "type": "formula",
+    "use": "RPAD(text, length)",
+    "note": "the formula cuts longer text"
+  },
+  "System.String.rightPad/2": {
+    "type": "formula",
+    "use": "RPAD(text, length, padding)",
+    "note": "the formula cuts longer text"
+  },
+  "System.String.startsWith/1": {
+    "type": "formula",
+    "use": "BEGINS(text, prefix)"
+  },
+  "System.String.startsWithIgnoreCase/1": {
+    "type": "combination",
+    "use": "BEGINS(LOWER(text), LOWER(prefix))"
+  },
+  "System.String.substring/1": {
+    "type": "combination",
+    "use": "MID(text, start + 1, LEN(text))"
+  },
+  "System.String.substring/2": {
+    "type": "combination",
+    "use": "MID(text, start + 1, end - start)"
+  },
+  "System.String.substringAfter/1": {
+    "type": "combination",
+    "use": "IF(CONTAINS(text, search), MID(text, FIND(search, text) + LEN(search), LEN(text)), \"\")"
+  },
+  "System.String.substringAfterLast/1": {
+    "type": "combination",
+    "use": "IF(CONTAINS(text, search), RIGHT(text, FIND(REVERSE(search), REVERSE(text)) - 1), \"\")"
+  },
+  "System.String.substringBefore/1": {
+    "type": "combination",
+    "use": "IF(CONTAINS(text, search), LEFT(text, FIND(search, text) - 1), text)"
+  },
+  "System.String.substringBeforeLast/1": {
+    "type": "combination",
+    "use": "IF(CONTAINS(text, search), LEFT(text, LEN(text) - FIND(REVERSE(search), REVERSE(text)) - LEN(search) + 1), text)"
+  },
+  "System.String.substringBetween/1": {
+    "type": "combination",
+    "use": "MID(text, FIND(tag, text) + LEN(tag), FIND(tag, text, FIND(tag, text) + LEN(tag)) - FIND(tag, text) - LEN(tag))",
+    "note": "only if the marker is in the text twice"
+  },
+  "System.String.substringBetween/2": {
+    "type": "combination",
+    "use": "MID(text, FIND(open, text) + LEN(open), FIND(close, text, FIND(open, text) + LEN(open)) - FIND(open, text) - LEN(open))",
+    "note": "only if both markers are in the text"
+  },
+  "System.String.toLowerCase/0": {
+    "type": "formula",
+    "use": "LOWER(text)"
+  },
+  "System.String.toLowerCase/1": {
+    "type": "formula",
+    "use": "LOWER(text, locale)"
+  },
+  "System.String.toUpperCase/0": {
+    "type": "formula",
+    "use": "UPPER(text)"
+  },
+  "System.String.toUpperCase/1": {
+    "type": "formula",
+    "use": "UPPER(text, locale)"
+  },
+  "System.String.trim/0": {
+    "type": "formula",
+    "use": "TRIM(text)"
+  },
+  "System.String.uncapitalize/0": {
+    "type": "combination",
+    "use": "LOWER(LEFT(text, 1)) & MID(text, 2, LEN(text))"
+  },
+  "System.String.valueOf(Date)": {
+    "type": "formula",
+    "use": "TEXT(date)"
+  },
+  "System.String.valueOf(Decimal)": {
+    "type": "formula",
+    "use": "TEXT(number)"
+  },
+  "System.String.valueOf(Double)": {
+    "type": "formula",
+    "use": "TEXT(number)"
+  },
+  "System.String.valueOf(Integer)": {
+    "type": "formula",
+    "use": "TEXT(number)"
+  },
+  "System.String.valueOf(Long)": {
+    "type": "formula",
+    "use": "TEXT(number)"
+  },
+  "System.String.valueOfGmt/1": {
+    "type": "combination",
+    "use": "LEFT(TEXT(datetime), 19)"
+  },
+  "System.System.currentTimeMillis/0": {
+    "type": "formula",
+    "use": "UNIXTIMESTAMP(NOW()) * 1000",
+    "note": "without milliseconds"
+  },
+  "System.System.now/0": {
+    "type": "formula",
+    "use": "NOW()"
+  },
+  "System.System.submit/3": {
+    "type": "resource",
+    "use": "Submit for Approval action"
+  },
+  "System.System.today/0": {
+    "type": "formula",
+    "use": "TODAY()"
+  },
+  "System.Time.addHours/1": {
+    "type": "formula",
+    "use": "time + hours * 3600000"
+  },
+  "System.Time.addMilliseconds/1": {
+    "type": "formula",
+    "use": "time + milliseconds"
+  },
+  "System.Time.addMinutes/1": {
+    "type": "formula",
+    "use": "time + minutes * 60000"
+  },
+  "System.Time.addSeconds/1": {
+    "type": "formula",
+    "use": "time + seconds * 1000"
+  },
+  "System.Time.hour/0": {
+    "type": "formula",
+    "use": "HOUR(time)"
+  },
+  "System.Time.millisecond/0": {
+    "type": "formula",
+    "use": "MILLISECOND(time)"
+  },
+  "System.Time.minute/0": {
+    "type": "formula",
+    "use": "MINUTE(time)"
+  },
+  "System.Time.newInstance/4": {
+    "type": "combination",
+    "use": "TIMEVALUE(\"00:00:00.000\") + hours * 3600000 + minutes * 60000 + seconds * 1000 + milliseconds"
+  },
+  "System.Time.second/0": {
+    "type": "formula",
+    "use": "SECOND(time)"
+  },
+  "System.UserInfo.getFirstName/0": {
+    "type": "resource",
+    "use": "{!$User.FirstName}"
+  },
+  "System.UserInfo.getLanguage/0": {
+    "type": "formula",
+    "use": "TEXT({!$User.LanguageLocaleKey})"
+  },
+  "System.UserInfo.getLastName/0": {
+    "type": "resource",
+    "use": "{!$User.LastName}"
+  },
+  "System.UserInfo.getLocale/0": {
+    "type": "formula",
+    "use": "TEXT({!$User.LocaleSidKey})"
+  },
+  "System.UserInfo.getName/0": {
+    "type": "resource",
+    "use": "{!$User.FirstName} {!$User.LastName}"
+  },
+  "System.UserInfo.getOrganizationId/0": {
+    "type": "resource",
+    "use": "{!$Organization.Id}",
+    "note": "a formula returns 15 characters, CASESAFEID() makes 18"
+  },
+  "System.UserInfo.getOrganizationName/0": {
+    "type": "resource",
+    "use": "{!$Organization.Name}"
+  },
+  "System.UserInfo.getProfileId/0": {
+    "type": "resource",
+    "use": "{!$User.ProfileId}",
+    "note": "a formula returns 15 characters, CASESAFEID() makes 18"
+  },
+  "System.UserInfo.getUiTheme/0": {
+    "type": "resource",
+    "use": "{!$User.UITheme}"
+  },
+  "System.UserInfo.getUiThemeDisplayed/0": {
+    "type": "resource",
+    "use": "{!$User.UIThemeDisplayed}"
+  },
+  "System.UserInfo.getUserEmail/0": {
+    "type": "resource",
+    "use": "{!$User.Email}"
+  },
+  "System.UserInfo.getUserId/0": {
+    "type": "resource",
+    "use": "{!$User.Id}",
+    "note": "a formula returns 15 characters, CASESAFEID() makes 18"
+  },
+  "System.UserInfo.getUserName/0": {
+    "type": "resource",
+    "use": "{!$User.Username}"
+  },
+  "System.UserInfo.getUserRoleId/0": {
+    "type": "resource",
+    "use": "{!$User.UserRoleId}",
+    "note": "a formula returns 15 characters, CASESAFEID() makes 18"
+  },
+  "System.UserInfo.getUserType/0": {
+    "type": "formula",
+    "use": "TEXT({!$User.UserType})"
+  }
+}

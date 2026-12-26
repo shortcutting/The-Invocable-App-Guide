@@ -1,0 +1,10 @@
+# Written by the scripts in scripts/docs, GitHub hides them in pull requests
+data/apex-index.json linguist-generated
+data/apex-undocumented.json linguist-generated
+data/tia-methods.json linguist-generated
+docs/apex/** linguist-generated
+docs/assets/data/** linguist-generated
+docs/llms.txt linguist-generated
+docs/tia-reference-guide.md linguist-generated
+skills/the-invocable-app/assets/** linguist-generated
+skills/the-invocable-app/references/methods.jsonl linguist-generated
